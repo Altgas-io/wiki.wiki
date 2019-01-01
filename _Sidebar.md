@@ -1,4 +1,4 @@
-**Основы**
+**Основы ALTGAS**
 - [Home](https://github.com/ethereum/wiki/wiki/)
 - [ALTGAS-альтернативный "газ"](https://github.com/Altgas-io/wiki/wiki/ALTGAS)
 
