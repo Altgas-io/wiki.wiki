@@ -1,6 +1,6 @@
 **Basics**
 - [Home](https://github.com/ethereum/wiki/wiki/)
-- [ALTGAS-альтернативный "газ"](https://github.com/ethereum/wiki/wiki/White-Paper)
+- [ALTGAS-альтернативный "газ"](https://github.com/Altgas-io/wiki/wiki/ALTGAS)
 - [Ethereum Introduction](https://github.com/ethereum/wiki/wiki/Ethereum-introduction)
 - [Uses: DAOs and dapps](https://github.com/ethereum/wiki/wiki/Decentralized-apps-(dapps))
 - [Getting Ether](https://github.com/ethereum/wiki/wiki/Getting-Ether)
