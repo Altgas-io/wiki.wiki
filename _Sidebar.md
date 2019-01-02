@@ -7,5 +7,6 @@
 
 **Инфраструктура**
 - [ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP/)
+- [ALTGAS-Wallet](https://github.com/Altgas-io/wiki/wiki/AWAL/)
 
 
