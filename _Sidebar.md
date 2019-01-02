@@ -1,6 +1,7 @@
 **Основы ALTGAS**
 - [Начало](https://github.com/Altgas-io/wiki/wiki/)
 - [ALTGAS-альтернативный "газ"](https://github.com/Altgas-io/wiki/wiki/ALTGAS/)
+- [ALTGAS-ценности](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Values/)
 - [FUPE-Core базовая VM](https://github.com/Altgas-io/wiki/wiki/FUPE-Core/)
 
 **FUPE**
