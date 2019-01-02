@@ -9,4 +9,6 @@
 - [ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP/)
 - [ALTGAS-Wallet](https://github.com/Altgas-io/wiki/wiki/AWAL/)
 
-
+**Инфраструктура**
+- [AKKA-"Энергетический контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA/)
+- [ALSEARCH-альтернативный "поиск"](https://github.com/Altgas-io/wiki/wiki/ALSEARCH/)
