@@ -17,4 +17,4 @@
 - [AL SEARCH-альтернативный поиск](https://github.com/Altgas-io/wiki/wiki/ALSEARCH/)
 
 **Whitepaper**
-- [ALTGAS-Whitepaper"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
+- [ALTGAS-Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
