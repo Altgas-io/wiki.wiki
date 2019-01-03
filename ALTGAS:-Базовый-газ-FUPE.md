@@ -58,3 +58,12 @@ FUPE-газ должен быть основан на всех последни�
 ![FUPE для VLIW](https://user-images.githubusercontent.com/46300574/50610845-6b2e3200-0ee5-11e9-81f1-4d3e75a4fb7a.png)
 
 2. Cache блок
+
+Организация cache данных 32K:
+- Ширина: 512 bits + 4 dirty bits
+- Depth: 512 линий
+- Порты: 1 Read/ Write
+
+Стандартная ячейка SRAM памяти
+![Общий Кэш - FUPE.Cache.DCache.32K.512.4](![FUPE.Cache.DCache.32K.512.4](https://user-images.githubusercontent.com/46300574/50618833-5910bb80-0f06-11e9-8b46-2f8b3e2989cb.png)
+
