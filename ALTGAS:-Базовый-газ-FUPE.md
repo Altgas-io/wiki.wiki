@@ -65,5 +65,5 @@ FUPE-газ должен быть основан на всех последни�
 - Порты: 1 Read/ Write
 
 Стандартная ячейка SRAM памяти
-![Общий Кэш - FUPE.Cache.DCache.32K.512.4](![FUPE.Cache.DCache.32K.512.4](https://user-images.githubusercontent.com/46300574/50618833-5910bb80-0f06-11e9-8b46-2f8b3e2989cb.png)
 
+[Общий Кэш - FUPE.Cache.DCache.32K.512.4](![FUPE.Cache.DCache.32K.512.4](https://user-images.githubusercontent.com/46300574/50618833-5910bb80-0f06-11e9-8b46-2f8b3e2989cb.png)
