@@ -19,4 +19,5 @@
 - [AKKA-"контентный контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA-Content/)
 
 **Whitepaper**
-- [ALTGAS-Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
+- [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
+- [ALTGAS-Whitepaper-RUS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper-Russian/)
