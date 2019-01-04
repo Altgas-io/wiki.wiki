@@ -13,6 +13,7 @@
 - [ALEX-биржа ALTGAS Exchange](https://github.com/Altgas-io/wiki/wiki/ALEX/)
 - [Криптосейфы](https://github.com/Altgas-io/wiki/wiki/GhostStorage/)
 - [Межблокчейн](https://github.com/Altgas-io/wiki/wiki/Relay-Chain/)
+- [ALTGAS для IoT](https://github.com/Altgas-io/wiki/wiki/ALTGAS-IoT/)
 
 **Приложения**
 - [AKKA-"энергетический контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA/)
