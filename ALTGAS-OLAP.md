@@ -14,6 +14,15 @@
 
 ![ALTGAS OLAP PLANE](https://user-images.githubusercontent.com/46300574/50715015-38726e00-108c-11e9-9893-4d36130eea90.png)
 
+**Добавление нового сервиса**
+
+Новые сервисы и суб-сервисы просто расширяют Оракул (ALTGAS-OLAP).
+Становится больше плоскостей и больше газа ALTGAS.
+
+[Добавление второго сервиса в ALTGAS OLAP "кубе"](https://user-images.githubusercontent.com/46300574/50715620-2f36d080-108f-11e9-9801-d07b216e973d.png)
+
+![ALTGAS OLAP SERVICES](https://user-images.githubusercontent.com/46300574/50715620-2f36d080-108f-11e9-9801-d07b216e973d.png)
+
 ### Формат узлов Оракула ALTGAS-OLAP
 
 "Куб мировых знаний" **ALTGAS-OLAP** состоит из произвольного (несчетного) количества плоскостей.
