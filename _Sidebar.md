@@ -2,7 +2,7 @@
 - [Начало](https://github.com/Altgas-io/wiki/wiki/)
 - [ALTGAS-альтернативный "газ"](https://github.com/Altgas-io/wiki/wiki/ALTGAS/)
 - [ALTGAS-ценности](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Values/)
-- [FUPE-Core и новая базовая VM (виртуальная машина)](https://github.com/Altgas-io/wiki/wiki/FUPE-Core/)
+- [FUPE-Core и базовая VM (виртуальная машина)](https://github.com/Altgas-io/wiki/wiki/FUPE-Core/)
 - [Иерархия целостности](https://github.com/Altgas-io/wiki/wiki/Hierarchy-of-the-Integrity/)
 - [Майнинг целостности](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Mining-of-the-Integrity/)
 
