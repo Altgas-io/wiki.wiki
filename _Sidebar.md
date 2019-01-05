@@ -30,3 +30,4 @@
 **FAQ**
 - [FAQ-Архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture/)
 - [FAQ-Инновации](https://github.com/Altgas-io/wiki/wiki/FAQ-Innovations/)
+- [FAQ-Экономика](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics/)
