@@ -14,7 +14,7 @@
 
 [Multi-VM контейнер ALTGAS состоит из гибридных машин](https://user-images.githubusercontent.com/46300574/50718738-d4f43a80-10a3-11e9-956e-18b809a1221e.png)
 
-![Multi-VM контейнер ALTGAS](https://user-images.githubusercontent.com/46300574/50718738-d4f43a80-10a3-11e9-956e-18b809a1221e.png)
+![Multi-VM контейнер ALTGAS](https://user-images.githubusercontent.com/46300574/50718870-4385c800-10a5-11e9-960d-82194847da8b.png)
 
 Много ядерная VM внутри : сами ядра еще делятся на кластеры. Т.е. виртуальные машины являются и многоядерными и многокластерными (аналог SMP процессоров).
 
