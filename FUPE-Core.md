@@ -14,4 +14,4 @@
 
 FUPE-Core генерируется автоматически из мета описаний на Оракуле (ALTGAS-OLAP).
 
-Для децентрализации процесса создания VM, мы используем ["CHESS-подобные" технологии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ASIP) в совокупности с децентрализованным Оракулом (ALTGAS-OLAP). 
+Для децентрализации процесса создания VM, мы используем ["CHESS-подобные" технологии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ASIP) в совокупности с [децентрализованным Оракулом (ALTGAS-OLAP)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP). 
