@@ -55,4 +55,4 @@ Fabless индустрия сейчас глобально преобразуе�
 
 Какие есть мотивации использовать новое расширенное пространство инструкций?
 
-![ALTGAS Added Value](https://user-images.githubusercontent.com/46300574/50769095-dedc9000-1293-11e9-8f93-45cdeb6f0d43.png)
+![ALTGAS Added Value](https://user-images.githubusercontent.com/46300574/50769486-1f88d900-1295-11e9-97fb-94831ee1256d.png)
