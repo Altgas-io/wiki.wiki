@@ -22,3 +22,7 @@
 Базовый - Средний - Верхний 
 
 И построим аналогии в контейнере AKKA.
+
+[Pipeline обработки запроса в AKKA контейнере](https://user-images.githubusercontent.com/46300574/50806135-71b61280-1306-11e9-8094-2ed09280b652.png)
+
+![Pipeline обработки запроса в AKKA контейнере](https://user-images.githubusercontent.com/46300574/50806135-71b61280-1306-11e9-8094-2ed09280b652.png)
