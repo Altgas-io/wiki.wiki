@@ -7,6 +7,7 @@
 - [Иерархия целостности](https://github.com/Altgas-io/wiki/wiki/Hierarchy-of-the-Integrity/)
 - [Майнинг целостности](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Mining-of-the-Integrity/)
 - [ASIP-технологии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ASIP/)
+- [Альтернативный газ или токены](https://github.com/Altgas-io/wiki/wiki/ALTGAS-VS-Ethereum-Tokens/)
 
 **FUPE**
 - [ONTO.fabless-fupe](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%B0%D0%B7-FUPE)
