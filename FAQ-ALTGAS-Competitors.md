@@ -1,4 +1,4 @@
-1. Каналы Lightning Network VS Каналы ALTGAS
+1. **Каналы Lightning Network VS Каналы ALTGAS**
 
 Сеть **Lightning Network** реализует протокол маршрутизации **Onion** [[Onion Routing project](https://www.cypherpunks.ca/~iang/pubs/SphinxOR.pdf)], описывающий работу промежуточных узлов канала.
 
@@ -10,5 +10,12 @@
 - Каналы ALTGAS более быстры (строятся по методологии как и обычный сетевой роутинг - для массивной загрузки пакетами данных - транзакциями)
 - Каналы ALTGAS эффективно масштабируют сеть Ethereum (шардинг второй фазы)
 
+2. **MultiVAC - специализированные кластеры инструкций**
 
+Специализированные кластеры инструкций для Блокчейна и решение задачи шардинга.
+
+"We thus create our own specialized blockchain-dedicated instruction set
+ the [BISC](https://www.mtv.ac/) (**Blockchain Instruction Set Computer**)"
+
+В ALTGAS данный подход более широко трактуется, т.к. количество кластеров инструкций не ограничено.
  
