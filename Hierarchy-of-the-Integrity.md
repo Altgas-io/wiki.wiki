@@ -48,3 +48,7 @@ ALTGAS усложняет архитектуру Блокчейн-цепочек
 Таким образом, мы приходим к понятию
 
 ### Пирамида Целостности
+
+["Пирамида целостности" и майнинг целостности](https://user-images.githubusercontent.com/46300574/50862493-cd3adb80-13ac-11e9-9e59-b3eb192ef21e.png)
+
+![Пирамида целостности ALTGAS](https://user-images.githubusercontent.com/46300574/50862493-cd3adb80-13ac-11e9-9e59-b3eb192ef21e.png)
