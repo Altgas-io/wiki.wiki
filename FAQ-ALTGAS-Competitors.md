@@ -47,3 +47,11 @@ Htmlcoin можно условно считать ["light"-форком Ethereum
 
 **Вывод**: 
 ["Полумеры" по расширению EVM и расширению пространства газа.](https://www.htmlcoin.com/)
+
+6. **NeoVM**
+
+Выход "абстракции EVM" за пределы Блокчейна у [NEO](http://docs.neo.org/en-us/index.html ):
+
+"NeoVM can be ported to any blockchain or even **non-blockchain system used, increasing the utility of the smart contracts**."
+
+Аналогичный подход у ALTGAS - через концепцию "**VM decoupling**"
