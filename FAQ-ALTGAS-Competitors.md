@@ -39,3 +39,11 @@ eventually hybrid software/hardware implementation that utilizes P2P transaction
 Применение специализированных чипов в ALTGAS гораздо шире - в том числе и для контейнера виртуальных машин.
 Тем не менее, тенденция рынка на **trusted hardware** для Блокчейна уже очевидна.
 
+5. **Htmlcoin**
+
+Htmlcoin, как и ALTGAS, расширяет пространство газа виртуальной машины EVM, но не меняя саму каноническую Ethereum EVM.
+
+Htmlcoin можно условно считать ["light"-форком Ethereum](https://docs.wixstatic.com/ugd/d420c8_b9d99ea79d644ac783e73561ce4713bf.pdf), тогда как ALTGAS - "heavy"-форк по той же модели.
+
+**Вывод**: 
+["Полумеры" по расширению EVM и расширению пространства газа.](https://www.htmlcoin.com/)
