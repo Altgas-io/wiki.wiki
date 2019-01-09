@@ -28,6 +28,9 @@
 - [AL SEARCH-альтернативный поиск](https://github.com/Altgas-io/wiki/wiki/ALSEARCH/)
 - [AKKA-"контентный контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA-Content/)
 
+**Экономика**
+- [Матрица отраслей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Industry-Matrix/)
+
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
 - [ALTGAS-Whitepaper-RUS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper-Russian/)
