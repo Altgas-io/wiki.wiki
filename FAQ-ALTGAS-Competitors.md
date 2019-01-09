@@ -27,3 +27,15 @@
 Майнеры этого почти не замечают.
 
 AlGas будет нужен в Блокчейнах совершенно нового поколения, например, ориентированных на **реактивное программирование** (для сервисов массового обслуживания, когда даже небольшие TxFee станут сильно значимы для бизнеса).
+
+4. **Color Platform**
+
+ Свой чип для консенсуса и защиты приватных Блокчейн-данных пользователей:
+
+"The underlying consensus algorithm of Color’s DL (Distributed Ledger) layer employs
+eventually hybrid software/hardware implementation that utilizes P2P transactions and
+[cryptographically secure PUF chips](https://colors.org/)."
+
+Применение специализированных чипов в ALTGAS гораздо шире - в том числе и для контейнера виртуальных машин.
+Тем не менее, тенденция рынка на **trusted hardware** для Блокчейна уже очевидна.
+
