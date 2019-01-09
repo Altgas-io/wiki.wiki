@@ -55,3 +55,11 @@ Htmlcoin можно условно считать ["light"-форком Ethereum
 "NeoVM can be ported to any blockchain or even **non-blockchain system used, increasing the utility of the smart contracts**."
 
 Аналогичный подход у ALTGAS - через концепцию "**VM decoupling**"
+
+7. **Fantom foundation**
+
+Редкий случай - использование **регистровой виртуальной машины** для смарт контрактов.
+ALTGAS также использует регистровую машину (в то время как, Ethereum - стековую).
+
+Аналогично, как и ALTGAS, [FANTOM](https://fantom.foundation/) использует функциональный язык программирования. 
+
