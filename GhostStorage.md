@@ -34,7 +34,7 @@
 
 ## ALTGAS Security - дополнительная защита для ALTGAS VM ядра
 
-Рассмотрим требования для реализации ядра криптосейфа (**ALTGAS.Wallet**).
+Рассмотрим требования для реализации ядра криптосейфа ([ALTGAS.Wallet](https://github.com/Altgas-io/wiki/wiki/AWAL)).
 
 ### 1.1 Требования
 
