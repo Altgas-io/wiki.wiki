@@ -86,3 +86,8 @@ ALTGAS также использует регистровую машину (в �
 OWL ([BOSCoin](https://boscoin.io/)) : 
 
 **OWL for Web Ontology Language is being developed in the context of BOSCoin**. **The underlying computation model in OWL is Timed Automata, and hence bears some similarity with Scilla**. However, OWL advocates for pure functions without side effects, while Scilla is not purely functional and hence allows complex yet cleanly separated interactions with other contracts.
+
+10. University of Electronic Science and Technology of China
+- Кастомизация Ethereum EVM и новое ценообразование газа (научное исследование).
+
+[An Adaptive Gas Cost Mechanism for Ethereum to Defend Against Under-Priced DoS Attacks](https://www4.comp.polyu.edu.hk/~csxluo/DoSEVM.pdf) 
