@@ -91,3 +91,8 @@ OWL ([BOSCoin](https://boscoin.io/)) :
 - Кастомизация Ethereum EVM и новое ценообразование газа (научное исследование).
 
 [An Adaptive Gas Cost Mechanism for Ethereum to Defend Against Under-Priced DoS Attacks](https://www4.comp.polyu.edu.hk/~csxluo/DoSEVM.pdf) 
+
+11. **XAIN - Proof of Kernel Work**
+- Начало перехода к адаптивному консенсусу.
+
+Исследование [trade-offs between data security, availability, and cost.](https://xain.io/assets/downloads/xain-pokw-yellow-paper--v1.3.pdf)
