@@ -94,5 +94,6 @@ OWL ([BOSCoin](https://boscoin.io/)) :
 
 11. **XAIN - Proof of Kernel Work**
 - Начало перехода к адаптивному консенсусу на базе классического PoW.
+- Ввод доверенной среды Trusted Execution Environment (TEE) - прообраз "**майнинга целостности**" в ALTGAS
 
 Исследование [trade-offs between data security, availability, and cost.](https://xain.io/assets/downloads/xain-pokw-yellow-paper--v1.3.pdf)
