@@ -50,4 +50,8 @@
 
 После прохождения стадии инвестирования в Оракул ALTGAS-OLAP, начнется уже рабочая стадия EnergyCoin. Но до прохождения первой стадии необходимо также обеспечить гарантии сохранности инвестиций. Поэтому мы переходим к понятию “майнинг целостности”.
 
-EnergyCoin Flow 
+### EnergyCoin Flow 
+
+[EnergyCoin Flow как целостная система](https://user-images.githubusercontent.com/46300574/51063205-01abd300-160b-11e9-8af3-2edd265157f1.png)
+
+![ALTGAS EnergyCoin Flow](https://user-images.githubusercontent.com/46300574/51063205-01abd300-160b-11e9-8af3-2edd265157f1.png)
