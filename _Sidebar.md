@@ -31,6 +31,7 @@
 **Экономика**
 - [Матрица отраслей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Industry-Matrix/)
 - [Модель эмиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Coin-Emission/)
+- ["Энергетика" EnergyCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics/)
 
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
