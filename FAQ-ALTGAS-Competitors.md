@@ -97,3 +97,7 @@ OWL ([BOSCoin](https://boscoin.io/)) :
 - Ввод доверенной среды Trusted Execution Environment (TEE) - прообраз "**майнинга целостности**" в ALTGAS
 
 Исследование [trade-offs between data security, availability, and cost.](https://xain.io/assets/downloads/xain-pokw-yellow-paper--v1.3.pdf)
+
+12. **ARM and Intel**
+- Концепция TEE и [Hardware assisted security for Blockchain](https://asokan.org/asokan/research/Blockchains-and-hw-security.pdf)
+- Концепция [Fast off-chain transactions with TEEs](https://asokan.org/asokan/research/Blockchains-and-hw-security.pdf)
