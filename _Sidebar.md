@@ -27,7 +27,7 @@
 - [AKKA-"энергетический контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA/)
 - [AL SEARCH-альтернативный поиск](https://github.com/Altgas-io/wiki/wiki/ALSEARCH/)
 - [AKKA-"контентный контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA-Content/)
-- [Если бы Google и Yandex работали на ALTGAS](https://github.com/Altgas-io/wiki/wiki/If-Google-and-Yandex-worked-on-ALTGAS/)
+- [Если бы Google и Yandex работали на ALTGAS](https://github.com/Altgas-io/wiki/wiki/What-if-Google-or-Yandex-operated-on-ALTGAS/)
 
 **Экономика**
 - [Матрица отраслей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Industry-Matrix/)
