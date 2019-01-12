@@ -18,7 +18,7 @@
 
 ### Пример - GOOGLE
 
-[Если бы Google или Yandex работали на ALTGAS](https://github.com/Altgas-io/wiki/wiki/If-Google-and-Yandex-worked-on-ALTGAS)
+[Если бы Google или Yandex работали на ALTGAS](https://github.com/Altgas-io/wiki/wiki/What-if-Google-or-Yandex-operated-on-ALTGAS)
 
 Допустим, что мы хотим осуществить эмиссию новой монеты в эквиваленте $1 млрд. в год, чтобы построить капитализацию EnergyCoin такого же порядка.
 
