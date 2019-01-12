@@ -81,3 +81,9 @@ FUPE-газ должен быть основан на всех последни�
 
 И в эту цепочку могут быть встроены новые алгоритмы.
 Например, алгоритм аппаратного фильтра рекламы (у Apple есть такой патент!).
+
+**4. ALTGAS.FUPE.TLB.DTLB**
+
+[FUPE.TLB.DTLB](https://user-images.githubusercontent.com/46300574/51071887-64cc5280-1669-11e9-96ed-8c6ba51daf53.png)
+
+![FUPE.TLB.DTLB](https://user-images.githubusercontent.com/46300574/51071887-64cc5280-1669-11e9-96ed-8c6ba51daf53.png)
