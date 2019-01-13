@@ -36,6 +36,7 @@
 - [Потенциальный спрос от Google](https://github.com/Altgas-io/wiki/wiki/The-buying-power-of-Google/)
 
 **[R&D](https://github.com/Altgas-io/wiki/wiki/R&D)**
+[EnergyCoin введение](https://github.com/Altgas-io/wiki/wiki/EnergyCoin-introduction-R&D) & [roadmap](https://github.com/Altgas-io/wiki/wiki/EnergyCoin-roadmap)
 
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
