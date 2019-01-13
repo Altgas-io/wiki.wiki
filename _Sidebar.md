@@ -33,6 +33,7 @@
 - [Матрица отраслей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Industry-Matrix/)
 - [Модель эмиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Coin-Emission/)
 - ["Энергетика" для EnergyCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics/)
+- [Потенциальный спрос от Google](https://github.com/Altgas-io/wiki/wiki/The-buying-power-of-Google/)
 
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
