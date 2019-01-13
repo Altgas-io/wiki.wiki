@@ -2,7 +2,7 @@
 
 - [EnergyCoin 1.0](#energycoin-10)
   - [<strong>Phase 0</strong>: Without Blockchain and without consensus](#without-blockchain-and-without-consensus)
-  - [<strong>Phase 1</strong>: Майнинг целостности](#Майнинг-целостности)
+  - [<strong>Phase 1</strong>: Mining of the integrity](#mining-of-the-integrity)
   - [<strong>Phase 2</strong>: С Блокчейном и с консенсусом](#)
 
 ## EnergyCoin 1.0
@@ -13,4 +13,4 @@
 - Запуск AKKA контейнера
 - Запуск Оракула
 
-### Майнинг целостности
+### Mining of the integrity
