@@ -12,3 +12,6 @@
 
 ### Cost of energy in Google
 
+[Cost of energy in Google](https://user-images.githubusercontent.com/46300574/51080478-a6064600-16ed-11e9-8fc7-7acd0e856980.png)
+
+![Cost of energy in Google](https://user-images.githubusercontent.com/46300574/51080478-a6064600-16ed-11e9-8fc7-7acd0e856980.png)
