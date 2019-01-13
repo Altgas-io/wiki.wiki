@@ -50,7 +50,7 @@
 **Есть ли научная экспертиза подхода F8?**
 
 ✔️ 
-- Да. Частично похожая концепция:
+- Да. Есть частично похожая концепция:
 
 [Avoiding theft using trusted computing](https://bitcointalk.org/index.php?topic=67508.0)
 
