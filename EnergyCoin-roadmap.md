@@ -7,7 +7,7 @@
 
 ## EnergyCoin 1.0
 
-### Без Блокчейна и без консенсуса
+### Without Blockchain and without consensus
 - Прототип FUPE Core
 - Запуск GPS протокола
 - Запуск AKKA контейнера
