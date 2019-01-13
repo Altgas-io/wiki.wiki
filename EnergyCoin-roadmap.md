@@ -1,7 +1,7 @@
 Дорожная карта для создания прототипа EnergyCoin на базе ALTGAS 
 
 - [EnergyCoin 1.0](#energycoin-10)
-  - [<strong>Phase 0</strong>: Без Блокчейна и без консенсуса](#Без-Блокчейна-и-без-консенсуса)
+  - [<strong>Phase 0</strong>: Without Blockchain and without consensus](#)
   - [<strong>Phase 1</strong>: Майнинг целостности](#Майнинг-целостности)
   - [<strong>Phase 2</strong>: С Блокчейном и с консенсусом](#)
 
