@@ -45,8 +45,12 @@
 
 ### Вопрос 6
 **Есть ли научная экспертиза подхода F8?**
-- Да. Частично похожая концепция ("**F8**" добавляет еще значительную инновацию):
+
+✔️ 
+- Да. Частично похожая концепция:
 
 [Avoiding theft using trusted computing](https://bitcointalk.org/index.php?topic=67508.0)
 
 [bcflick - using TPM's and Trusted Computing to strengthen Bitcoin wallets](https://bitcointalk.org/index.php?topic=154290.0)
+
+"**F8**" добавляет еще значительную инновацию к данным идеям. 
