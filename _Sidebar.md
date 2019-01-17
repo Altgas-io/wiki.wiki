@@ -36,6 +36,7 @@
 - [Модель эмиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Coin-Emission/)
 - ["Энергетика" для EnergyCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics/)
 - [Потенциальный спрос от Google](https://github.com/Altgas-io/wiki/wiki/The-buying-power-of-Google/)
+- ["Частная собственность" на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Blockchain-private-equity/)
 
 **[R&D](https://github.com/Altgas-io/wiki/wiki/R&D)**
 
