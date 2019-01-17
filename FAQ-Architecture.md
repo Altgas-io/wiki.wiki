@@ -209,7 +209,7 @@ GPS протокол должен обеспечивать "туннелиров
 [Energy Efficient Instruction Decoding in Application-Specific Instruction-Set Processors](http://nemertes.lis.upatras.gr/jspui/bitstream/10889/6295/1/Christos%20Kargas%20Master%20Thesis.pdf)
 
 ### Вопрос 19
-Какой ASIP-софт можно использовать для генерации VM ядер?
+**Какой ASIP-софт можно использовать для генерации VM ядер?**
 
 ✔️
 Например, LISATek.
