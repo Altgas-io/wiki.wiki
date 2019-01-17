@@ -40,6 +40,7 @@
 **[R&D](https://github.com/Altgas-io/wiki/wiki/R&D)**
 
 - [EnergyCoin введение](https://github.com/Altgas-io/wiki/wiki/EnergyCoin-introduction-R&D) & [roadmap](https://github.com/Altgas-io/wiki/wiki/EnergyCoin-roadmap)
+- [F8 введение](https://github.com/Altgas-io/wiki/wiki/F8-introduction-R&D)
 
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
