@@ -204,4 +204,6 @@ GPS протокол должен обеспечивать "туннелиров
 
 **2012**
 
+**1. Christos I. Kargas**
+
 [Energy Efficient Instruction Decoding in Application-Specific Instruction-Set Processors](http://nemertes.lis.upatras.gr/jspui/bitstream/10889/6295/1/Christos%20Kargas%20Master%20Thesis.pdf)
