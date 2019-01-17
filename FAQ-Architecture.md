@@ -195,3 +195,13 @@ GPS протокол должен обеспечивать "туннелиров
 
 ✔️
 - Масштабные деревья должны экспортироваться из графовых баз данных (например, [[Neo4j Graph Platform](https://neo4j.com/)]). Такие базы можно получить, например, из официальных источников. А затем уже "включается" генерация кода по шаблонам.
+
+### Вопрос 18
+**Где можно узнать про модели потребления энергии VM-ядрами (если мы строим EnergyCoin)?**
+
+✔️
+Статьи и диссертации на данную тему:
+
+**2012**
+
+[Energy Efficient Instruction Decoding in Application-Specific Instruction-Set Processors](http://nemertes.lis.upatras.gr/jspui/bitstream/10889/6295/1/Christos%20Kargas%20Master%20Thesis.pdf)
