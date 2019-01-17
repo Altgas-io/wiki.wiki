@@ -31,9 +31,9 @@
 
 - Оракул отображается непосредственно на пул из виртуальных машин Блокчейн цепочки
 
-[Отображение Оракула на VM](https://user-images.githubusercontent.com/46300574/51339084-90ea3800-1a9c-11e9-93ed-27c02a45b3a0.png)
+[Отображение Оракула на VM](https://user-images.githubusercontent.com/46300574/51339356-4e752b00-1a9d-11e9-804f-cb0ec7c4555d.png)
 
-![Отображение ALTGAS-OLAP на Блокчейн](https://user-images.githubusercontent.com/46300574/51339084-90ea3800-1a9c-11e9-93ed-27c02a45b3a0.png)
+![Отображение ALTGAS-OLAP на Блокчейн](https://user-images.githubusercontent.com/46300574/51339356-4e752b00-1a9d-11e9-804f-cb0ec7c4555d.png)
 
 ### Вопрос 4
 
