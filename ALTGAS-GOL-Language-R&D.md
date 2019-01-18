@@ -10,3 +10,18 @@
 algas_definition - 
 
 **statements**
+
+***
+statements 
+
+**statements statement | statement**
+
+***
+
+statement
+
+**IF (expr) statement**
+
+**| IF (expr) statement ELSE statement**
+
+**| vars = expr;**
