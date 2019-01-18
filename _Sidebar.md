@@ -42,6 +42,7 @@
 
 - [EnergyCoin введение](https://github.com/Altgas-io/wiki/wiki/EnergyCoin-introduction-R&D) & [roadmap](https://github.com/Altgas-io/wiki/wiki/EnergyCoin-roadmap)
 - [F8 введение](https://github.com/Altgas-io/wiki/wiki/F8-introduction-R&D)
+- [FUPE-Core разработка](https://github.com/Altgas-io/wiki/wiki/ALTGAS-FUPE-Core-R&D)
 - [FPGA реализация VM](https://github.com/Altgas-io/wiki/wiki/ALTGAS-FPGA-for-VM-R&D)
 
 **Whitepaper**
