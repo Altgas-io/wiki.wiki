@@ -113,3 +113,19 @@ ALTGAS защищает систему от массового обмана ма
 Скорее всего, только при переходе на аппаратный уровень, адаптивный консенсус заработает в полную силу и станут возможны полноценные масс-сервисы. 
 
 Поэтому, аппаратная реализация VM и других блоков очень важна для ALTGAS.
+
+### Вопрос 10
+**Научные подтверждения ALTGAS концепции роутинга**
+
+Например, SDN-подход к описанию "decoupling VM":
+
+"In Ethereum, smart contracts run in a sand-boxed Ethereum Virtual Machine
+(EVM) and every operation executed in the EVM has to be paid for to prevent
+Denial-of-Service (DoS) attacks.
+SDN characteristics provide better network visibility **by decoupling the control**
+**plane from the data plane** and by the centralized management to perform
+tasks such as network diagnosis and troubleshooting [9]. 
+
+In addition to SDN, the OpenFlow protocol [11] leverages network management by providing a programmable and standardized interface between the data plane and the control plane."
+
+[A Blockchain-Based Architecture for Collaborative DDoS Mitigation with Smart Contracts](https://www.springer.com/cda/content/document/cda_downloaddocument/9783319607733-c2.pdf?SGWID=0-0-45-1609389-p180909480)
