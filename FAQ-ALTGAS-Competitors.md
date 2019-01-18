@@ -101,3 +101,9 @@ OWL ([BOSCoin](https://boscoin.io/)) :
 12. **ARM and Intel**
 - Концепция TEE и [Hardware assisted security for Blockchain](https://asokan.org/asokan/research/Blockchains-and-hw-security.pdf)
 - Концепция [Fast off-chain transactions with TEEs](https://asokan.org/asokan/research/Blockchains-and-hw-security.pdf)
+
+13. **Zilliqa**
+
+[Zilliqa плотно изучает опыт Monero по приватным транзакциям](https://www.meetup.com/ru-RU/Ethereum-Singapore/events/251981614/)
+
+Учитывая возможности по перемешиванию и гибридизации газа (AlGas), ALTGAS еще значительно усилит текущую модель приватных транзакций.
