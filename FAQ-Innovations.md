@@ -115,9 +115,9 @@ ALTGAS защищает систему от массового обмана ма
 Поэтому, аппаратная реализация VM и других блоков очень важна для ALTGAS.
 
 ### Вопрос 10
-**Научные подтверждения ALTGAS концепции роутинга**
+**Научные подтверждения для ALTGAS концепции роутинга**
 
-Например, SDN-подход к описанию "decoupling VM":
+✔️ Например, SDN-подход к описанию "decoupling VM":
 
 "In Ethereum, smart contracts run in a sand-boxed Ethereum Virtual Machine
 (EVM) and every operation executed in the EVM has to be paid for to prevent
@@ -127,5 +127,9 @@ SDN characteristics provide better network visibility **by decoupling the contro
 tasks such as network diagnosis and troubleshooting [9]. 
 
 In addition to SDN, the OpenFlow protocol [11] leverages network management by providing a programmable and standardized interface between the data plane and the control plane."
+
+[VM decoupling](https://user-images.githubusercontent.com/46300574/51384740-46190080-1b2e-11e9-9051-c0a02fdcbc78.png)
+
+![VM decoupling](https://user-images.githubusercontent.com/46300574/51384740-46190080-1b2e-11e9-9051-c0a02fdcbc78.png)
 
 [A Blockchain-Based Architecture for Collaborative DDoS Mitigation with Smart Contracts](https://www.springer.com/cda/content/document/cda_downloaddocument/9783319607733-c2.pdf?SGWID=0-0-45-1609389-p180909480)
