@@ -48,4 +48,9 @@ var
 
 ***
 
+vars
+
+**vars, var**
+
+**| var**
 
