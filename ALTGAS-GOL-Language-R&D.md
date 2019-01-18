@@ -5,7 +5,7 @@
 ### Язык GOL описывает использование FUPE вычислителей узлами дерева ALTGAS Tree 
 [[ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP)]
 
-**Правила и определения GOL:**
+### Правила и определения GOL:
 ***
        
 algas_definition - 
