@@ -4,7 +4,7 @@
 
 ### Язык GOL описывает использование FUPE вычислителей узлами дерева ALTGAS Tree
 
-**Правило**
+**Правила и определения:**
 ***
        
 algas_definition - 
@@ -35,4 +35,16 @@ statement
 **statement**
 
 **| {statements}**
+
+***
+var
+
+**ID**
+
+**| ID [expr]**
+
+**| ID [expr FOR expr]**
+
+***
+
 
