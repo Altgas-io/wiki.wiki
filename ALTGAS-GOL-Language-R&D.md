@@ -2,9 +2,10 @@
 Формальное описание языка GOL для генерации виртуальных машин в ALTGAS
 
 
-### Язык GOL описывает использование FUPE вычислителей узлами дерева ALTGAS Tree
+### Язык GOL описывает использование FUPE вычислителей узлами дерева ALTGAS Tree 
+[[ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP)]
 
-**Правила и определения:**
+**Правила и определения GOL:**
 ***
        
 algas_definition - 
