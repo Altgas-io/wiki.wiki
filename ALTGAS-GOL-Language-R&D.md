@@ -1,4 +1,4 @@
-## Global Ontology Language
+## Global Ontology Language - GOL
 Формальное описание языка GOL для генерации виртуальных машин в ALTGAS
 
 
