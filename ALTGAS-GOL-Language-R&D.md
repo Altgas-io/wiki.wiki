@@ -25,3 +25,14 @@ statement
 **| IF (expr) statement ELSE statement**
 
 **| vars = expr;**
+
+**| ID (args);**
+
+**| THROW args;**
+
+**| REPEAT var FROM expr FOR expr**
+
+**statement**
+
+**| {statements}**
+
