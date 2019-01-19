@@ -47,6 +47,7 @@
 - [FPGA реализация VM](https://github.com/Altgas-io/wiki/wiki/ALTGAS-FPGA-for-VM-R&D)
 - [GOL язык](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOL-Language-R&D)
 - [Секьюрное хранилище GSS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOLOS-Secured-Storage-R&D)
+- [Форматы VM и FUPE-Core](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Turing-Complete-FUPE-Core-R&D)
 
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
