@@ -123,3 +123,19 @@ Zilliqa делает, упрощенно говоря, "**супер-компь�
 "ZILLIQA focuses on specific applications with requirements not met today. 
 
 1) Computation with parallelizable computation load: Scientific computing over large data is a typical example where one requires a large amount of distributed computing power. Moreover, **most of these computations are highly parallelizable**, examples include linear algebra operations on large matrices, **search in the sea of huge amount of data** and simulation on a large dataset among others. ZILLIQA provides such computing tasks an inexpensive and short turnaround alternative. Moreover, with the right incentive in place with **computational sharding**, and security budgeting ZILLIQA can be leveraged as a readily available and highly reliable resource for such heavy computation load. "
+
+15. **Brahma OS**
+
+Еще одна система тагетирует "**Relay-уровень**"
+
+[(на этот раз через специализированный Blockchain-OS)](https://medium.com/brahmalabs/brahma-os-the-decentralized-value-operation-system-is-coming-7a19f0c5dc9c)
+
+В полку адептов "Polkadot-идей" все прибывает, что неизбежно приведет к новому витку оптимизаций.
+
+Чем, в том числе, занимается и ALTGAS [].
+
+Однако, оригинальная статья Виталика Бутерина про "**Relay layer**" (еще до Polkadot-эпохи):
+
+["Chain Interoperability Vitalik Buterin September 9, 2016"](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf)
+
+**ALTGAS также разрабатывает свою OS.**
