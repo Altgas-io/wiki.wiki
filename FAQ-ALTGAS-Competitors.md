@@ -1,4 +1,4 @@
-## Обзор конкурентов ALTGAS
+## Обзор "конкурентов" ALTGAS
 
 1. **Каналы Lightning Network VS Каналы ALTGAS**
 
