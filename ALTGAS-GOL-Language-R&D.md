@@ -86,3 +86,17 @@ nested_expr
 args
 
 **expr | expr, args**
+
+
+***
+monop
+
+~ | - | **NOT | INT**
+
+***
+
+op
+
+**+ | - | * | & | ^ | OR | XOR | AND | >> | << | >= | <= | == | != | > | <**
+
+***
