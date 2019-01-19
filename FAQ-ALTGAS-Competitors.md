@@ -1,3 +1,5 @@
+## Обзор конкурентов ALTGAS
+
 1. **Каналы Lightning Network VS Каналы ALTGAS**
 
 Сеть **Lightning Network** реализует протокол маршрутизации **Onion** [[Onion Routing project](https://www.cypherpunks.ca/~iang/pubs/SphinxOR.pdf)], описывающий работу промежуточных узлов канала.
