@@ -107,3 +107,19 @@ OWL ([BOSCoin](https://boscoin.io/)) :
 [Zilliqa плотно изучает опыт Monero по приватным транзакциям](https://www.meetup.com/ru-RU/Ethereum-Singapore/events/251981614/)
 
 Учитывая возможности по перемешиванию и гибридизации газа (AlGas), ALTGAS еще значительно усилит текущую модель приватных транзакций.
+
+14. **Zilliqa** (Singapore) - **концепция смарт-контрактов и шардинга, очень близкая к ALTGAS**
+
+["Computational Sharding using Dataflow Paradigm"](https://docs.zilliqa.com/whitepaper.pdf)
+
+Zilliqa делает, упрощенно говоря, "**супер-компьютер на Блокчейне**".
+
+Т.е. предлагает **новый способ продажи вычислений** (как и ALTGAS).
+
+Интересно, кто первый научится эффективно защищать и продавать не только вычисления, но и данные на Блокчейне (данные намного проще украсть)?
+
+**ALTGAS также работает над проблемой данных и параллельных вычислений в консенсусе.**
+
+"ZILLIQA focuses on specific applications with requirements not met today. 
+
+1) Computation with parallelizable computation load: Scientific computing over large data is a typical example where one requires a large amount of distributed computing power. Moreover, **most of these computations are highly parallelizable**, examples include linear algebra operations on large matrices, **search in the sea of huge amount of data** and simulation on a large dataset among others. ZILLIQA provides such computing tasks an inexpensive and short turnaround alternative. Moreover, with the right incentive in place with **computational sharding**, and security budgeting ZILLIQA can be leveraged as a readily available and highly reliable resource for such heavy computation load. "
