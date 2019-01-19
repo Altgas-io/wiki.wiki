@@ -63,3 +63,20 @@ expr
 **| nested_expr op nested_expr**
 
 **| monop nested_expr**
+
+***
+
+nested_expr
+
+**var**
+
+**| DECNUM | HEXNUM | BINNUM**
+
+**| ID (args)**
+
+**| (nested_expr)**
+
+**| (nested_expr op nested_expr)**
+
+**| (monop nested_expr)**
+
