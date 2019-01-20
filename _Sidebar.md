@@ -59,5 +59,6 @@
 - [FAQ-Экономика](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics/)
 - [FAQ-Конкуренты](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Competitors/)
 - [FAQ-Приложения](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Real-Life-Applications/)
+- [FAQ-Экосистема](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Ecosystem/)
 - [FAQ-Инвестиции](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Investments/)
 - [FAQ-Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics-Eng/)
