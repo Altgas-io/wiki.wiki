@@ -32,6 +32,7 @@
 - [ALTGAS для голосования](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Voting-on-Blockchain/)
 
 **Экономика**
+- [Кантономика](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Kantonomics/)
 - [Матрица отраслей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Industry-Matrix/)
 - [Модель эмиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Coin-Emission/)
 - ["Энергетика" для EnergyCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics/)
