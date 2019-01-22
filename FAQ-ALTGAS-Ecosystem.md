@@ -8,6 +8,8 @@
 
 - VLIW архитектура VEX (изначальная разработка VLIW в HP) - [[ρ-VEX Project (The Dynamically Reconfigurable VLIW Processor)](http://rvex.ewi.tudelft.nl/)]
 
+***
+
 ### Вопрос 2
 **Какие ASIP-языки существуют? Какие есть мировые поставщики ASIP софта?**
 
@@ -18,5 +20,13 @@
 - Язык nML - Retarget (ADL nML), слился с Synopsys 
 - Язык GOL (платформа ALTGAS)
  
+***
+### Вопрос 3
+**Какой софт можно использовать для точной калибровки потребления энергии AlGas'ом? 
+Ведь мы строим "EnergyCoin" и нужно знать точную энергоемкость и себестоимость газа (особенно в HW-варианте).**
 
+✔️ Например:
+
+- DoceaPower (Приобретена Intel'ом) - [Intel® Docea™ solutions](https://www.intel.com/content/www/us/en/system-modeling-and-simulation/docea/overview.html)
  
+***
