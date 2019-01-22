@@ -6,7 +6,9 @@
 
 Некоторые из них могут быть использованы не только для FUPE-пространства, но и для создания независимого модуля KANT в ALTGAS.
 
-- VLIW архитектура VEX (изначальная разработка VLIW в HP) - [[ρ-VEX Project (The Dynamically Reconfigurable VLIW Processor)](http://rvex.ewi.tudelft.nl/)]
+- VLIW архитектура **VEX** (изначальная разработка VLIW в HP) - [[ρ-VEX Project (The Dynamically Reconfigurable VLIW Processor)](http://rvex.ewi.tudelft.nl/)]
+
+- **RISC-V** [[RISC-V Foundation | Instruction Set Architecture (ISA)](https://riscv.org/)]
 
 ***
 
