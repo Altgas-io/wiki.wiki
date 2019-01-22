@@ -152,4 +152,8 @@ In addition to SDN, the OpenFlow protocol [11] leverages network management by p
 
 - На практической и теоретической невозможности "взломать" защиту F8 [[Пространство F8](https://github.com/Altgas-io/wiki/wiki/F8-introduction-R&D)] за время "майнинга" новой порции объектов Оракула (т.е. нового блока).
 
-- На непрерывном росте фундаментальной сложности F8
+- На непрерывном росте фундаментальной сложности F8.
+
+[Рост капитализации контейнера AKKA](https://user-images.githubusercontent.com/46300574/51071970-9b569d00-166a-11e9-99bf-90d53d921785.png)
+
+![F8 - ключевая функция для "майнинга целостности"](https://user-images.githubusercontent.com/46300574/51071970-9b569d00-166a-11e9-99bf-90d53d921785.png)
