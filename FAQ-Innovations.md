@@ -157,3 +157,8 @@ In addition to SDN, the OpenFlow protocol [11] leverages network management by p
 [Рост капитализации контейнера AKKA](https://user-images.githubusercontent.com/46300574/51071970-9b569d00-166a-11e9-99bf-90d53d921785.png)
 
 ![F8 - ключевая функция для "майнинга целостности"](https://user-images.githubusercontent.com/46300574/51071970-9b569d00-166a-11e9-99bf-90d53d921785.png)
+
+### Вопрос 13
+**Вообще, кто такой "майнер" в ALTGAS? В чем основная инновация?**
+
+✔️ 
