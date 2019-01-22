@@ -12,6 +12,8 @@
 - Каналы ALTGAS более быстры (строятся по методологии как и обычный сетевой роутинг - для массивной загрузки пакетами данных - транзакциями)
 - Каналы ALTGAS эффективно масштабируют сеть Ethereum (шардинг второй фазы)
 
+***
+
 2. **MultiVAC - специализированные кластеры инструкций**
 
 Специализированные кластеры инструкций для Блокчейна и решение задачи шардинга.
@@ -21,6 +23,8 @@
 
 В ALTGAS данный подход более широко трактуется, т.к. количество кластеров инструкций не ограничено.
 
+***
+
 3. **ETHEREUM**
 
 **В Ethereum AlGas не очень нужен** (на данный момент при активном PoW майнинге).
@@ -29,6 +33,8 @@
 Майнеры этого почти не замечают.
 
 AlGas будет нужен в Блокчейнах совершенно нового поколения, например, ориентированных на **реактивное программирование** (для сервисов массового обслуживания, когда даже небольшие TxFee станут сильно значимы для бизнеса).
+
+***
 
 4. **Color Platform**
 
@@ -41,6 +47,8 @@ eventually hybrid software/hardware implementation that utilizes P2P transaction
 Применение специализированных чипов в ALTGAS гораздо шире - в том числе и для контейнера виртуальных машин.
 Тем не менее, тенденция рынка на **trusted hardware** для Блокчейна уже очевидна.
 
+***
+
 5. **Htmlcoin**
 
 Htmlcoin, как и ALTGAS, расширяет пространство газа виртуальной машины EVM, но не меняя саму каноническую Ethereum EVM.
@@ -50,6 +58,8 @@ Htmlcoin можно условно считать ["light"-форком Ethereum
 **Вывод**: 
 ["Полумеры" по расширению EVM и расширению пространства газа.](https://www.htmlcoin.com/)
 
+***
+
 6. **NeoVM**
 
 Выход "абстракции EVM" за пределы Блокчейна у [NEO](http://docs.neo.org/en-us/index.html ):
@@ -58,12 +68,16 @@ Htmlcoin можно условно считать ["light"-форком Ethereum
 
 Аналогичный подход у ALTGAS - через концепцию "**VM decoupling**"
 
+***
+
 7. **Fantom foundation**
 
 Редкий случай - использование **регистровой виртуальной машины** для смарт контрактов.
 ALTGAS также использует регистровую машину (в то время как, Ethereum - стековую).
 
 Аналогично, как и ALTGAS, [FANTOM](https://fantom.foundation/) использует функциональный язык программирования. 
+
+***
 
 8. **hpb-project**
 
@@ -79,6 +93,8 @@ ALTGAS также использует регистровую машину (в �
 
 Потенциально, HPB может стать и участником ALTGAS экосистемы (уже готовые IP блоки для FUPE пространства).
 
+***
+
 9. **BOSCoin**
 
 - Как и ALTGAS, монета на основе онтологий (OWL)
@@ -89,10 +105,14 @@ OWL ([BOSCoin](https://boscoin.io/)) :
 
 **OWL for Web Ontology Language is being developed in the context of BOSCoin**. **The underlying computation model in OWL is Timed Automata, and hence bears some similarity with Scilla**. However, OWL advocates for pure functions without side effects, while Scilla is not purely functional and hence allows complex yet cleanly separated interactions with other contracts.
 
+***
+
 10. **University of Electronic Science and Technology of China**
 - Кастомизация Ethereum EVM и новое ценообразование газа (научное исследование).
 
 [An Adaptive Gas Cost Mechanism for Ethereum to Defend Against Under-Priced DoS Attacks](https://www4.comp.polyu.edu.hk/~csxluo/DoSEVM.pdf) 
+
+***
 
 11. **XAIN - Proof of Kernel Work**
 - Начало перехода к адаптивному консенсусу на базе классического PoW.
@@ -100,15 +120,21 @@ OWL ([BOSCoin](https://boscoin.io/)) :
 
 Исследование [trade-offs between data security, availability, and cost.](https://xain.io/assets/downloads/xain-pokw-yellow-paper--v1.3.pdf)
 
+***
+
 12. **ARM and Intel**
 - Концепция TEE и [Hardware assisted security for Blockchain](https://asokan.org/asokan/research/Blockchains-and-hw-security.pdf)
 - Концепция [Fast off-chain transactions with TEEs](https://asokan.org/asokan/research/Blockchains-and-hw-security.pdf)
+
+***
 
 13. **Zilliqa**
 
 [Zilliqa плотно изучает опыт Monero по приватным транзакциям](https://www.meetup.com/ru-RU/Ethereum-Singapore/events/251981614/)
 
 Учитывая возможности по перемешиванию и гибридизации газа (AlGas), ALTGAS еще значительно усилит текущую модель приватных транзакций.
+
+***
 
 14. **Zilliqa** (Singapore) - **концепция смарт-контрактов и шардинга, очень близкая к ALTGAS**
 
@@ -126,6 +152,8 @@ Zilliqa делает, упрощенно говоря, "**супер-компь�
 
 1) Computation with parallelizable computation load: Scientific computing over large data is a typical example where one requires a large amount of distributed computing power. Moreover, **most of these computations are highly parallelizable**, examples include linear algebra operations on large matrices, **search in the sea of huge amount of data** and simulation on a large dataset among others. ZILLIQA provides such computing tasks an inexpensive and short turnaround alternative. Moreover, with the right incentive in place with **computational sharding**, and security budgeting ZILLIQA can be leveraged as a readily available and highly reliable resource for such heavy computation load. "
 
+***
+
 15. **Brahma OS**
 
 Еще одна система тагетирует "**Relay-уровень**"
@@ -141,5 +169,7 @@ Zilliqa делает, упрощенно говоря, "**супер-компь�
 ["Chain Interoperability Vitalik Buterin September 9, 2016"](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf)
 
 **ALTGAS также разрабатывает свою OS.**
+
+***
 
 16. **GOYA**
