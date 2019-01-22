@@ -135,12 +135,12 @@ In addition to SDN, the OpenFlow protocol [11] leverages network management by p
 [A Blockchain-Based Architecture for Collaborative DDoS Mitigation with Smart Contracts](https://www.springer.com/cda/content/document/cda_downloaddocument/9783319607733-c2.pdf?SGWID=0-0-45-1609389-p180909480)
 
 ### Вопрос 11
-**Какая основная функция Майнинга целостности?**
+**Какая основная функция [Майнинга целостности](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Mining-of-the-Integrity/)?**
 
 ✔️ 
 Основных функций две:
 
-- Создание системы закрепления владения (владение "плоскостью" Оракула, владение узлами на плоскости Оракула, т.е. AlGas-ом, владение собранными виртуальными машинами).
+- Создание системы **закрепления владения** (владение "плоскостью" Оракула, владение узлами на плоскости Оракула, т.е. AlGas-ом, владение собранными виртуальными машинами).
 
 - Поддержание целостности объектов Оракула (т.е. невозможности их фальсификации).
 
