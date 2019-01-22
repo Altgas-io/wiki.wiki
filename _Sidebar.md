@@ -38,7 +38,6 @@
 - ["Энергетика" для EnergyCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics/)
 - [Потенциальный спрос от Google](https://github.com/Altgas-io/wiki/wiki/The-buying-power-of-Google/)
 - ["Частная собственность" на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Blockchain-private-equity/)
-- [Создание ALTGAS сервиса](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Service-DesignFlow/)
 
 **[R&D](https://github.com/Altgas-io/wiki/wiki/R&D)**
 
@@ -49,6 +48,10 @@
 - [GOL язык](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOL-Language-R&D)
 - [Секьюрное хранилище GSS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOLOS-Secured-Storage-R&D)
 - [Форматы VM и FUPE-Core](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Turing-Complete-FUPE-Core-R&D)
+
+**[ALTGAS FLOWS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-FLOWS)**
+- [Создание ALTGAS сервиса](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Service-DesignFlow/)
+- [ContentFlow](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ContentFlow)
 
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
