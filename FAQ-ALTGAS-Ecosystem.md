@@ -20,6 +20,7 @@
 
 - Язык PPDL (МФТИ, Россия)
 - Язык nML - Retarget (ADL nML), слился с Synopsys 
+- Язык Codasip [[Custom Processors](https://www.codasip.com/)]
 - Язык GOL (платформа ALTGAS)
  
 ***
