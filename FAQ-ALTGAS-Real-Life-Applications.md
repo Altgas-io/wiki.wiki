@@ -94,7 +94,7 @@ ALTGAS формирует "ноосферу", записывая глобаль�
 
 7. **Крипто-карты (CRYPTO CARDs)**
 
-Агент (**ALTGAS.Agent**) на базе F8-TPM ядра кошелька AWAL может гарантировать встроенную безопасность для карт (embedded версия для AWAL).
+Агент (**ALTGAS.Agent**) на базе [F8-TPM](https://github.com/Altgas-io/wiki/wiki/F8-introduction-R&D) ядра кошелька AWAL может гарантировать встроенную безопасность для карт (embedded версия для AWAL).
 
 **Конкуренты:** 
 
