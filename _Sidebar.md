@@ -49,6 +49,7 @@
 - [GOL язык](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOL-Language-R&D)
 - [Секьюрное хранилище GSS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOLOS-Secured-Storage-R&D)
 - [Форматы VM и FUPE-Core](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Turing-Complete-FUPE-Core-R&D)
+- ["Глубокие онтологии" для ALSEARCH](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Deep-ONTO-for-ALSEARCH-R&D)
 
 **[ALTGAS FLOWS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-FLOWS)**
 - [Создание ALTGAS сервиса](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Service-DesignFlow/)
