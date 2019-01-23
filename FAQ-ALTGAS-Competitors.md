@@ -188,4 +188,6 @@ trilemma. **IOTA proposes tangle to increase the parallelism but it lacks a toke
 **secure.** EOS combines DPoS and PBFT with the tradeoff of decentralization. Hedera is secure and scalable,
 but its liveness is not guaranteed."
 
-ALTGAS предлагает и супер-эффективную модель "токенов" (газа AlGas) и решает проблему security для IoT при помощи AWAL кошельков с F8 технологией.
+ALTGAS предлагает и супер-эффективную модель "токенов" (газа AlGas) и решает проблему security для IoT при помощи AWAL кошельков с F8 технологией [[AWAL & F8](https://github.com/Altgas-io/wiki/wiki/AWAL)].
+
+***
