@@ -173,3 +173,19 @@ Zilliqa делает, упрощенно говоря, "**супер-компь�
 ***
 
 16. **GOYA**
+
+***
+
+17. **IOTA**
+
+IOTA - конкурент ALTGAS в области IoT решений.
+
+У IOTA есть определенные слабости:
+
+"Some blockchain systems claim they have solved the scalability problem; e.g. the well-known IOTA, EOS,
+and Hedera. But each one still compromises some properties of safety, liveness, and fault-tolerance or the
+trilemma. **IOTA proposes tangle to increase the parallelism but it lacks a token economy model and is less**
+**secure.** EOS combines DPoS and PBFT with the tradeoff of decentralization. Hedera is secure and scalable,
+but its liveness is not guaranteed."
+
+ALTGAS предлагает и супер-эффективную модель "токенов" (газа AlGas) и решает проблему security для IoT при помощи AWAL кошельков с F8 технологией.
