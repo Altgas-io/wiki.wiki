@@ -178,7 +178,7 @@ Zilliqa делает, упрощенно говоря, "**супер-компь�
 
 17. **IOTA**
 
-IOTA - конкурент ALTGAS в области IoT решений.
+IOTA - конкурент ALTGAS в области IoT решений [[ALTGAS IoT](https://github.com/Altgas-io/wiki/wiki/ALTGAS-IoT)].
 
 У IOTA есть определенные слабости:
 
