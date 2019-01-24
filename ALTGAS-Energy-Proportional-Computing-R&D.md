@@ -17,4 +17,7 @@
 Данная тема особенно широко раскрыта в книге [The Datacenter as a Computer: Designing Warehouse-Scale Machines, Third Edition](https://www.morganclaypool.com/doi/10.2200/S00874ED3V01Y201809CAC046)
 
 ### Адаптивный компьютинг в ALSEARCH
- 
+
+ [Адаптивное включение и выключение ядер в AL SEARCH](https://user-images.githubusercontent.com/46300574/51705256-2c931f80-202c-11e9-8d12-7282381065a7.png)
+
+![Energy proportional computing. ALSEARCH](https://user-images.githubusercontent.com/46300574/51705256-2c931f80-202c-11e9-8d12-7282381065a7.png)
