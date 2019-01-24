@@ -18,6 +18,8 @@
 
 ### Адаптивный компьютинг в ALSEARCH
 
+Рассмотрим схему [базовой "энергетики" запроса в поиске AL SEARCH](https://github.com/Altgas-io/wiki/wiki/AKKA)
+
  [Адаптивное включение и выключение ядер в AL SEARCH](https://user-images.githubusercontent.com/46300574/51705256-2c931f80-202c-11e9-8d12-7282381065a7.png)
 
 ![Energy proportional computing. ALSEARCH](https://user-images.githubusercontent.com/46300574/51705256-2c931f80-202c-11e9-8d12-7282381065a7.png)
