@@ -14,6 +14,8 @@
 - "Поиск" в целом имеет непрерывный характер (люди всегда что-то ищут) - что хорошо для построения [EnergyCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics) (стабильной валюты).
 - Можно построить FUPE блок для ранжирования и на SW и на HW уровне (см. FUPE-пространство). 
 
+[Почему на поиск AL SEARCH (альтернативный поиск) будет значительный спрос](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Deep-ONTO-for-ALSEARCH-R&D)
+
 ***
 
 2. **ALTGAS Factum**
