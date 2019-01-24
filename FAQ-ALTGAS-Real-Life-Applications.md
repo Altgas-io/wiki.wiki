@@ -96,7 +96,7 @@ ALTGAS формирует "ноосферу", записывая глобаль�
 
 7. **Крипто-карты (CRYPTO CARDs)**
 
-Агент (**ALTGAS.Agent**) на базе [F8-TPM](https://github.com/Altgas-io/wiki/wiki/F8-introduction-R&D) ядра кошелька AWAL может гарантировать встроенную безопасность для карт (embedded версия для AWAL).
+Агент (**ALTGAS.Agent**) на базе [F8-TPM](https://github.com/Altgas-io/wiki/wiki/F8-introduction-R&D) ядра кошелька [AWAL](https://github.com/Altgas-io/wiki/wiki/AWAL) может гарантировать встроенную безопасность для карт (embedded версия для AWAL).
 
 **Конкуренты:** 
 
@@ -108,7 +108,7 @@ ALTGAS формирует "ноосферу", записывая глобаль�
 
 ### Trust-модели
 
-**Trust-модели нужны для отсечения fake-знаний и новостей.**
+**Trust-модели нужны для отсечения fake-знаний и fake-новостей.**
 
 Новости и знания класса "fake" не имеют глубокой подтверждающей структуры (не онтологичны). Реальные же знания могут быть разбиты на **атомарные факты**, которые независимо могут быть верифицированы. Для описания таких фактов будем использовать ALTGAS и консенсус [PoR ( Proof of Relevance )](https://ethresear.ch/t/por-proof-of-relevance-a-new-blockchain-consensus-algorithm/2424). 
 
