@@ -69,4 +69,6 @@
 - [FAQ-Экосистема](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Ecosystem/)
 - [FAQ-Технологии](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Technologies/)
 - [FAQ-Инвестиции](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Investments/)
+- [FAQ-AlGas](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AlGas/)
+- [FAQ-FUPE](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-FUPE/)
 - [FAQ-Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics-Eng/)
