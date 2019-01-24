@@ -15,3 +15,6 @@
 Теоретические работы по "**Энергетически-пропорциональному компьютингу**" начал [Luiz André Barroso](http://www.barroso.org/) из Google. 
 
 Данная тема особенно широко раскрыта в книге [The Datacenter as a Computer: Designing Warehouse-Scale Machines, Third Edition](https://www.morganclaypool.com/doi/10.2200/S00874ED3V01Y201809CAC046)
+
+### Адаптивный компьютинг в ALSEARCH
+ 
