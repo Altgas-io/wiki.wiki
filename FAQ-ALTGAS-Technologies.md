@@ -7,7 +7,15 @@
 
 **Пример**
 
-- **Wave Computing** [[Прямой репортаж с рождения крупного игрока в аппаратном AI, который ускоряет TensorFlow и конкурирует с NVidia](https://habr.com/ru/post/414163/)]
+- **Wave Computing** 
+
+[[Прямой репортаж с рождения крупного игрока в аппаратном AI, который ускоряет TensorFlow и конкурирует с NVidia](https://habr.com/ru/post/414163/)]
+
+- **Platform 2012/STHORM** 
+
+[Platform 2012/STHORM](https://www.date-conference.com/date13/conference/workshop-w4)
+
+[Scalable Many-core Acceleration for Image Understanding - is CPU+GPU the answer?](http://www.mcsoc-forum.org/2012/files/MCSoC12Benini.pdf)
 
 ***
 
