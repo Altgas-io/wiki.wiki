@@ -3,7 +3,7 @@
 
 1. **Поиск и ранжирование**
 
-Самая базовая технология, которая очень органично "ложится" на платформу альтернативного газа ALTGAS.
+Самая базовая технология, которая очень органично "ложится" на платформу альтернативного газа ALTGAS - [AL SEARCH](https://github.com/Altgas-io/wiki/wiki/ALSEARCH).
 
 [Если бы Google или Yandex работали на ALTGAS](https://github.com/Altgas-io/wiki/wiki/What-if-Google-or-Yandex-operated-on-ALTGAS)
 
