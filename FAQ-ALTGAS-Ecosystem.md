@@ -9,6 +9,7 @@
 - VLIW архитектура **VEX** (изначальная разработка VLIW в HP) - [[ρ-VEX Project (The Dynamically Reconfigurable VLIW Processor)](http://rvex.ewi.tudelft.nl/)]
 
 - **RISC-V** [[RISC-V Foundation | Instruction Set Architecture (ISA)](https://riscv.org/)]
+- **Shakti-T** [Shakti-T: A RISC-V Processor with Light Weight Security Extensions](https://www.researchgate.net/publication/317915136_Shakti-T_A_RISC-V_Processor_with_Light_Weight_Security_Extensions)
 
 ***
 
