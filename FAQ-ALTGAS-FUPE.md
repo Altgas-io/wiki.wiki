@@ -5,3 +5,12 @@
 
 ✔️ 
 "Эксперименты с innate priors: тем, как кодируется представление мира в системах искусственного интеллекта. В этот раз в **DeepMind сделали NALU — нейронное арифметико-логическое устройство**, и нейронная сеть стала хорошо работать с числами. Практическая значимость NALU не так уж велика, но эта работа показывает пути работы с архитектурой нейронных сетей. Два прорыва в неделю в искусственном интеллекте продолжаются."
+
+### Пример 2
+
+**AlphaZero's Chess Brain**
+
+✔️ 
+"A neural network is our attempt at making a computer system more like the human brain and less like, well, a computer. The input, i.e., the current position on the chessboard, comes in on the left. It gets processed by the first layer of neurons, each of which then sends its output to each neuron in the next layer and so on, until the rightmost layer of neurons do their thing and produce the final output."
+
+[What's Inside AlphaZero's Chess Brain?](https://www.chess.com/article/view/whats-inside-alphazeros-brain)
