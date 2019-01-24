@@ -194,3 +194,11 @@ In addition to SDN, the OpenFlow protocol [11] leverages network management by p
 
 И отсюда появляются новые модели для бизнеса. Что сильно отличается от привычной модели облачных вычислений.
  
+### Вопрос 14
+
+**Есть ли теоретические основы для ввода Energy Proportional Computing в ALTGAS?**
+
+✔️ 
+Базовая теоретическая статья:
+
+[The Datacenter as a Computer](https://www.morganclaypool.com/doi/pdfplus/10.2200/S00874ED3V01Y201809CAC046)
