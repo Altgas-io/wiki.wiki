@@ -73,4 +73,5 @@
 - [FAQ-Инвестиции](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Investments/)
 - [FAQ-AlGas](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AlGas/)
 - [FAQ-FUPE](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-FUPE/)
+- [FAQ-Разборы](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Competitors-Details/)
 - [FAQ-Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics-Eng/)
