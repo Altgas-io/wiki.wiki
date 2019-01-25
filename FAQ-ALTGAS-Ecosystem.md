@@ -34,3 +34,10 @@
 - DoceaPower (Приобретена Intel'ом) - [Intel® Docea™ solutions](https://www.intel.com/content/www/us/en/system-modeling-and-simulation/docea/overview.html)
  
 ***
+
+### Вопрос 4
+**Какие открытые архитектуры (но с полностью закрытыми реализациями) существуют для создания "широкого" FUPE-пространства?**
+
+✔️
+Данные архитектуры не являются **"open source hardware"**, но могут быть использованы:
+
