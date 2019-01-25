@@ -1,3 +1,8 @@
+## ALTGAS-Оракул
+![ALTGAS-Оракул](https://user-images.githubusercontent.com/46300574/51768633-e7392580-20f1-11e9-93bb-0da519250183.png)
+
+[ALTGAS-Оракул](https://user-images.githubusercontent.com/46300574/51768633-e7392580-20f1-11e9-93bb-0da519250183.png)
+
 ## ALTGAS-OLAP
 
 **OLAP** – давно известная на рынке технология. ALTGAS представляет для “**OLAP баз данных**” расширенные возможности.
