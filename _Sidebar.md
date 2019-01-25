@@ -31,6 +31,7 @@
 - [Если бы Google и Yandex работали на ALTGAS](https://github.com/Altgas-io/wiki/wiki/What-if-Google-or-Yandex-operated-on-ALTGAS/)
 - [ALTGAS для голосования](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Voting-on-Blockchain/)
 - [FilmFlows-"Netflix on BlockChain"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Netflix-on-Blockchain/)
+- [От "World Computer" к "Datacenter as a computer"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Datacenter-as-a-computer/)
 
 **Экономика**
 - [Кантономика](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Kantonomics/)
