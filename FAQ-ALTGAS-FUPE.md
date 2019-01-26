@@ -14,3 +14,11 @@
 "A neural network is our attempt at making a computer system more like the human brain and less like, well, a computer. The input, i.e., the current position on the chessboard, comes in on the left. It gets processed by the first layer of neurons, each of which then sends its output to each neuron in the next layer and so on, until the rightmost layer of neurons do their thing and produce the final output."
 
 [What's Inside AlphaZero's Chess Brain?](https://www.chess.com/article/view/whats-inside-alphazeros-brain)
+
+### Пример 3
+
+**ReLU layer - TensorFlow**
+
+Примитивы глубокого обучения из TensorFlow и Keras могут стать "FUPE-газом"
+
+[relu layer tensorflow](https://www.tensorflow.org/api_docs/python/tf/keras/layers/ReLU)
