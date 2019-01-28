@@ -42,4 +42,6 @@ This instruction calculates the "Sum of Absolute Difference" (SAD) for a given d
 
 HETEROGENEOUS HARDWARE ACCELERATORS
 
+✔️ 
+
 [HYBRID INTERCONNECT DESIGN FOR HETEROGENEOUS HARDWARE ACCELERATORS](https://repository.tudelft.nl/islandora/object/uuid:862e5b58-b9d1-462a-90b0-6f94a054632e/datastream/OBJ/download)
