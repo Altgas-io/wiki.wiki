@@ -29,3 +29,11 @@
 
 ✔️ 
 This instruction calculates the "Sum of Absolute Difference" (SAD) for a given direction for 8 pixels at time. The analog from Intel is **MPSADBW**. The architecture is quite complicated. They use a **Streamer to pipeline the memory operations and video processing which is on STxP70**.
+
+### Пример 5
+
+**Stream Processing Engines (SPEs)** 
+
+✔️ 
+
+[The 8 Requirements of Real-Time Stream Processing](http://cs.brown.edu/~ugur/8rulesSigRec.pdf)
