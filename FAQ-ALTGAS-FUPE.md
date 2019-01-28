@@ -22,3 +22,10 @@
 Примитивы глубокого обучения из TensorFlow и Keras могут стать "FUPE-газом"
 
 [relu layer tensorflow](https://www.tensorflow.org/api_docs/python/tf/keras/layers/ReLU)
+
+### Пример 4
+
+**SAD-инструкция "Sum of Absolute Difference"**
+
+✔️ 
+This instruction calculates the "Sum of Absolute Difference" (SAD) for a given direction for 8 pixels at time. The analog from Intel is **MPSADBW**. The architecture is quite complicated. They use a **Streamer to pipeline the memory operations and video processing which is on STxP70**.
