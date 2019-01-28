@@ -46,6 +46,8 @@ HETEROGENEOUS HARDWARE ACCELERATORS
 
 [HYBRID INTERCONNECT DESIGN FOR HETEROGENEOUS HARDWARE ACCELERATORS](https://repository.tudelft.nl/islandora/object/uuid:862e5b58-b9d1-462a-90b0-6f94a054632e/datastream/OBJ/download)
 
+[Design and Development of a Heterogeneous Hardware Search Accelerator](http://www-g.eng.cam.ac.uk/mentor/ssnt2/thesis-x2-2009-05-21.pdf)
+
 ### Пример 7
 Complex Multiplication SSE3
 
