@@ -45,3 +45,9 @@ HETEROGENEOUS HARDWARE ACCELERATORS
 ✔️ 
 
 [HYBRID INTERCONNECT DESIGN FOR HETEROGENEOUS HARDWARE ACCELERATORS](https://repository.tudelft.nl/islandora/object/uuid:862e5b58-b9d1-462a-90b0-6f94a054632e/datastream/OBJ/download)
+
+### Пример 7
+Complex Multiplication SSE3
+
+✔️
+[How to Write Fast Code SIMD Vectorization](https://users.ece.cmu.edu/~franzf/teaching/slides-18-645-simd.pdf)
