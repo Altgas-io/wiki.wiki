@@ -37,3 +37,9 @@ This instruction calculates the "Sum of Absolute Difference" (SAD) for a given d
 ✔️ 
 
 [The 8 Requirements of Real-Time Stream Processing](http://cs.brown.edu/~ugur/8rulesSigRec.pdf)
+
+### Пример 6
+
+HETEROGENEOUS HARDWARE ACCELERATORS
+
+[HYBRID INTERCONNECT DESIGN FOR HETEROGENEOUS HARDWARE ACCELERATORS](https://repository.tudelft.nl/islandora/object/uuid:862e5b58-b9d1-462a-90b0-6f94a054632e/datastream/OBJ/download)
