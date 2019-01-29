@@ -35,6 +35,7 @@
 - [ALTGAS для голосования](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Voting-on-Blockchain/)
 - [FilmFlows-"Netflix on BlockChain"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Netflix-on-Blockchain/)
 - [От "World Computer" к "Datacenter as a computer"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Datacenter-as-a-Computer/)
+- ["Googleplex-on-a-chip"- чип для поиска](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Googleplex-on-a-chip/)
 
 **Экономика**
 - [Кантономика](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Kantonomics/)
