@@ -42,3 +42,9 @@
 ✔️
 Данные архитектуры не являются **"open source hardware"**, но могут быть использованы:
 
+### Вопрос 5
+
+**Какая существует (потенциально) экосистема для F8-TPM?**
+
+✔️
+[Arm Corstone Foundation IP](https://developer.arm.com/products/system-design/corstone-foundation-ip)
