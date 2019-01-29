@@ -34,6 +34,14 @@
 
 - DoceaPower (Приобретена Intel'ом) - [Intel® Docea™ solutions](https://www.intel.com/content/www/us/en/system-modeling-and-simulation/docea/overview.html)
  
+- Модель [потребления энергии VLIW-инструкциями](http://home.dei.polimi.it/silvano/Paperi_IEEE/DAES_july06.pdf ) 
+
+[Energy per Operation in VLIW](https://user-images.githubusercontent.com/46300574/51925925-1f49ac80-2401-11e9-8345-3c31c27625c0.png)
+
+![Energy per Operation in VLIW](https://user-images.githubusercontent.com/46300574/51925925-1f49ac80-2401-11e9-8345-3c31c27625c0.png)
+
+На основе статистики инструкций из ISS симулятора (сколько раз выполнялась каждая инструкция), и данных о потреблении каждой инструкцией можно построить полное потребление. Т.е. мы будем знать потребление на этапе симуляции. Как его оптимизировать – дополнительная задача. Пока проще понять, как оптимизировать performance.
+
 ***
 
 ### Вопрос 4
