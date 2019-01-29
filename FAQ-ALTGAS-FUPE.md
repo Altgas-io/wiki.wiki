@@ -53,3 +53,9 @@ Complex Multiplication SSE3
 
 ✔️
 [How to Write Fast Code SIMD Vectorization](https://users.ece.cmu.edu/~franzf/teaching/slides-18-645-simd.pdf)
+
+### Пример 8
+Самосинхронная логика
+
+✔️
+[Самосинхронные схемы. Принципы построения и элементная база](http://dsol.ru/uploads/pdf/kit_10_09.pdf)
