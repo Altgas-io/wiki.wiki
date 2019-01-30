@@ -24,6 +24,14 @@
 
 Работа производящей функции - первая масштабно параллельная фаза.
 
+### Работа производящей функции
+
+[Больше промежуточных этапов (Shuffle stage)](https://user-images.githubusercontent.com/46300574/50970885-b94dc180-14f3-11e9-8469-30dee59e9c4a.png)
+
+![Shuffle stage](https://user-images.githubusercontent.com/46300574/50970885-b94dc180-14f3-11e9-8469-30dee59e9c4a.png)
+
+Появляется очередь задач по перемешиванию (Shuffle stage) - реализуется через работу "производящей функции F".
+
 [Построение Cross-Matrix](https://user-images.githubusercontent.com/46300574/51949009-d8c57380-243b-11e9-8129-1e5000562c8c.png)
 
 ![Построение Cross-Matrix](https://user-images.githubusercontent.com/46300574/51949009-d8c57380-243b-11e9-8129-1e5000562c8c.png)
