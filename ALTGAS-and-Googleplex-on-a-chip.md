@@ -39,3 +39,5 @@
 [Массив ядер-вычислителей с адаптивной загрузкой](https://user-images.githubusercontent.com/46300574/51985573-3cd54f80-24af-11e9-8a5f-35af478682a9.png)
 
 ![Ядра-вычислители с адаптивной загрузкой](https://user-images.githubusercontent.com/46300574/51985573-3cd54f80-24af-11e9-8a5f-35af478682a9.png)
+
+Ядра-вычислители работают по принципу [энергетической пропорциональности.](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Energy-Proportional-Computing-R&D)
