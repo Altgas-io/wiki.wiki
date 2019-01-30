@@ -18,6 +18,8 @@
 - [ONTO.fabless-fupe.Поисковый алгоритм](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Search)
 - [ONTO.fabless-fupe.Яндекс](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Yandex-MatrixNet)
 
+**[EnergyCoin-StableCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-StableCoin)**
+
 **Инфраструктура**
 - [ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP/)
 - [ALTGAS-Wallet](https://github.com/Altgas-io/wiki/wiki/AWAL/)
