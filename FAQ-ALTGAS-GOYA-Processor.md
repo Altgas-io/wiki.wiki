@@ -44,3 +44,10 @@
 "Slower but energy efficient “wimpy” cores only win for general workloads if their single-core speed is reasonably close to that of mid-range “brawny” cores."
 
 Но, в конечном итоге, специализированная архитектура "**поискового процессора**" станет намного эффективнее.
+
+### Вопрос 5
+**Какие основные драйверы архитектуры для GOYA-чипа?**
+
+- Подход к децентрализации поиска от ALTGAS []
+
+- Рекомендации самого Google []
