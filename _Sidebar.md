@@ -39,6 +39,7 @@
 - [От "World Computer" к "Datacenter as a computer"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Datacenter-as-a-Computer/)
 - ["Googleplex-on-a-chip"- чип для поиска](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Googleplex-on-a-chip/)
 - ["FACTUM"- лента фактологии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Factum/)
+- [Бухгалтерия на Блокчейн](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Accounting-on-Blockchain/)
 
 **Экономика**
 - [Кантономика](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Kantonomics/)
