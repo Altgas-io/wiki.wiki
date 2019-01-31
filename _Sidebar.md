@@ -80,5 +80,6 @@
 - [FAQ-AlGas](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AlGas/)
 - [FAQ-FUPE](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-FUPE/)
 - [FAQ-Разборы](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Competitors-Details/)
+- [FAQ-GOYA-чип](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-GOYA-Processor/)
 - [FAQ-Конкуренты-Wallet](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Competitors-Wallet/)
 - [FAQ-Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics-Eng/)
