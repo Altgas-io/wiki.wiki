@@ -10,3 +10,8 @@
 ["On October 14, 2018 the HBP announced that the million core milestone had been achieved"](https://en.wikipedia.org/wiki/SpiNNaker)
 
 [ "SpiNNaker Project - The SpiNNaker Chip"](http://apt.cs.manchester.ac.uk/projects/SpiNNaker/)
+
+### Вопрос 2
+**Чем чип GOYA похож на GPU-ядра? Зачем нужна технология Streamer'а?**
+
+✔️
