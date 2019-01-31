@@ -31,3 +31,14 @@
         PREFETCH_READ(data + 512, 3);
  
 Мы же можем организовать наиболее оптимальный транспорт (зная форматы) на чипе.
+
+### Вопрос 4
+**Есть ли научная критика для подхода GOYA-чипа для поиска?**
+
+✔️ Например, критика из самого Google (Urs Hölzle, Google)
+
+[Brawny cores still beat wimpy cores, most of the time ](https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/36448.pdf)
+
+"Slower but energy efficient “wimpy” cores only win for general workloads if their single-core speed is reasonably close to that of mid-range “brawny” cores."
+
+Но, в конечном итоге, специализированная архитектура "**поискового процессора**" станет намного эффективнее.
