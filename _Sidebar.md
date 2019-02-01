@@ -11,6 +11,7 @@
 - [ALTGAS-консенсус](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Consensus/)
 - [Модель смарт-контракта](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Smart-Contract-Model/)
 - [Система СУПЕР-KANT](https://github.com/Altgas-io/wiki/wiki/ALTGAS-SUPER-KANT/)
+- [ONTOProc и ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-the-Ontology-Processor/)
 
 **FUPE**
 - [ONTO.fabless-fupe](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%B0%D0%B7-FUPE)
