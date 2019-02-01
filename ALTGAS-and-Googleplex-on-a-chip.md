@@ -172,7 +172,7 @@ _И это может быть любой размеченный смыслам�
 
 Будем раздельно рассматривать фазу подготовки пакетов из "базового поиска" и фазу ранжирования на массиве ядер.
 
-Ранжирование на массиве ядер отражает [кинетическую энергию] запроса.
+Ранжирование на массиве ядер отражает [[кинетическую энергию](https://github.com/Altgas-io/wiki/wiki/AKKA)] запроса.
 
 Streamer нужен для быстрой "заливки" пакетов из "базового поиска" в память вычислителей функции ранжирования. Вычисление ранжирования происходит на специальных **FUPE.Search** блоках [[FUPE для поисковых алгоритмов](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Search)].
 
@@ -236,4 +236,9 @@ GPU является потоковым процессором сильно сп
 И это почти гарантированно ведет к возможности реализации [EnergyCoin](https://github.com/Altgas-io/wiki/wiki/EnergyCoin-introduction-R&D) на базе данной технологии.
 
 ## Влияющие документы
-[FAQ : Технологии процессора GOYA в ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-GOYA-Processor)
+- [FAQ : Технологии процессора GOYA в ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-GOYA-Processor)
+- [Основы экономики для энергетической монеты класса "StableCoin"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics)
+- [Реализация альтернативного поиска](https://github.com/Altgas-io/wiki/wiki/ALSEARCH)
+- [Энергетический контейнер AKKA. ALTGAS - как основа энергетического StableCoin](https://github.com/Altgas-io/wiki/wiki/AKKA)
+- [FUPE для поисковых алгоритмов](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Search)
+- ["Почему на поиск AL SEARCH (альтернативный поиск) будет значительный спрос"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Deep-ONTO-for-ALSEARCH-R&D)
