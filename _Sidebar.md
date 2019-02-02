@@ -41,6 +41,7 @@
 - ["Googleplex-on-a-chip"- чип для поиска](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Googleplex-on-a-chip/)
 - ["FACTUM"- лента фактологии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Factum/)
 - [Бухгалтерия на Блокчейн](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Accounting-on-Blockchain/)
+- [Digital Twins and HR](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Digital-Twins-and-HR/)
 
 **Экономика**
 - [Кантономика](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Kantonomics/)
