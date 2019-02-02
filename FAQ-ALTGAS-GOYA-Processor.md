@@ -50,4 +50,4 @@
 
 - Подход к децентрализации поиска от ALTGAS [[ALSEARCH](https://github.com/Altgas-io/wiki/wiki/ALSEARCH)]
 
-- Рекомендации самого Google []
+- Рекомендации самого Google [[The Datacenter as a Computer: Designing Warehouse-Scale Machines, Third Edition](https://www.morganclaypool.com/doi/pdf/10.2200/S00874ED3V01Y201809CAC046)]
