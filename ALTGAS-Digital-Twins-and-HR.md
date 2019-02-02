@@ -28,3 +28,11 @@ _**А это, соответственно, происходит из-за то�
 
 “Традиционный” HR не заинтересован в этом. Т.к. он находится в статусе посредника и зарабатывает на аккумулировании спроса и предложения, а не на качественном информировании людей.
 
+## Влияющие документы
+### Описание AL SEARCH
+- [FAQ : Технологии процессора GOYA в ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-GOYA-Processor)
+- [Основы экономики для энергетической монеты класса "StableCoin"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics)
+- [Реализация альтернативного поиска](https://github.com/Altgas-io/wiki/wiki/ALSEARCH)
+- [Энергетический контейнер AKKA. ALTGAS - как основа энергетического StableCoin](https://github.com/Altgas-io/wiki/wiki/AKKA)
+- [FUPE для поисковых алгоритмов](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Search)
+- ["Почему на поиск AL SEARCH (альтернативный поиск) будет значительный спрос"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Deep-ONTO-for-ALSEARCH-R&D)
