@@ -30,7 +30,7 @@
 - [ALTGAS для IoT](https://github.com/Altgas-io/wiki/wiki/ALTGAS-IoT/)
 - [Газовая станция](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Gas-Station/)
 
-**Приложения**
+**[Приложения](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)**
 - [AKKA-"энергетический контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA/)
 - [AL SEARCH-альтернативный поиск](https://github.com/Altgas-io/wiki/wiki/ALSEARCH/)
 - [AKKA-"контентный контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA-Content/)
