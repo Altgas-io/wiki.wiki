@@ -9,7 +9,7 @@
 
 ## Industrial FLOWS
 ### Индустриальные FLOW
-- [ALTGAS для fabless индустрии. Сервис ALTGAS.Fabless.DFT (Design For Test)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Fabless-DFT)
+- ALTGAS для fabless индустрии. [Сервис ALTGAS.Fabless.DFT (Design For Test)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Fabless-DFT)
 ***
 
 ## Alternative Search (ALSEARCH)
