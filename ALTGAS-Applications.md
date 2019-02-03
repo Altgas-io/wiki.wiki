@@ -9,7 +9,8 @@
 
 ## Industrial FLOWS
 ### Индустриальные FLOW
-- ALTGAS для fabless индустрии. [Сервис ALTGAS.Fabless.DFT (Design For Test)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Fabless-DFT)
+- **ALTGAS для fabless индустрии**. [Сервис ALTGAS.Fabless.DFT (Design For Test)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Fabless-DFT)
+- **Кинокомпания на Блокчейне**. Модель ["Netflix on Blockchain"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Netflix-on-Blockchain)
 ***
 
 ## Alternative Search (ALSEARCH)
