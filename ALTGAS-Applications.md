@@ -13,7 +13,7 @@
 ***
 
 ## Alternative Search (ALSEARCH)
-### Альтернативный поиск и производные приложения
+### Альтернативный поиск и производные AL SEARCH-приложения
 - [ALTGAS Digital Twins and HR](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Digital-Twins-and-HR)
 
 ***
