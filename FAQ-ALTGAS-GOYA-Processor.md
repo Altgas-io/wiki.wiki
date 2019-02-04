@@ -66,4 +66,5 @@
 
 - P2012/STHORM 
 
-[Up to 32 clusters 544 processors !](http://www.mcsoc-forum.org/2012/files/MCSoC12Benini)
+[Up to 32 clusters 544 processors !](http://www.mcsoc-forum.org/2012/files/MCSoC12Benini) **GAS-NUMA**
+**architecture.**
