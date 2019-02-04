@@ -18,3 +18,6 @@
 - [ALTGAS Digital Twins and HR](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Digital-Twins-and-HR)
 
 ***
+
+## FPGA Accelerators
+### Модели приложений для FPGA-ускорителей
