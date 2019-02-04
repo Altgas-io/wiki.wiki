@@ -19,6 +19,8 @@
 - [ONTO.fabless-fupe.Поисковый алгоритм](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Search)
 - [ONTO.fabless-fupe.Яндекс](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Yandex-MatrixNet)
 
+**[ONTO](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies)**
+
 **[EnergyCoin-StableCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-StableCoin)**
 
 **Инфраструктура**
