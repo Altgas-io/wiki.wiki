@@ -4,6 +4,7 @@
 
 - [Альтернативный поиск](#alternative-search-alsearch)
 
+- [Модели приложений для FPGA-ускорителей](#fpga-accelerators)
 
 ***
 
