@@ -48,6 +48,22 @@
 ### Вопрос 5
 **Какие основные драйверы архитектуры для GOYA-чипа?**
 
+✔️ 
 - Подход к децентрализации поиска от ALTGAS [[ALSEARCH](https://github.com/Altgas-io/wiki/wiki/ALSEARCH)]
 
 - Рекомендации самого Google [[The Datacenter as a Computer: Designing Warehouse-Scale Machines, Third Edition](https://www.morganclaypool.com/doi/pdf/10.2200/S00874ED3V01Y201809CAC046)]
+
+### Вопрос 6
+**Пример моделей СУПЕР-Транспорта (кто уже "почти" на рынке)?**
+
+✔️ 
+
+- Wave (+ MIPS)
+
+Система на основе CGRA. Идейно похоже на FPGA, но данные ходят группами и гораздо быстрее. **Десятки тысяч процессороподобных элементов на кристалле**.
+
+[Очень близко к концепции GOYA-ALTGAS](https://habr.com/post/414163/)
+
+- P2012/STHORM 
+
+[Up to 32 clusters 544 processors !](http://www.mcsoc-forum.org/2012/files/MCSoC12Benini)
