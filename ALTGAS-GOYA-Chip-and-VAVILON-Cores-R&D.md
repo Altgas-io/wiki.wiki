@@ -9,3 +9,7 @@
 [Ядро VAVILON](https://user-images.githubusercontent.com/46300574/52208151-af1fa880-2890-11e9-80b5-89e4b5aae5dd.png)
 
 ![Ядро VAVILON](https://user-images.githubusercontent.com/46300574/52208151-af1fa880-2890-11e9-80b5-89e4b5aae5dd.png)
+
+[Ядро VAVILON](https://user-images.githubusercontent.com/46300574/52208199-d5454880-2890-11e9-9e63-028201a3cef1.png)
+
+![Ядро VAVILON](https://user-images.githubusercontent.com/46300574/52208199-d5454880-2890-11e9-9e63-028201a3cef1.png)
