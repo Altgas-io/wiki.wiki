@@ -14,6 +14,8 @@
 
 - [IoT приложения](#altgas-iot)
 
+- [Приложения для фактологии](#altgas-factum)
+
 ***
 
 ## Fundamental FLOWS
@@ -55,5 +57,12 @@
 
 ## ALTGAS IoT
 ### ALTGAS приложения для IoT
+
+***
+
+## ALTGAS Factum
+### Приложения для фактологии
+
+- Лента "глобальной фактологии" - [Factum](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Factum)
 
 ***
