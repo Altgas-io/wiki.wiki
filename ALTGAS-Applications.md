@@ -1,10 +1,18 @@
 ## Приложения для платформы ALTGAS
 
+- [Фундаментальные FLOW](#fundamental-flows)
+
 - [Индустриальные FLOW](#industrial-flows)
 
 - [Альтернативный поиск](#alternative-search-alsearch)
 
 - [Модели приложений для FPGA-ускорителей](#fpga-accelerators)
+
+***
+
+## Fundamental FLOWS
+### Фундаментальные FLOW
+- Стабильная валюта EnergyCoin
 
 ***
 
