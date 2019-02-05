@@ -53,6 +53,7 @@
 
 ## ALTGAS Infrastructure
 ### Инфраструктурные приложения
+- Кошелек [ALTGAS Wallet](https://github.com/Altgas-io/wiki/wiki/AWAL)
 
 ***
 
