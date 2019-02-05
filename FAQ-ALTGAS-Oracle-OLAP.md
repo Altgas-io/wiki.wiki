@@ -55,3 +55,15 @@
 - Google Play
 
 ***
+
+### Вопрос 6
+**Роль "Майнинга целостности" и Оракула знаний в построении "Дерева сервисов"?**
+
+✔️
+Визуализация:
+
+["Дерево сервисов" как целостная система](https://user-images.githubusercontent.com/46300574/51063205-01abd300-160b-11e9-8af3-2edd265157f1.png)
+
+![ALTGAS EnergyCoin Flow](https://user-images.githubusercontent.com/46300574/51063205-01abd300-160b-11e9-8af3-2edd265157f1.png)
+
+***
