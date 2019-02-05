@@ -38,5 +38,6 @@
 ## PUSH Economics
 ### ALTGAS для "PUSH-Экономики"
 
+- ["PUSH-Экономика" ALTGAS для Wikipedia](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-PUSH-Economics-for-Wikipedia)
 
 ***
