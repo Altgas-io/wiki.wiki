@@ -66,4 +66,6 @@
 
 ![ALTGAS EnergyCoin Flow](https://user-images.githubusercontent.com/46300574/51063205-01abd300-160b-11e9-8af3-2edd265157f1.png)
 
+"Майнинг целостности" реализует устойчивость всей системы.
+
 ***
