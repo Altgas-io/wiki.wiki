@@ -8,6 +8,8 @@
 
 - [Модели приложений для FPGA-ускорителей](#fpga-accelerators)
 
+- [ALTGAS для "PUSH-Экономики"](#push-economics)
+
 ***
 
 ## Fundamental FLOWS
@@ -30,3 +32,11 @@
 
 ## FPGA Accelerators
 ### Модели приложений для FPGA-ускорителей
+
+***
+
+## PUSH Economics
+### ALTGAS для "PUSH-Экономики"
+
+
+***
