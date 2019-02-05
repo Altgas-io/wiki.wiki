@@ -6,7 +6,7 @@
 - [FUPE-Core и базовая VM (виртуальная машина)](https://github.com/Altgas-io/wiki/wiki/FUPE-Core/)
 - [Иерархия целостности](https://github.com/Altgas-io/wiki/wiki/Hierarchy-of-the-Integrity/)
 - [Майнинг целостности](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Mining-of-the-Integrity/)
-- [CHESS-рейтинг](https://github.com/Altgas-io/wiki/wiki/ALTGAS-CHESS-Rating-for-Investors/)
+- [CHESS-рейтинг инвесторов](https://github.com/Altgas-io/wiki/wiki/ALTGAS-CHESS-Rating-for-Investors/)
 - [ASIP-технологии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ASIP/)
 - [Альтернативный газ или токены](https://github.com/Altgas-io/wiki/wiki/ALTGAS-VS-Ethereum-Tokens/)
 - [ALTGAS-консенсус](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Consensus/)
