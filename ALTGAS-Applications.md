@@ -12,6 +12,8 @@
 
 - [Инфраструктурные приложения](#altgas-infrastructure)
 
+- [IoT приложения](#altgas-iot)
+
 ***
 
 ## Fundamental FLOWS
@@ -48,5 +50,10 @@
 
 ## ALTGAS Infrastructure
 ### Инфраструктурные приложения
+
+***
+
+## ALTGAS IoT
+### ALTGAS приложения для IoT
 
 ***
