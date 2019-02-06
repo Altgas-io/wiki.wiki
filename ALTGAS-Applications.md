@@ -85,6 +85,7 @@
 ## Crypto Storage
 ### Приложения для криптосейфов
 
+- [Что такое криптосейф](https://github.com/Altgas-io/wiki/wiki/GhostStorage)
 - **Крипто-карты (CRYPTO CARDs)**
 
 ***
