@@ -55,7 +55,8 @@
 
 ## ALTGAS Infrastructure
 ### Инфраструктурные приложения
-- Кошелек [ALTGAS Wallet](https://github.com/Altgas-io/wiki/wiki/AWAL)
+- **Кошелек**. [ALTGAS Wallet](https://github.com/Altgas-io/wiki/wiki/AWAL)
+- **Математика биржи**. [ALEX-ALTGAS Exchange](https://github.com/Altgas-io/wiki/wiki/ALEX) 
 
 ***
 
