@@ -16,6 +16,8 @@
 
 - [Приложения для фактологии](#altgas-factum)
 
+- [Приложения для криптосейфов](#crypto-storage)
+
 ***
 
 ## Fundamental FLOWS
@@ -74,5 +76,12 @@
 ### Приложения для фактологии
 
 - Лента "глобальной фактологии" - [Factum](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Factum)
+
+***
+
+## Crypto Storage
+### Приложения для криптосейфов
+
+- **Крипто-карты (CRYPTO CARDs)**
 
 ***
