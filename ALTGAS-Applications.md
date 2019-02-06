@@ -76,6 +76,7 @@
 ### Приложения для фактологии
 
 - Лента "глобальной фактологии" - [Factum](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Factum)
+- Лента "PRO.PRO" - лента описательной фактологии
 
 ***
 
