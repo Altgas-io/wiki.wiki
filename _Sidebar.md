@@ -20,6 +20,7 @@
 - [ONTO.fabless-fupe.Криптопроцессор](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Secure-Сryptoprocessor)
 - [ONTO.fabless-fupe.Поисковый алгоритм](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Search)
 - [ONTO.fabless-fupe.Яндекс](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Yandex-MatrixNet)
+- [aVM Debug-Container and the FUPE-Checker](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-aVM-Debug-Container-and-the-FUPE-Checker)
 
 **[ONTO](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies)**
 
