@@ -36,7 +36,6 @@
 - **Децентрализованный ServiceDesk - ALDESK**.
 - [Бухгалтерия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Accounting-on-Blockchain)
 - **Система медицинских карт для больницы**. [Medical cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Medical-Cards)
-- **Децентрализованный обмен визитками**. [Name cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Name-Cards)
 
 ***
 
@@ -59,6 +58,7 @@
 ### ALTGAS для "PUSH-Экономики"
 
 - ["PUSH-Экономика" ALTGAS для Wikipedia](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-PUSH-Economics-for-Wikipedia)
+- **Децентрализованный обмен визитками**. [Name cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Name-Cards)
 
 ***
 
