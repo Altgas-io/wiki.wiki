@@ -35,7 +35,7 @@
 - ["Контентный контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA-Content)
 - **Децентрализованный ServiceDesk - ALDESK**.
 - [Бухгалтерия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Accounting-on-Blockchain)
-- **Система медицинских карт для больницы**. [Medical cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Medical-Cards)
+- **Система медицинских карт для больницы**. [Medical cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Medical-Cards)
 - **Децентрализованный обмен визитками**. [Name cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Name-Cards)
 
 ***
