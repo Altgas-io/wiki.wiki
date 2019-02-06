@@ -28,6 +28,7 @@
 ### Индустриальные FLOW
 - **ALTGAS для fabless индустрии**. [Сервис ALTGAS.Fabless.DFT (Design For Test)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Fabless-DFT)
 - **Кинокомпания на Блокчейне**. Модель ["Netflix on Blockchain"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Netflix-on-Blockchain)
+- ["Контентный контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA-Content)
 - **Децентрализованный ServiceDesk - ALDESK**.
 - [Бухгалтерия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Accounting-on-Blockchain)
 - **Система медицинских карт для больницы**. [Medical cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Medical-Cards)
