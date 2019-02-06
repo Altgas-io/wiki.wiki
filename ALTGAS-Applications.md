@@ -24,6 +24,8 @@
 ### Фундаментальные FLOW
 - **Стабильная валюта EnergyCoin**. [Основы экономики для энергетической монеты класса "StableCoin"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics)
 
+- **Энергетический контейнер**. [Энергетический контейнер AKKA. ALTGAS - как основа энергетического StableCoin](https://github.com/Altgas-io/wiki/wiki/AKKA)
+
 ***
 
 ## Industrial FLOWS
