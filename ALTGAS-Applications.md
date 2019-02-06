@@ -62,6 +62,8 @@
 ## ALTGAS IoT
 ### ALTGAS приложения для IoT
 
+[ALTGAS-IoT](https://github.com/Altgas-io/wiki/wiki/ALTGAS-IoT)
+
 ***
 
 ## ALTGAS Factum
