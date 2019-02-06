@@ -43,6 +43,7 @@
 
 ## FPGA Accelerators
 ### Модели приложений для FPGA-ускорителей
+- [ALTGAS and "Googleplex-on-a-chip"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Googleplex-on-a-chip)
 
 ***
 
