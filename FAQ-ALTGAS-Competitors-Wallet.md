@@ -9,3 +9,13 @@
 Президент Fidelity Том Джессоп подчеркнул, что **компания знает, как справляться с проблемами в безопасности в больших масштабах**. Сейчас рыночные аналитики, управляющие хедж-фондов и подразделения по управлению семейными капиталами разрабатывают криптовалютные продукты и инструменты, это положительно повлияет на развитие индустрии, утверждает он."
 
 - Конкурент для ["криптосейфов" от ALTGAS](https://github.com/Altgas-io/wiki/wiki/GhostStorage)
+
+2. **ETF**
+
+**Рынок для криптосейфов**
+
+🔥 SEC, похоже, все же готовится к принятию ETF. Они выпустили Solicitation notice. Просят бизнес предоставить данные о безопасности в блокчейнах. “Provide blockchain data to support the SEC’s efforts to monitor risk, improve compliance, and inform Commission policy with respect to digital assets. The SEC is seeking information for potential sources to support the goal of acquiring data for the most widely used blockchain ledgers, including the universe of available information and transaction details.”
+
+А ещё главу SEC Джея Клейтона беспокоят **кражи и безопасность цифровых активов в основе ETF**: “It’s an issue (manipulation) that needs to be addressed before I would be comfortable. We’ve seen some thefts around digital assets that make you scratch your head. We care that the assets underlying that ETF has good custody and that they’re not going to disappear.”
+
+[Это чёткие шаги в направлении одобрения ETF](https://ethereumworldnews.com/sec-readying-for-a-bitcoin-etf-issues-a-solicitation-notice/)
