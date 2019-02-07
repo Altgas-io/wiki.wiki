@@ -90,5 +90,6 @@
 - [Что такое криптосейф](https://github.com/Altgas-io/wiki/wiki/GhostStorage)
 - **Крипто-карты (CRYPTO CARDs)**
 - **Инновационный F8-TPM**. [F8-TPM](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-F8-TPM)
+- **Защищенный контентный контейнер F8-TPM-C**
 
 ***
