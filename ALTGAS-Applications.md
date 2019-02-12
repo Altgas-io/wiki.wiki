@@ -38,6 +38,7 @@
 - **Децентрализованный ServiceDesk - ALDESK**.
 - [Бухгалтерия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Accounting-on-Blockchain)
 - **Система медицинских карт для больницы**. [Medical cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Medical-Cards)
+- **Медицинский ассистент**. [Medical assistant](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Medical-Assistant-FLOW)
 
 ***
 
