@@ -11,4 +11,4 @@
 
 ### Микро-протоколы
 
-- **Микро-протокол 1**. "Продажа показов контента из структурного кошелька AWAL". 
+- **Микро-протокол 1**. "Продажа показов контента из структурного кошелька AWAL" - [[Content-Selling](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-Content-Selling)]. 
