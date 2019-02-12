@@ -94,7 +94,7 @@
 - **Крипто-карты (CRYPTO CARDs)**
 - **Инновационный F8-TPM**. [F8-TPM](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-F8-TPM)
 - **Защищенный контентный контейнер F8-TPM-C**
-- **Персональный "сейф личных данных"**
+- **Персональный "сейф личных данных"**. [Private-Storage](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Private-Storage)
 
 ***
 ## Trust Models
