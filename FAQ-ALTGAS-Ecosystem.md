@@ -32,7 +32,7 @@
 
 ✔️ Например:
 
-- DoceaPower (Приобретена Intel'ом) - [Intel® Docea™ solutions](https://www.intel.com/content/www/us/en/system-modeling-and-simulation/docea/overview.html)
+- **DoceaPower** (Компания приобретена Intel'ом) - [Intel® Docea™ solutions](https://www.intel.com/content/www/us/en/system-modeling-and-simulation/docea/overview.html)
  
 - Модель [потребления энергии VLIW-инструкциями](http://home.dei.polimi.it/silvano/Paperi_IEEE/DAES_july06.pdf ) 
 
