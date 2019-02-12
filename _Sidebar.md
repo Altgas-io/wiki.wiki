@@ -97,4 +97,5 @@
 - [FAQ-Оракул](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Oracle-OLAP/)
 - [FAQ-Multi-VM](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Multi-Virtual-Machine/)
 - [FAQ-PUSH-Экономика](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-PUSH-Economics/)
+- [FAQ-AWAL](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AWAL/)
 - [FAQ-Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics-Eng/)
