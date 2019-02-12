@@ -40,6 +40,9 @@
 
 ![Energy per Operation in VLIW](https://user-images.githubusercontent.com/46300574/51925925-1f49ac80-2401-11e9-8345-3c31c27625c0.png)
 
+_"Reducing the complexity of instruction-level power models for VLIW processors."_
+_A. Bona · M. Sami · D. Sciuto · C. Silvano · V. Zaccaria · R. Zafalon_
+
 На основе статистики инструкций из ISS симулятора (сколько раз выполнялась каждая инструкция), и данных о потреблении каждой инструкцией можно построить полное потребление. Т.е. мы будем знать потребление на этапе симуляции. Как его оптимизировать – дополнительная задача. Пока проще понять, как оптимизировать performance.
 
 ***
