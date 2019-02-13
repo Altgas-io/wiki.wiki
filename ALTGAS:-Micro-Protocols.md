@@ -12,3 +12,5 @@
 ### Микро-протоколы
 
 - **Микро-протокол 1**. "Продажа показов контента из структурного кошелька AWAL" - [[Content-Selling](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-Content-Selling)]. 
+
+- **Микро-протокол 2**. "Покупка объекта (ноды) Оракула и закрепление "частной собственности" на него" - [[Buying-Oracle](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-Buying-a-Private-Property-on-the-Oracle)].
