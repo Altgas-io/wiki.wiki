@@ -69,3 +69,12 @@
 - [Intel SGX 'safe' room easily trashed by white-hat hacking marauders: Enclave malware demo'd](https://www.theregister.co.uk/2019/02/12/intel_sgx_hacked)
 
 ***
+
+### Вопрос 7
+
+Почему AWAL лучше, чем TPM?
+
+Например,
+**"[VeraCrypt](https://ru.wikipedia.org/wiki/VeraCrypt) не поддерживает взаимодействия с TPM, так как, по мнению разработчиков, TPM не может быть использован для решения задач информационной безопасности, так как TPM не обеспечивает никакой защиты компьютера от злоумышленника, получившего физический доступ к компьютеру и, например, установившего аппаратный кейлоггер."**
+
+✔️
