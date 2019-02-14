@@ -19,3 +19,9 @@
 А ещё главу SEC Джея Клейтона беспокоят **кражи и безопасность цифровых активов в основе ETF**: “It’s an issue (manipulation) that needs to be addressed before I would be comfortable. We’ve seen some thefts around digital assets that make you scratch your head. We care that the assets underlying that ETF has good custody and that they’re not going to disappear.”
 
 [Это чёткие шаги в направлении одобрения ETF](https://ethereumworldnews.com/sec-readying-for-a-bitcoin-etf-issues-a-solicitation-notice/)
+
+3. **Tron-карта**
+
+"Впрочем, некоторые эксперты полагают, что карта станет аналогом находящейся в режиме закрытого бета-тестирования Tron-карты, которая представляет собой «[безопасный кошелек, работающий с платежным процессором Poppy](https://forklog.com/bittorrent-vypustit-platezhnuyu-kartu-dlya-tokenov-btt/)»."
+
+***
