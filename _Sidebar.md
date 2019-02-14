@@ -24,6 +24,7 @@
 - [aVM Debug-Container and the FUPE-Checker](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-aVM-Debug-Container-and-the-FUPE-Checker)
 
 **[F8-Space](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-F8-Space)**
+- [Протокол GESS](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-F8-Space-and-GESS-Protocol/)
 
 **[Микро-протоколы](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols/)**
 - [Микро-протокол 1](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-Content-Selling/)
