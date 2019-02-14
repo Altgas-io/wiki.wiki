@@ -20,6 +20,8 @@
 
 - [Модели построения "доверия" (TRUST MODELS)](#trust-models)
 
+- [GAMES FLOWs](#games-flows)
+
 ***
 
 ## Fundamental FLOWS
@@ -101,3 +103,8 @@
 ## Trust Models
 ### Модели построения "доверия"
 - Построение рейтингов и "репутаций"
+
+***
+## Games FLOWS
+### Игровые FLOW
+- Искусственный интеллект для игр
