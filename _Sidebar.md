@@ -37,6 +37,7 @@
 **[EnergyCoin-StableCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-StableCoin)**
 
 **Инфраструктура**
+- [ALTGAS-AI](https://github.com/Altgas-io/wiki/wiki/ALTGAS-AI/)
 - [ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP/)
 - [ALTGAS-Wallet](https://github.com/Altgas-io/wiki/wiki/AWAL/)
 - [ALEX-биржа ALTGAS Exchange](https://github.com/Altgas-io/wiki/wiki/ALEX/)
