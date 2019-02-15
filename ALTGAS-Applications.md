@@ -104,7 +104,7 @@
 ## Trust Models
 ### Модели построения "доверия"
 - Построение рейтингов и "репутаций"
-- Рейтинговое агентство [Hakorate]
+- Рейтинговое агентство [Hakorate](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Applications-Trust-Models-Hakorate)
 
 ***
 ## Games FLOWS
