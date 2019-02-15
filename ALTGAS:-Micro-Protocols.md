@@ -17,4 +17,4 @@
 
 - **Микро-протокол 3**. "Создание нового Value-Chain сервиса ("поверх" Оракула) и закрепление 'частной собственности' на него" - [[Value-Chain](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-New-Value-Chain/)].
 
-- **Микро-протокол 4**.  "Протокол работы витрины"
+- **Микро-протокол 4**.  "Протокол работы **Витрины**" - [[Showcase](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-Showcase/)].
