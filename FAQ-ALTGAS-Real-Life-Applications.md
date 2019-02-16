@@ -144,3 +144,16 @@ ALTGAS.Agent является замкнутой секьюрной средой
 
 - [Сергей Прилуцкий о децентрализованном ранжировании](https://www.youtube.com/watch?v=xL2W-xOHkZQ)
 ***
+
+11. **Есть ли спрос на сервисы класса InstaFLOW и FILMFLOWS?**
+
+✔️ 
+Например,
+
+"Истории с Wattpad превратятся в телевизионный контент в Корее. Истории с Wattpad уже появлялись на Netflix и Hulu, 26 фильмов готовятся к выпуску в Индонезии, а еще один фильм выйдет в апреле на американские экраны.
+
+— И что? Интересно, что поиском будущих хитов на платформе занимается ИИ, который анализирует структуру книг, а не полагается только на количество читателей."
+
+[ Wattpad’s latest deal will turn its stories into TV shows and movies in Korea](https://techcrunch.com/2019/02/13/wattpads-latest-deal-will-turn-its-stories-into-tv-shows-and-movies-in-korea/)
+
+***
