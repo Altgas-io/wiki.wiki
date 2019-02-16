@@ -49,7 +49,7 @@
 ✔️ 
 Например,
 
-[Адаптивный консенсус за счет TEE](https://asokan.org/asokan/research/Blockchains-and-hw-security.pdf)
+[Адаптивный консенсус за счет TEE](https://user-images.githubusercontent.com/46300574/52899901-a1f3a980-3200-11e9-85e8-5e127c49400d.png)
 
 ![Адаптивный консенсус за счет TEE](https://user-images.githubusercontent.com/46300574/52899901-a1f3a980-3200-11e9-85e8-5e127c49400d.png)
 
