@@ -59,3 +59,13 @@
 
 [Can blockchains be made better using hardware-assisted security?](https://asokan.org/asokan/research/Blockchains-and-hw-security.pdf)
 ***
+
+### Вопрос 5
+
+**Язык GOL описывает смарт-контракты ALTGAS поверх Оракула или интеграцию FUPE блоков в ядра aVM?**
+
+✔️ 
+
+- **Интеграцию FUPE блоков в ядра aVM**. Фактически, GOL описывает TREVAL канал для транзакций внутри ядер aVM. Что можно частично считать и языком смарт-контрактов ("язык эволюции состояний транзакций"), только на "низком" уровне. 
+
+***
