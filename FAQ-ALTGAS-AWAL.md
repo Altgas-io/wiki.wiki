@@ -148,3 +148,19 @@
 
 
 ***
+### Вопрос 12
+
+**Какая существует теория защиты через гостевой код?**
+
+✔️
+Например,
+
+- [Virtual Ghost: Protecting Applications from Hostile Operating Systems](http://sva.cs.illinois.edu/pubs/VirtualGhost-ASPLOS-2014.pdf) 
+
+- [Secure System Virtualization: End-to-End Verification of Memory Isolation](https://kth.diva-portal.org/smash/get/diva2:1136624/FULLTEXT02.pdf)
+
+- [Ghost Installer in the Shadow: Security Analysis of App Installation on Android](http://seclab.illinois.edu/wp-content/uploads/2018/01/17_DSN_Lee.pdf)
+
+- [Virtualization-based Security (VBS)](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-vbs)
+
+***
