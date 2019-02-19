@@ -22,6 +22,8 @@
 
 - [GAMES FLOWs](#games-flows)
 
+- [Научные FLOWs](#scientific-flows)
+
 ***
 
 ## Fundamental FLOWS
@@ -110,3 +112,9 @@
 ## Games FLOWS
 ### Игровые FLOW
 - Искусственный интеллект для игр
+
+***
+## Scientific FLOWS
+### Научные FLOW
+
+***
