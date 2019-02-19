@@ -7,3 +7,5 @@
 ***
 
 [Разработка пространства F8](https://github.com/Altgas-io/wiki/wiki/F8-introduction-R&D) 
+
+[Теория замкнутого KEYSTORE](https://github.com/Altgas-io/wiki/wiki/F8-unhackable-keystore-R&D) 
