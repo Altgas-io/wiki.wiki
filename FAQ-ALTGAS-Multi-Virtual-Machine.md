@@ -14,4 +14,14 @@
 
 ***
 
+### Вопрос 2
 
+**По какому интерфейсу происходит внешнее управление aVM?**
+
+✔️ 
+
+- **GDI** - Generic Debug Instrument Interface
+
+Используется GDI Server и GDI Client.
+
+***
