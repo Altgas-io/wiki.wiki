@@ -24,6 +24,8 @@
 
 - [Научные FLOWs](#scientific-flows)
 
+- [Развлекательные FLOWs](#entertainment-flows)
+
 ***
 
 ## Fundamental FLOWS
@@ -118,3 +120,5 @@
 ### Научные FLOW
 
 ***
+## Entertainment FLOWS
+### Развлекательные FLOW
