@@ -25,3 +25,17 @@
 **Принцип для консенсуса:**
 
 Если ты знаешь всю "атомную структуру" объекта - ты являешься владельцем в глазах окружающих. "Атомная структура" кодируется через VM, путем отображений.
+
+***
+
+### Пример 2
+
+**Tanner design flow for automotive IC design (specialized AI chips, smart sensor systems)**
+
+✔️
+
+"LiDAR sensors with **specialized AI chips** for object identification are fascinating. But “simple” smart sensor systems, like passenger airbag deployment systems, are also key to autonomous drive vehicles. A typical trait of a smart sensor system is that the sensing device is implemented using MEMS and the rest of the circuitry is an analog/mixed-signal (AMS) design implemented in a CMOS technology.
+
+**Tanner design flow unites these domains for automotive IC design** "
+
+***
