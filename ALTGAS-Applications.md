@@ -26,6 +26,8 @@
 
 - [Развлекательные FLOWs](#entertainment-flows)
 
+- [Финансовые FLOWs](#financial-flows)
+
 ***
 
 ## Fundamental FLOWS
@@ -123,3 +125,9 @@
 ## Entertainment FLOWS
 ### Развлекательные FLOW
 - **INSTAFLOW** - FLOW на основе историй из Instagram [[INSTAFLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Applications-InstaFLOW)]
+
+***
+
+## Financial FLOWS
+### Финансовые FLOW
+- Trading Bot
