@@ -25,3 +25,11 @@
 "Впрочем, некоторые эксперты полагают, что карта станет аналогом находящейся в режиме закрытого бета-тестирования Tron-карты, которая представляет собой «[безопасный кошелек, работающий с платежным процессором Poppy](https://forklog.com/bittorrent-vypustit-platezhnuyu-kartu-dlya-tokenov-btt/)»."
 
 ***
+4. **Samsung**
+ 
+В Samsung подтвердили наличие хранилища для приватных криптовалютных ключей [в модели Galaxy S10](https://forklog.com/v-samsung-podtverdili-nalichie-hranilishha-dlya-privatnyh-kriptovalyutnyh-klyuchej-v-modeli-galaxy-s10/)
+
+Слухи о том, что в новом смартфоне Samsung будет встроено хранилище для приватных криптовалютных ключей, подтвердились. Компания представила линейку устройств Galaxy S10, S10e и S10+. Именно в Galaxy S10 и будет такое хранилище.
+
+
+***
