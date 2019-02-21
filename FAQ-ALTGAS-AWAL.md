@@ -164,3 +164,14 @@
 - [Virtualization-based Security (VBS)](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-vbs)
 
 ***
+
+### Вопрос 13
+
+**Пример "личной информации", которая может храниться в "криптосейфе" AWAL из области медицины? Есть ли на это спрос?**
+
+✔️
+Пример спроса из клиники:
+
+"Any info which if leaked that can potentially breach patient confidentiality must be protected. Although we don’t necessarily need to protect all of patient’s data, certain data like HIV status and something simple like blood grouping may need protection."
+
+***
