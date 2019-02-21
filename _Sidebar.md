@@ -111,4 +111,5 @@
 - [FAQ-AWAL](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AWAL/)
 - [FAQ-Эмиссия](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Money-Emission/)
 - [FAQ-Блокчейн](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Blockchain/)
+- [FAQ-Хостинг 2.0](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Datacenter-as-a-Computer/)
 - [FAQ-Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics-Eng/)
