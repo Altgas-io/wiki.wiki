@@ -33,3 +33,9 @@
 
 
 ***
+
+5. **Button Wallet**
+
+"[LightySig](https://medium.com/ethereum-classic-labs/button-wallet-releases-lightysig-for-easy-dapp-development-b05fc437e2e3) is a single library that incorporates the same function for all blockchains. The tool gives developers access to different blockchains, while also ensuring better security and scalability. It also provides developers with a more convenient multi-blockchain development environment."
+
+***
