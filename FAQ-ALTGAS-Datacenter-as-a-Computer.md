@@ -13,5 +13,6 @@
 
 By 2020, 47% of all servers, 68% of all processing, 57% of all data stored, and 53% of all traffic will be hyperscale. In order to sell drives into a socket in the hyperscale data center, SSD providers must meet hyperscale requirements."
 
+[HYPERSCALE DATA CENTERS: A GAME CHANGER FOR SSD DESIGNS](http://s3.mentor.com/public_documents/whitepaper/resources/mentorpaper_104672.pdf)
 
 ***
