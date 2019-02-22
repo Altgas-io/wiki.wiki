@@ -175,3 +175,15 @@
 "Any info which if leaked that can potentially breach patient confidentiality must be protected. Although we don’t necessarily need to protect all of patient’s data, certain data like HIV status and something simple like blood grouping may need protection."
 
 ***
+
+### Вопрос 14
+
+**Какие есть сильные решения для аутентификации, которые можно использовать также и в AWAL?**
+
+✔️
+
+- Intel® Enhanced Privacy ID (EPID) Security Technology
+
+[A Cost-Effective Foundation for End-to-End IoT Security](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/intel-epid-white-paper.pdf)
+
+***
