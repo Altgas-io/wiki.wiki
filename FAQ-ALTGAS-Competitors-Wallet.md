@@ -39,3 +39,12 @@
 "[LightySig](https://medium.com/ethereum-classic-labs/button-wallet-releases-lightysig-for-easy-dapp-development-b05fc437e2e3) is a single library that incorporates the same function for all blockchains. The tool gives developers access to different blockchains, while also ensuring better security and scalability. It also provides developers with a more convenient multi-blockchain development environment."
 
 ***
+6. **Coinbase Custody**
+
+"Не стоит бояться, что доступ к холодному кошельку имеет только один человек. Хороший сервис никогда не даст доступ к средствам клиентов одному человеку – вместо этого используются несколько ключей, причем чем крупнее транзакция, тем большее количество сотрудников должно быть вовлечено.
+
+Глава Coinbase отметил, что хотя аппаратные кошельки весьма хороши в плане защиты активов, и сам Армстронг очень любит эти решения, они все же не дотягивают до холодного хранилища в плане безопасности. Когда кошелек полностью отключен от интернета, у злоумышленников нет никакой возможности получить к нему доступ."
+
+[Coinbase Custody хранит более $500 млн в криптовалютных активах](https://bitnovosti.com/2019/02/22/coinbase-custody-hranit-bolee-500-mln-v-kriptovalyutnyh-aktivah/)
+
+***
