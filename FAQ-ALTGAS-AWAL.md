@@ -187,3 +187,20 @@
 [A Cost-Effective Foundation for End-to-End IoT Security](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/intel-epid-white-paper.pdf)
 
 ***
+
+### Вопрос 15
+
+**Какие есть варианты для аудита защиты кошелька AWAL?**
+
+✔️
+### ARM - Platform Security Architecture
+
+**Arm partners with leading global test labs unveiling independent security certification scheme for IoT devices.**
+
+Arm has announced the fourth stage in the roll-out of the **Platform Security Architecture**, an industry best practise framework for standardizing the design of secure IoT devices.
+
+**PSA Certified™** provides a simple and comprehensive approach to security testing. It has two elements: a multi-level security robustness scheme and a developer focused API test scheme. PSA Certified enables IoT solution developers and device makers to establish the security and authenticity of the data collected from a diverse world of IoT devices.
+Industry’s leading independent security testing labs will validate the implementation of PSA secure principles, building trust in IoT and services.
+
+***
+
