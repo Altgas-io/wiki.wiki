@@ -203,4 +203,14 @@ Arm has announced the fourth stage in the roll-out of the **Platform Security Ar
 Industry’s leading independent security testing labs will validate the implementation of PSA secure principles, building trust in IoT and services.
 
 ***
+### Вопрос 16
 
+**Какие есть примеры мутаций в пространстве F8 - как основы защиты AWAL?**
+
+✔️
+
+[Пример поколений мутаций F8](https://user-images.githubusercontent.com/46300574/54078885-92d4b880-42e1-11e9-8920-6f05487a24e3.png)
+
+![Мутации F8](https://user-images.githubusercontent.com/46300574/54078885-92d4b880-42e1-11e9-8920-6f05487a24e3.png)
+
+***
