@@ -28,6 +28,8 @@
 
 - [Финансовые FLOWs](#financial-flows)
 
+- [Социальные приложения](#social-flows)
+
 ***
 
 ## Fundamental FLOWS
@@ -133,3 +135,7 @@
 ## Financial FLOWS
 ### Финансовые FLOW
 - Trading Bot
+
+## Social FLOWS
+### Социальные приложения
+- Приложение "Глобальная безопасность человека" (_аналитика факторов угроз_)
