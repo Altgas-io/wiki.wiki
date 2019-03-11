@@ -50,3 +50,12 @@
 [Coinbase Custody хранит более $500 млн в криптовалютных активах](https://bitnovosti.com/2019/02/22/coinbase-custody-hranit-bolee-500-mln-v-kriptovalyutnyh-aktivah/)
 
 ***
+7. DataWallet 
+
+Децентрализованный кошелек данных DataWallet 
+
+[A Data-Ownership Assuring Blockchain Wallet For Privacy-Protected Data Exchange](https://datawallet.com/pdf/datawallet_whitepaper.pdf)
+ 
+Версия "кошелька данных" на ALTGAS []
+
+***
