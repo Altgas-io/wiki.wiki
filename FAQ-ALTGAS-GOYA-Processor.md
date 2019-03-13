@@ -68,3 +68,20 @@
 
 [Up to 32 clusters 544 processors !](http://www.mcsoc-forum.org/2012/files/MCSoC12Benini) **GAS-NUMA**
 **architecture.**
+
+***
+
+### Вопрос 7
+**На какой рынок тагетируется чип GOYA?**
+
+✔️ 
+
+Гибридный чип: "**Network Processor + AI Chip**" - GPNP архитектура (**General Purpose Network Processor**)
+
+_"Data from openai.com shows that AI compute growth requirement is **doubling every 3.5 months with a 300,000X increase since 2012**. Different companies are using different hardware development techniques to meet the AI compute growth requirements._
+
+_For example, AI chips from companies like **Graphcore** and **Mythic** are ASICs based on the novel, massively parallel architectures that maximize the data processing capabilities for the AI workloads. Others, like Intel, Nvidia, and AMD, continue to develop and optimize the existing architectures like GPU, CPU, and FPGA to keep up with the performance requirements of AI systems and stay ahead of emerging architectures._
+
+_The AI market is incredibly dynamic, with more than 50 startups and 25 established semiconductor companies all racing to capture portions of the emerging segment. This soaring growth in AI companies has created an environment of intense competition."_
+
+***
