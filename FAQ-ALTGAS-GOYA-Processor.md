@@ -87,3 +87,18 @@ _For example, AI chips from companies like **Graphcore** and **Mythic** are ASIC
 _The AI market is incredibly dynamic, with more than 50 startups and 25 established semiconductor companies all racing to capture portions of the emerging segment. This soaring growth in AI companies has created an environment of intense competition."_
 
 ***
+
+### Вопрос 8
+**Какие есть еще архитектуры, похожие на GOYA?**
+
+✔️ 
+
+- **Transport-Triggered Architectures**
+
+"**Transport Triggered Architecture (TTA)** is a processor design philosophy where the processors internal datapaths are exposed in the instruction set. All operation parameter reads and result writes are explicitly stated in the instruction set.
+
+TTA processor datapath consists of execution units, register files and buses that connect them. The processor is programmed by controlling directly the buses, and operations are executed as side-effect of these moves, by moving data to a specific trigger port of an function unit."
+
+[Transport-Triggered Architectures](http://tce.cs.tut.fi/tta.html)
+
+***
