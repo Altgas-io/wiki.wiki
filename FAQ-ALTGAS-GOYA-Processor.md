@@ -78,6 +78,8 @@
 
 Гибридный чип: "**Network Processor + AI Chip**" - GPNP архитектура (**General Purpose Network Processor**)
 
+**Спрос**:
+
 _"Data from openai.com shows that AI compute growth requirement is **doubling every 3.5 months with a 300,000X increase since 2012**. Different companies are using different hardware development techniques to meet the AI compute growth requirements._
 
 _For example, AI chips from companies like **Graphcore** and **Mythic** are ASICs based on the novel, massively parallel architectures that maximize the data processing capabilities for the AI workloads. Others, like Intel, Nvidia, and AMD, continue to develop and optimize the existing architectures like GPU, CPU, and FPGA to keep up with the performance requirements of AI systems and stay ahead of emerging architectures._
