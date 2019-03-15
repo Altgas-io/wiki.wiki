@@ -102,3 +102,11 @@ TTA processor datapath consists of execution units, register files and buses tha
 [Transport-Triggered Architectures](http://tce.cs.tut.fi/tta.html)
 
 ***
+
+### Вопрос 9
+**Какие есть примеры реализации криптографии на ASIP?**
+
+✔️ 
+
+[ASIP Architecture Exploration for efficient IPSec Encryption: A Case Study](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.132.1716&rep=rep1&type=pdf)
+***
