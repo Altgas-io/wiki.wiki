@@ -4,6 +4,6 @@
 
 Сервис “**Jigsaw on BlockChain**” – децентрализованный обмен визитками
 
-[ONTO-1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies/ONTO1-Jigsaw-on-BlockChain/)
+[ONTO-1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies/Jigsaw-on-BlockChain/)
 
 ***
