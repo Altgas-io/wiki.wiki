@@ -10,4 +10,8 @@
 
 ![ONTO1](https://user-images.githubusercontent.com/46300574/54482579-be622080-4856-11e9-923c-fcf3e2ce4e2e.png)
 
+### Пример ONTO-1 (Данные)
 
+[Пример ONTO-1](https://user-images.githubusercontent.com/46300574/54482603-2d3f7980-4857-11e9-831a-4b890505d5e4.png)
+
+![Пример ONTO-1](https://user-images.githubusercontent.com/46300574/54482603-2d3f7980-4857-11e9-831a-4b890505d5e4.png)
