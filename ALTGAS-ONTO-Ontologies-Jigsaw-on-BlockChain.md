@@ -2,6 +2,8 @@
 
 ### Сервис “Jigsaw on BlockChain” – децентрализованный обмен визитками
 
+Рассмотрим пример первой “**контентной**” плоскости для Оракула [[ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP/)]
+
 Структура “ONTO 1”:
 
 **ROOT_ONTO1**\corporate_level\ **Country**(Russia, etc..)\ **Year**(2010, etc..)\ **Corporation**("ARM",etc..)\department\NAME\position\EVENT
