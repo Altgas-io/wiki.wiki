@@ -12,3 +12,5 @@
 
 ## Влияющие документы
 - [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
+
+- [DataWallet - децентрализованный кошелек данных](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Data-Wallet)
