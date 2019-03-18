@@ -17,6 +17,7 @@
 - [ServiceChain](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ServiceChain/)
 - [Витрина](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ShowCase/)
 - [ALTGAS-Блокчейн](https://github.com/Altgas-io/wiki/wiki/ALTGAS-BlockChain/)
+- [Global Ontologies](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Global-Ontologies-GONT/)
 - [ALTGAS-ICO](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ICO/)
 
 **FUPE**
