@@ -14,3 +14,5 @@
 - [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
 
 - [DataWallet - децентрализованный кошелек данных](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Data-Wallet)
+
+- [Тестовая онтологическая плоскость контента для сервиса продажи визиток](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
