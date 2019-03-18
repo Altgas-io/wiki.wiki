@@ -1,3 +1,11 @@
 ## ALTGAS DataWallet-FLOW
 
 ### "Поток" (FLOW) продажи контента через DataWallet ("кошелек-данных") в экосистеме ALTGAS
+
+***
+
+"Кошелек-данных" - **DataWallet** - имеет множество практических применений для работы с контентом.
+
+Например, [ALTGAS для универсальной модели комиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Software-Licensing).
+
+**Рассмотрим практическое FLOW для подготовки контента и дальнейшей его продажи через DataWallet**. 
