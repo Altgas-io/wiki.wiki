@@ -49,6 +49,12 @@ _2) Facebook's data is siloed from other useful/valuable data sources, and is mu
 
 _Also, even if Facebook and the like decreases your potential profits somehow, your data has immense value to you because it will enable things like instantly-trained AI, imrpoved personalization, and simple data portability."_
 
+### FLOW сервиса “кошелек данных”, начиная с sales-витрины, до технологической реализации
+
+[FLOW сервиса “кошелек данных”](https://user-images.githubusercontent.com/46300574/54566254-60ae0f80-49e1-11e9-9eb6-efa72aff4775.png)
+
+![FLOW сервиса DataWallet](https://user-images.githubusercontent.com/46300574/54566254-60ae0f80-49e1-11e9-9eb6-efa72aff4775.png)
+
 ## Монетизация 
 
 Концепция DataWallet монетизируется через продажу альтернативного газа **AlGas** – “топлива” для работы кошелька.
