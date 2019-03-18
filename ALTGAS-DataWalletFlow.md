@@ -3,7 +3,7 @@
 ### "Поток" (FLOW) продажи контента через DataWallet ("кошелек-данных") в экосистеме ALTGAS
 
 ***
-_Модель продаж "децентрализованных данных" - как будущий "Big Thing", и уже подтвержденная инвестициями._
+_Модель продаж "децентрализованных данных" - как будущий "Big Thing", и уже подтвержденная инвестициями<sup>5</sup>._
 
 "Кошелек-данных" - **DataWallet** (на базе ядра [AWAL](https://github.com/Altgas-io/wiki/wiki/AWAL)) - имеет множество практических применений для работы с контентом.
 
@@ -64,12 +64,12 @@ _Also, even if Facebook and the like decreases your potential profits somehow, y
 ***
 
 ## Влияющие документы
-- [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
+1. [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
 
-- [DataWallet - децентрализованный кошелек данных](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Data-Wallet)
+2. [DataWallet - децентрализованный кошелек данных](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Data-Wallet)
 
-- [Тестовая онтологическая плоскость контента для сервиса продажи визиток](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
+3. [Тестовая онтологическая плоскость контента для сервиса продажи визиток](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
 
-- [ALTGAS для универсальной модели комиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Software-Licensing)
+4. [ALTGAS для универсальной модели комиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Software-Licensing)
 
-- [Tim Draper is backing the "DataWallet" idea](https://techcrunch.com/2015/07/10/datawallet-seed-funding/)
+5. [Tim Draper is backing the "DataWallet" idea](https://techcrunch.com/2015/07/10/datawallet-seed-funding/)
