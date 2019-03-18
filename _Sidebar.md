@@ -88,6 +88,7 @@
 **[ALTGAS FLOWS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-FLOWS)**
 - [Создание ALTGAS сервиса](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Service-DesignFlow/)
 - [ContentFlow](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ContentFlow)
+- [DataWalletFlow](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)
 
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
