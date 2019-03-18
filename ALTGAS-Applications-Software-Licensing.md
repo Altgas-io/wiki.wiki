@@ -122,6 +122,8 @@ _*) По финансовым отчетам для бухгалтерии эт�
 
 2. [Кошельки- делегаты](https://github.com/Altgas-io/wiki/wiki/ALTGAS-IoT) 
 
+3. [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
+
 ## GUI DEMO
 
 [Ядро ALTGAS Wallet](https://user-images.githubusercontent.com/46300574/54078308-0f15ce80-42d7-11e9-9c99-df22b758e8d4.JPG)
