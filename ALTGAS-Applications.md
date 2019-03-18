@@ -125,6 +125,7 @@
 ***
 ## Scientific FLOWS
 ### Научные FLOW
+- [Монетизация научных статей и фундаментальных знаний через пространство онтологий GONT](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Applications-GONT-for-Science)
 
 ***
 ## Entertainment FLOWS
