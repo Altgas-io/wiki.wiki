@@ -16,3 +16,8 @@
 
 Например,
 [Akka, акторы и реактивное программирование](https://habr.com/ru/company/piter/blog/266103/)
+
+***
+
+## Влияющие документы
+- [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
