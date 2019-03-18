@@ -48,6 +48,8 @@ _2) Facebook's data is siloed from other useful/valuable data sources, and is mu
 
 _Also, even if Facebook and the like decreases your potential profits somehow, your data has immense value to you because it will enable things like instantly-trained AI, imrpoved personalization, and simple data portability."_
 
+## Монетизация 
+
 ***
 
 ## Влияющие документы
