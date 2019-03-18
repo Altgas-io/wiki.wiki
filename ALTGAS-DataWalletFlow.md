@@ -22,11 +22,31 @@
 
 ### Для этого и вводится DataWallet
 
-Под личной информацией мы понимаем, например, и накопленные пользователем контакты, которые у пользователя забирают совсем бесплатно (через соцсети). В обычной картине мира пользователь никак не может влиять на это.
+Под личной информацией мы понимаем, например, и накопленные пользователем контакты, которые у пользователя забирают совсем бесплатно (через соцсети). В обычной картине мира пользователь никак не может повлиять на это.
 
 В более широком смысле, под личной (частной) информацией нужно понимать и любые уникальные знания пользователя, которые он не может монетизировать без посредников в современном мире. А посредники (“**Молох посредников**”) заберут всю основную прибыль, используя состояние монополии на рынке.   
 
 **Все эти проблемы решает концепция кошелька данных и создание экосистемы рынка “децентрализованных данных”**.
+
+_**Case: DataWallet VS Facebook**_
+
+_"If you're in the US, there's nothing that can 100% stop Facebook from **selling your data at the moment**.  However, you definitely can limit Facebook's ability to sell your data directly by modifying your privacy/ad settings.  Biggest ones being:_
+
+_**location** — https://www.facebook.com/settings?tab=location_
+
+_**facial recognition** — https://www.facebook.com/settings?tab=facerec_
+
+_**apps/websites** — https://www.facebook.com/settings?tab=applications_
+
+_**ads** — https://www.facebook.com/ads/preferences/?entry_product=ad_settings_screen_
+
+_Facebook might try to undersell Datawallet users, but Datawallet users have a few advantages:_
+
+_1) Facebook can only use so much of it's information on you, so that data is not as useful in their hands as it is when you're the direct owner and controller._
+
+_2) Facebook's data is siloed from other useful/valuable data sources, and is much less valuable when split like this, then in the one, unified profile you make with your Datawallet_
+
+_Also, even if Facebook and the like decreases your potential profits somehow, your data has immense value to you because it will enable things like instantly-trained AI, imrpoved personalization, and simple data portability."_
 
 ***
 
