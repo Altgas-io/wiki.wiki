@@ -50,6 +50,10 @@ _Also, even if Facebook and the like decreases your potential profits somehow, y
 
 ## Монетизация 
 
+[Ядро ALTGAS Wallet](https://user-images.githubusercontent.com/46300574/54078308-0f15ce80-42d7-11e9-9c99-df22b758e8d4.JPG)
+
+![ALTGAS Wallet](https://user-images.githubusercontent.com/46300574/54078308-0f15ce80-42d7-11e9-9c99-df22b758e8d4.JPG)
+
 ***
 
 ## Влияющие документы
