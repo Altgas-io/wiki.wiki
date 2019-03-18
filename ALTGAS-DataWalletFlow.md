@@ -50,9 +50,15 @@ _Also, even if Facebook and the like decreases your potential profits somehow, y
 
 ## Монетизация 
 
+Концепция DataWallet монетизируется через продажу альтернативного газа **AlGas** – “топлива” для работы кошелька.
+
+[Микро-протокол 1. Продажа показов контента](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-Content-Selling)
+
 [Ядро ALTGAS Wallet](https://user-images.githubusercontent.com/46300574/54078308-0f15ce80-42d7-11e9-9c99-df22b758e8d4.JPG)
 
 ![ALTGAS Wallet](https://user-images.githubusercontent.com/46300574/54078308-0f15ce80-42d7-11e9-9c99-df22b758e8d4.JPG)
+
+- Кошелек работает на **ALTGAS** - "альтернативном" газе.
 
 ***
 
@@ -64,3 +70,5 @@ _Also, even if Facebook and the like decreases your potential profits somehow, y
 - [Тестовая онтологическая плоскость контента для сервиса продажи визиток](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
 
 - [ALTGAS для универсальной модели комиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Software-Licensing)
+
+- [Tim Draper is backing the "DataWallet" idea](https://techcrunch.com/2015/07/10/datawallet-seed-funding/)
