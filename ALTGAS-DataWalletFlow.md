@@ -5,9 +5,9 @@
 ***
 _Модель продаж "децентрализованных данных" - как будущий "Big Thing", и уже подтвержденная инвестициями<sup>5</sup>._
 
-"Кошелек-данных" - **DataWallet** (на базе ядра [AWAL](https://github.com/Altgas-io/wiki/wiki/AWAL)) - имеет множество практических применений для работы с контентом.
+"Кошелек-данных" - **DataWallet** (на базе ядра [AWAL](https://github.com/Altgas-io/wiki/wiki/AWAL)) - имеет множество практических применений для работы с контентом<sup>1</sup>.
 
-Например, [ALTGAS для универсальной модели комиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Software-Licensing) - для **лицензирования софта**.
+Например, [ALTGAS для универсальной модели комиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Software-Licensing) - новая модель **лицензирования софта**.
 
 **Рассмотрим практическое FLOW для подготовки контента и дальнейшей его продажи через DataWallet**. 
 
