@@ -9,3 +9,6 @@
 Например, [ALTGAS для универсальной модели комиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Software-Licensing).
 
 **Рассмотрим практическое FLOW для подготовки контента и дальнейшей его продажи через DataWallet**. 
+
+## Влияющие документы
+- [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
