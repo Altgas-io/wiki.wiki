@@ -144,7 +144,7 @@ _Also, even if Facebook and the like decreases your potential profits somehow, y
 
 - Кошелек работает на **ALTGAS** - "альтернативном" газе.
 
-## Визуализация запутывания хранилища контента
+## Визуализация запутывания для хранилища контента
 
 [Запутывание хранилища кошелька](https://user-images.githubusercontent.com/46300574/54571875-b096d180-49f5-11e9-9182-bfbdd6b640d6.JPG)
 
