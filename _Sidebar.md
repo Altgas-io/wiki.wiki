@@ -117,4 +117,5 @@
 - [FAQ-Блокчейн](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Blockchain/)
 - [FAQ-Хостинг 2.0](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Datacenter-as-a-Computer/)
 - [FAQ-Реализации ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Business/)
+- [FAQ-GONT](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-GONT/)
 - [FAQ-Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics-Eng/)
