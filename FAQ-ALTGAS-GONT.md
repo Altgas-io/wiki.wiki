@@ -6,3 +6,7 @@
 **В каком виде хранятся "плоскости" Оракула (деревья смыслов)?**
 
 ✔️ 
+
+[Хранилище Оракула](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-BlockChain-Oracle-Storage)
+
+***
