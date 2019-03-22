@@ -93,7 +93,7 @@
 
 **Whitepaper**
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
-- [ALTGAS-Whitepaper-RUS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper-Russian/)
+- [ALTGAS-Whitepaper-RUS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian/)
 
 **FAQ**
 - [FAQ-Архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture/)
