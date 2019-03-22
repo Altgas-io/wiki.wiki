@@ -28,6 +28,8 @@
 
 - Через **FLOWS** ("Потоки").
 
+Например, [ALTGAS DataWallet-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)
+
 ***
 
 ### Вопрос 3
@@ -35,7 +37,5 @@
 **В чем различие между "AlGas" и "ALTGAS"?**
 
 ✔️
-
-Например, [ALTGAS DataWallet-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)
 
 ***
