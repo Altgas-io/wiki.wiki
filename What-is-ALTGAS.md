@@ -36,3 +36,4 @@ ALTGAS дает фундаментальную основу для "энерге
 
 ## Влияющие документы
 - [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
+- [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
