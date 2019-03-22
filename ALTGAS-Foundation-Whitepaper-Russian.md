@@ -69,7 +69,7 @@
 
 ### Создание глобальных онтологий (GONT)
  
-_**GONT – маркетинговое имя для ALTGAS OLAP Оракула**_
+_**GONT – маркетинговое имя для "ALTGAS OLAP"-Оракула**_ [[ALTGAS-Оракул](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP)]
 
 _Прототип бизнес модели для “Этапа 1” : “**Модель Metaweb**”_<sup>1</sup>
 
