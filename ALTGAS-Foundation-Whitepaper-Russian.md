@@ -89,7 +89,7 @@ _Хотя, аналогично данным, DataWallet может хранит
 Поэтому, сейчас рассмотрим два “**контентных FLOW**”.
 
 ### Какого типа ONTO (онтологии) создаются на данном этапе?
-- Для **Content-Flow** []
+- Для **Content-Flow** [[ALTGAS ContentFLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ContentFlow)]
 
 Пример: 
 
