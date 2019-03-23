@@ -95,6 +95,9 @@
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
 - [ALTGAS-Whitepaper-RUS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian/)
 
+**[Проекты](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects/)**
+- [The Invisible Man](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man/)
+
 **FAQ**
 - [FAQ-Архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture/)
 - [FAQ-Инновации](https://github.com/Altgas-io/wiki/wiki/FAQ-Innovations/)
