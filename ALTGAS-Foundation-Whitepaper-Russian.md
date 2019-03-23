@@ -204,4 +204,6 @@ Metaweb Technologies, Inc. — американская компания из С
 
 - [Микро-протоколы и Майнинг целостности](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols)
 
+- [DataWallet - децентрализованный кошелек данных](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Data-Wallet)
+
 ***
