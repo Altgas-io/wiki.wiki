@@ -118,7 +118,7 @@ _Хотя, аналогично данным, DataWallet может хранит
 ***
 ### Первые реализуемые ALTGAS-проекты с DataWallet  
 
-- Сценарий сериала для сервиса **FILMFLOWS** []
+- Сценарий сериала для сервиса **FILMFLOWS** [[Проект "НЕВИДИМКИ В ГОРОДЕ"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man)]
 
 - Сервис децентрализованного обмена визитками [[Decenter-Name-Cards](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Name-Cards)]
 
