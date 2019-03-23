@@ -195,4 +195,6 @@ Metaweb Technologies, Inc. — американская компания из С
 
 - [Интеграция ALTGAS в код Ethereum](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Ethereum-Integration)
 
+- [Микро-протоколы и Майнинг целостности](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols)
+
 ***
