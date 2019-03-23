@@ -32,3 +32,6 @@ FILMFLOWS вознаграждает всю цепочку создания ко
 [Прогнозируемая капитализация AKKA-based проектов ](https://user-images.githubusercontent.com/46300574/51610102-f6bb4180-1f2c-11e9-9656-00cd519a0af1.png)
 
 ![Прогнозируемая капитализация AKKA-based проектов ](https://user-images.githubusercontent.com/46300574/51610102-f6bb4180-1f2c-11e9-9656-00cd519a0af1.png)
+
+## Полезные ссылки
+- [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
