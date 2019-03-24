@@ -61,6 +61,11 @@ _Например, **Невидимки**, помещенные в опреде�
 При этом, мы можем запустить производство таких серий для любого города в мире.
 
 ***
+## Ссылки на референс
+
+1. Планета "Пентиум" : [3D ANIMATION VUE 10 xSTREAM](https://www.youtube.com/watch?v=KvpUmCoJ-S8) 
+
+***
 
 ## Полезные ссылки
 - [Сервис FILMFLOWS (Netflix on Blockchain)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Netflix-on-Blockchain)
