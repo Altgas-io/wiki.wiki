@@ -70,7 +70,7 @@
 ## Этап 0 - Создание базового ядра для приложения DataWallet
 ### Phase 0
 
-Для реализации базового ядра кошелька мы реализуем весь **FLOW разработки DataWallet** [].
+Для реализации базового ядра кошелька мы реализуем весь **FLOW разработки DataWallet** [[ALTGAS DataWallet-Development-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWallet-Development-Flow)].
 
 ***
 
