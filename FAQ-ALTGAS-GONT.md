@@ -29,6 +29,7 @@
 **Где расположены описания плоскостей глобальных онтологий?**
 
 ✔️ 
+
 [ONTO-Оракул (GONT)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies)
 
 ***
