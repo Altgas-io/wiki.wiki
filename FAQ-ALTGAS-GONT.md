@@ -24,3 +24,11 @@
 Все стратегии реализуются через **Микро-протоколы в ALTGAS** [[ALTGAS: Micro Protocols](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols)] 
 
 ***
+
+### Вопрос 3
+**Где расположены описания плоскостей глобальных онтологий?**
+
+✔️ 
+[ONTO-Оракул (GONT)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies)
+
+***
