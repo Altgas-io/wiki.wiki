@@ -28,3 +28,7 @@ _Дерево, будучи само по себе сильно запутанн
 ![Погружение контента в "тепловой шум"](https://user-images.githubusercontent.com/46300574/54160842-a149de00-4461-11e9-81a5-410239d3389d.png)
 
 [Releases](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Data-Wallet-Releases)
+
+## Влияющие документы
+
+[DataWallet-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)
