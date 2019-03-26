@@ -202,3 +202,8 @@ In addition to SDN, the OpenFlow protocol [11] leverages network management by p
 Базовая теоретическая статья:
 
 [The Datacenter as a Computer](https://www.morganclaypool.com/doi/pdfplus/10.2200/S00874ED3V01Y201809CAC046)
+
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
