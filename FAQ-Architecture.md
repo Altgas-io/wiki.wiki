@@ -316,3 +316,7 @@ AWAL - это семейство сверх-защищенных кошельк�
 - **Структурный кошелек AWAL** (AWAL-контентный кошелек)
 - **Кошелек Создателя** (AWAL-Creator-Wallet)
 
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
