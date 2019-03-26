@@ -6,4 +6,8 @@
 [DataWallet-Development-FLOW](https://user-images.githubusercontent.com/46300574/54997805-9ce30080-4fdd-11e9-91b8-bb6a6f4a26d2.JPG)
 
 ![DataWallet-Development-FLOW](https://user-images.githubusercontent.com/46300574/54997805-9ce30080-4fdd-11e9-91b8-bb6a6f4a26d2.JPG)
+
 ***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
