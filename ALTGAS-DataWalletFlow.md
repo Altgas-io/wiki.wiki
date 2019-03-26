@@ -161,3 +161,8 @@ _Also, even if Facebook and the like decreases your potential profits somehow, y
 4. [ALTGAS для универсальной модели комиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Software-Licensing)
 
 5. [Tim Draper is backing the "DataWallet" idea](https://techcrunch.com/2015/07/10/datawallet-seed-funding/)
+
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
