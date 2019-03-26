@@ -32,3 +32,6 @@ _Дерево, будучи само по себе сильно запутанн
 ## Влияющие документы
 
 [DataWallet-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
