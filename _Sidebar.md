@@ -94,8 +94,8 @@
 - [Decenter-Video-Flow](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Decenter-Video-Flow)
 
 **Whitepaper**
-- [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
 - [ALTGAS-Whitepaper-RUS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian/)
+- [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
 
 **[Проекты](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects/)**
 - [The Invisible Man](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man/)
