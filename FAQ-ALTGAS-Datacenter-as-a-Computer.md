@@ -16,3 +16,5 @@ By 2020, 47% of all servers, 68% of all processing, 57% of all data stored, and 
 [HYPERSCALE DATA CENTERS: A GAME CHANGER FOR SSD DESIGNS](http://s3.mentor.com/public_documents/whitepaper/resources/mentorpaper_104672.pdf)
 
 ***
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
