@@ -416,3 +416,5 @@ F8 - ключевая функция для "майнинга целостнос
 [В Bitcoin Core прокомментировали слухи о возможном заговоре с целью увеличения эмиссии биткоина](https://forklog.com/v-bitcoin-core-prokommentirovali-sluhi-o-vozmozhnom-zagovore-s-tselyu-uvelicheniya-emissii-bitkoina/)
 
 ***
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
