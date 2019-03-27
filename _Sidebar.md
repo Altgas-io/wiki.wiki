@@ -38,6 +38,7 @@
 
 **[ONTO-Оракул(GONT)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies)**
 - [Форматы Оракула](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-OLAP-Oracle-Formats/)
+- [Кодирование Оракула](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-OLAP-Oracle-Coding/)
 
 **[EnergyCoin-StableCoin](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-StableCoin)**
 
