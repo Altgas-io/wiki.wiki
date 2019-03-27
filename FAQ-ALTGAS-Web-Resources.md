@@ -1,6 +1,6 @@
 ## FAQ - какие Web-ресурсы использует ALTGAS Foundation
 
-1. **Основной сайт**
+1. **Основной сайт ALTGAS Foundation**
 
 ✔️ 
 www.altgas.io
@@ -10,6 +10,12 @@ www.altgas.io
 
 ✔️ 
 www.gont.pro
+
+***
+3. **Блоги по разработке ALTGAS-GOYA чипа**
+
+✔️
+[fabless.livejournal.com](https://fabless.livejournal.com/)
 
 ***
 
