@@ -9,5 +9,10 @@
 
 ***
 
+[Ядро кошелька (ячейка сейфа)](https://user-images.githubusercontent.com/46300574/55118682-360a3800-5100-11e9-9087-1755bda9ade5.JPG)
+![Ядро кошелька](https://user-images.githubusercontent.com/46300574/55118682-360a3800-5100-11e9-9087-1755bda9ade5.JPG)
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
