@@ -24,7 +24,7 @@
 
 ✔️ 
 
-### Поколения Оракула – GONT-1, GONT-2, GONT-3
+### Поколения Оракула – GONT-1, GONT-2, GONT-3, GONT-4, GONT-5
 
 1. **“Бит-фактор”**
 
@@ -32,9 +32,9 @@
 
 Постепенно “битовость” увеличится до **512** и **1024 бит** – что достаточно для описания (кодирования) всех знаний во Вселенной.
 
-[Поколения Оракула – GONT-1, GONT-2, GONT-3](https://user-images.githubusercontent.com/46300574/54987196-2d611700-4fc5-11e9-91da-588795bb6791.png)
+[Поколения Оракула – GONT-1, GONT-2, GONT-3, GONT-4, GONT-5](https://user-images.githubusercontent.com/46300574/54987196-2d611700-4fc5-11e9-91da-588795bb6791.png)
 
-![Поколения Оракула – GONT-1, GONT-2, GONT-3](https://user-images.githubusercontent.com/46300574/54987196-2d611700-4fc5-11e9-91da-588795bb6791.png)
+![Поколения Оракула – GONT-1, GONT-2, GONT-3, GONT-4, GONT-5](https://user-images.githubusercontent.com/46300574/54987196-2d611700-4fc5-11e9-91da-588795bb6791.png)
 
 2. **Фактор роста знаний**
 
