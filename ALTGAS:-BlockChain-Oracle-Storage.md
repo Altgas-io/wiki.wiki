@@ -8,5 +8,10 @@
 
 ![Криптосейф со структурой Оракула](https://user-images.githubusercontent.com/46300574/53169935-ca5c1900-35ef-11e9-8054-cf69357b2722.png)
 
+## Влияющие документы
+- [Пакетный протокол GESS для защищенных обменов в F8](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-F8-Space-and-GESS-Protocol)
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
