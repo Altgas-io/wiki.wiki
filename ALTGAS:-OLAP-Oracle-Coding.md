@@ -3,6 +3,11 @@
 ## Формат узлов Оракула GONT-Tree
 
 ### Структура GONT-Tree (с подписями владения)
+***
+
+- [Кодирование внутри ONTO-плоскостей](#onto-plane-coding)
+
+***
 ### ONTO Plane Coding
 **GONT_TREE**
 
