@@ -11,4 +11,8 @@
 Для сбора подобных сведений введем **FACTUM-ленту**. Т.е. "ленту", записывающую всю глобальную "фактологию". Использовать же для такой записи будем базис из онтологий.
 
 
+***
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
   
