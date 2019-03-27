@@ -129,7 +129,7 @@ _Хотя, аналогично данным, DataWallet может хранит
 ***
 ### Первые реализуемые ALTGAS-проекты с DataWallet  
 
-- Децентрализованный поисковик по видео [[GONT.PRO - смысловой децентрализованный поисковик](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-PRO)]
+- Децентрализованный поисковик по видео [[GONT.PRO - смысловой поиск по видео](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-PRO)]
 
 - Сценарий сериала для сервиса **FILMFLOWS** [[Проект "НЕВИДИМКИ В ГОРОДЕ"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man)]
 
