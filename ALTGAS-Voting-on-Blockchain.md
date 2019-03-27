@@ -32,3 +32,5 @@
 
 Для реализации любых сервисов поверх **GONT** мы вводим свой газ - AlGas. Свой газ даст нам возможность должным образом монетизировать любые децентрализованные сервисы. 
 
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
