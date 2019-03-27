@@ -19,3 +19,8 @@
 [Плоскость контента и плоскость сервиса](https://user-images.githubusercontent.com/46300574/52368829-63bbf480-2a60-11e9-8d84-b3489c02a7b9.png)
 
 ![Плоскость контента и плоскость сервиса](https://user-images.githubusercontent.com/46300574/52368829-63bbf480-2a60-11e9-8d84-b3489c02a7b9.png)
+
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
