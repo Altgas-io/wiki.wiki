@@ -5,7 +5,13 @@
 ### Структура GONT-Tree (с подписями владения)
 ***
 
+- [Кодирование ONTO-плоскостей внутри OLAP-куба](#onto-cube-coding)
+
 - [Кодирование внутри ONTO-плоскостей](#onto-plane-coding)
+
+
+***
+### ONTO Cube Coding
 
 ***
 ### ONTO Plane Coding
