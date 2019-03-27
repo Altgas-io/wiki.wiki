@@ -45,3 +45,8 @@
 Хранилище смарт контракта нужно расширить для складирования VM пользователей.
 
 **Genesis VM** мы просто создаем руками - не по общему правилу автоматической генерации виртуальных машин.
+
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
