@@ -37,3 +37,8 @@
 [Варианты производящей функции и адаптация консенсуса](https://user-images.githubusercontent.com/46300574/51753553-1e481080-20cb-11e9-9766-0fb28953e55c.png)
 
 ![Варианты производящей функции и адаптация консенсуса](https://user-images.githubusercontent.com/46300574/51753553-1e481080-20cb-11e9-9766-0fb28953e55c.png)
+
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
