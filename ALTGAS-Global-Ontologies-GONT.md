@@ -49,3 +49,6 @@
 - За счет введения **ленты Factum - глобальной фактологии**.
 
 ["Глубокие онтологии" для AL SEARCH](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Deep-ONTO-for-ALSEARCH-R&D)
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
