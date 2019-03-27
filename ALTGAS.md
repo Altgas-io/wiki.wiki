@@ -78,3 +78,6 @@ _"Genesys-Pro is a generic state-of-the-art test program generator for processor
 Только вместо инструкций - транзакции.
 
 Поэтому, планировщик канала можно назвать "компилятор канала".
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
