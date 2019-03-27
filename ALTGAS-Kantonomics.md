@@ -4,3 +4,6 @@
 
 Кантономика является единственной экономикой ALTGAS, которая будет работать 
 после завершения действия токеномики (с момента запуска MainNet **Майнига целостности**, как Ethereum-fork, и выпуска своей валюты)
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
