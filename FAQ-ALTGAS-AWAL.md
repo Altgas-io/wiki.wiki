@@ -214,3 +214,26 @@ Industry’s leading independent security testing labs will validate the impleme
 ![Мутации F8](https://user-images.githubusercontent.com/46300574/54078885-92d4b880-42e1-11e9-8920-6f05487a24e3.png)
 
 ***
+
+### Вопрос 17
+
+**Какая бизнес модель у кошелька AWAL? Как будет происходить монетизация?**
+
+✔️
+
+**Бизнес модель**:
+
+- Монетизация через механизм **ALTGAS**
+
+- **ALTGAS** дает возможность ввести TxFee за все операции кошелька.
+
+- Чтобы заставить кошелек работать, нужно купить пул газа AlGas и “ввести” в кошелек **депозит**.
+
+“Молекулы” газа AlGas совершают работу по восстановлению запутанной и зашифрованной информации.
+
+Это стоит “денег”.
+AlGas – топливо, которое можно купить (на **ALTGAS-бирже**).
+
+***
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
