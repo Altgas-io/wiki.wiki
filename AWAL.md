@@ -104,5 +104,15 @@
 
 ![Стратегия Кошелек - Криптосейф - Биржа](https://user-images.githubusercontent.com/46300574/50946042-ad88dd80-14a8-11e9-8ba6-0657f2e7dc9f.png)
 
+***
+
 ## Влияющие документы
 - [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
+
+***
+
+## Полезные ссылки
+
+1. [ FAQ: Вопросы про "кошелек" AWAL](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AWAL)
+
+2. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
