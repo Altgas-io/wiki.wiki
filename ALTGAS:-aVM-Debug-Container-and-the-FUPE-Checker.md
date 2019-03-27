@@ -50,5 +50,21 @@
 
 ***
 
+### Аналоги ETHEREUM VS ALTGAS - как сравнить проверку целостности?
+
+✔️ 
+
+### ETH:
+
+**Global Merkle (HASH(RLP(Storage (Code))))**
+
+### ALTGAS:
+
+**Global Merkle (Local Merkle (F8 (Storage (Code))))**
+
+Из за необходимости хранить часть приватных данных в контейнере (**DataWallet**) - появляется локальный **Local Merkle**.
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
