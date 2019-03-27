@@ -21,3 +21,8 @@
 Для этого нужно создать новую (свою) плоскость в Оракуле [[ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP)].
 
 "Владение плоскостью" закрепляется за Создателем при помощи ["Майнинга целостности"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Mining-of-the-Integrity).
+
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
