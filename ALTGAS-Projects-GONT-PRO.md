@@ -6,7 +6,11 @@
 ***
 
 ## Влияющие документы
+
 1. [ALTGAS и глобальные онтологии (Global-Ontologies-GONT)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Global-Ontologies-GONT)
+
+2. [ALTGAS and Googleplex on a chip](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Googleplex-on-a-chip)
+
 ***
 
 ## Полезные ссылки
