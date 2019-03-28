@@ -89,6 +89,17 @@ altgas.io@gmail.com
 - [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
 
 ***
+### Вопрос 8
+
+**Зачем нужен DataWallet?**
+
+✔️
+
+- **DataWallet** упрощает пользователю всю работу с [микро-протоколами](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols) по взаимодействию с **Оракулом и Блокчейном**. А также, **DataWallet** реализует максимальную степень защищенности для цифровых активов.
+
+В конечном итоге, **DataWallet** - это просто удобный "пульт управления" всей системой (в рамках полномочий пользователя). 
+
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
