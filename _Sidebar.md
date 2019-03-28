@@ -100,6 +100,7 @@
 
 **[Проекты](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects/)**
 - [GONT.PRO](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-PRO/)
+- [Децентрализованный CRM](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Decentr-CRM/)
 - [The Invisible Man](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man/)
 
 **FAQ**
