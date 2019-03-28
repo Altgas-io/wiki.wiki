@@ -53,7 +53,10 @@
 ### Вопрос 5
 
 **Как стать партнером ALTGAS Foundation?**
+
 ✔️ 
+
+altgas.io@gmail.com
 
 ***
 
