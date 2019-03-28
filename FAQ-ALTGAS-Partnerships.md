@@ -80,6 +80,16 @@ altgas.io@gmail.com
 
 ***
 
+### Вопрос 7
+
+**В каких "отраслях" и областях приложений можно получить поддержку от ALTGAS быстрее всего?**
+
+✔️
+
+- 
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
 2. [FAQ Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics)
