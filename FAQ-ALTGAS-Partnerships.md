@@ -78,6 +78,8 @@ altgas.io@gmail.com
 
 Например, бизнес может мгновенно найти нужные бизнес-контакты в ["Сервисе децентрализованного обмена визитками"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Name-Cards).
 
+**Партнер автоматически становится участником децентрализованной CRM-системы [GONT.GURU](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Decentr-CRM)**.
+
 ***
 
 ### Вопрос 7
