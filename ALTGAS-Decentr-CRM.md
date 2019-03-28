@@ -1,0 +1,1 @@
+## GONT.GURU - децентрализованная CRM (Customer Relationship Management)-система
