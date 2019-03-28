@@ -86,7 +86,7 @@ altgas.io@gmail.com
 
 ✔️
 
-- 
+- [Приложения для платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications)
 
 ***
 
