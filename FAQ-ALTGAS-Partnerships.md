@@ -37,3 +37,7 @@
 Партнер получает возможность создавать новые цепочки бизнеса (неограниченно) в режиме конструктора и быстро выводить из на ALTGAS-биржу бизнес процессов и альтернативного газа.
 
 ***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+2. [FAQ Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics)
