@@ -108,3 +108,10 @@ Direct-mapped cache осуществляет только tag сравнение
 [FUPE.TLB.DTLB](https://user-images.githubusercontent.com/46300574/51071887-64cc5280-1669-11e9-96ed-8c6ba51daf53.png)
 
 ![FUPE.TLB.DTLB](https://user-images.githubusercontent.com/46300574/51071887-64cc5280-1669-11e9-96ed-8c6ba51daf53.png)
+
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
