@@ -102,6 +102,23 @@ altgas.io@gmail.com
 В конечном итоге, **DataWallet** - это просто удобный "пульт управления" всей системой (в рамках полномочий пользователя). 
 
 ***
+### Вопрос 9
+
+**Как будет зарабатывать партнер на платформе ALTGAS?**
+
+✔️
+
+Партнер будет зарабатывать на продаже своего альтернативного газа **AlGas** полезным сервисам для конечных потребителей.
+
+**Продажа газа реализуется через кошелек AWAL**.
+
+[Ядро ALTGAS Wallet](https://user-images.githubusercontent.com/46300574/54078308-0f15ce80-42d7-11e9-9c99-df22b758e8d4.JPG)
+
+![ALTGAS Wallet](https://user-images.githubusercontent.com/46300574/54078308-0f15ce80-42d7-11e9-9c99-df22b758e8d4.JPG)
+
+- Кошелек работает на **ALTGAS** - "альтернативном" газе.
+ 
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
