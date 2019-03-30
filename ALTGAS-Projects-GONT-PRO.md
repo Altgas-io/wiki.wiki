@@ -46,6 +46,8 @@
 
 2. [ALTGAS and Googleplex on a chip](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Googleplex-on-a-chip)
 
+3. [ALTGAS DataWallet-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)
+
 ***
 
 ## Полезные ссылки
