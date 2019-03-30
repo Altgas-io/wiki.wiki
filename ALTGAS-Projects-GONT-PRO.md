@@ -74,6 +74,10 @@ _**На длинный формат** уходит 32 бит – целая “*
 
 ***
 
+### Суть “PRO”-пространства (GONT.PRO)
+
+***
+
 ## Влияющие документы
 
 1. [ALTGAS и глобальные онтологии (Global-Ontologies-GONT)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Global-Ontologies-GONT)
