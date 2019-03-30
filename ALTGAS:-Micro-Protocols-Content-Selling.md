@@ -48,3 +48,10 @@ _Кошелек, вместо Блокчейна, защищает хранен�
 
 Все коммуникации происходят напрямую между кошельками. И, в случае, если кошельки достаточно защищены, не нужен даже Блокчейн.
 
+
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
