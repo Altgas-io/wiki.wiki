@@ -12,7 +12,15 @@ www.altgas.io
 www.gont.pro
 
 ***
-3. **Блоги по разработке ALTGAS-GOYA чипа**
+3. **GONT.GURU - децентрализованная CRM-система (ALTGAS-проект)**
+
+✔️ 
+www.gont.guru
+
+[GONT.GURU - децентрализованная CRM (Customer Relationship Management)-система](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Decentr-CRM)
+
+***
+4. **Блоги по разработке ALTGAS-GOYA чипа**
 
 ✔️
 [fabless.livejournal.com](https://fabless.livejournal.com/)
