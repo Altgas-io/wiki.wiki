@@ -36,6 +36,10 @@
 
 ***
 
+## Система "приведения смыслов"
+
+***
+
 ## Влияющие документы
 
 1. [ALTGAS и глобальные онтологии (Global-Ontologies-GONT)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Global-Ontologies-GONT)
