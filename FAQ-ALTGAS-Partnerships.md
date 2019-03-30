@@ -110,7 +110,7 @@ altgas.io@gmail.com
 
 Партнер будет зарабатывать на продаже своего альтернативного газа **AlGas** полезным сервисам для конечных потребителей.
 
-**Продажа газа реализуется через кошелек AWAL**.
+**Продажа газа реализуется через кошелек AWAL** [[FAQ: Вопросы про "кошелек" AWAL](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AWAL)].
 
 [Ядро ALTGAS Wallet](https://user-images.githubusercontent.com/46300574/54078308-0f15ce80-42d7-11e9-9c99-df22b758e8d4.JPG)
 
