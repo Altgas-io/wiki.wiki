@@ -51,6 +51,12 @@
 “**Грамматики разбора смыслов**” (на основе входящих термов) также очень удобно можно децентрализовать при помощи **DataWallet** [[ALTGAS DataWallet-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)].
 
 ***
+### Длинные и короткие смыслы
+
+[FLOW-поискового запроса ](https://user-images.githubusercontent.com/46300574/55277518-3c6ffe00-5312-11e9-8899-0e1fbc8c948b.png)
+![FLOW-поискового запроса](https://user-images.githubusercontent.com/46300574/55277518-3c6ffe00-5312-11e9-8899-0e1fbc8c948b.png)
+
+***
 
 ## Влияющие документы
 
