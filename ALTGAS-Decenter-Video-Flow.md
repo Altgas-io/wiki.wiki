@@ -31,3 +31,5 @@
 ## Влияющие документы
 
 1. [DataWallet - децентрализованный кошелек данных](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Data-Wallet)
+
+2. [GONT.PRO - смысловой децентрализованный поисковик по глобальному видео-контенту](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-PRO) 
