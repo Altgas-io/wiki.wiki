@@ -24,7 +24,7 @@
 
 ## Пространство кошельков
 
-## Пространство ALTGAS кошельков для аккумулирования “потенциальной энергии” для потенциальной работы транзакций.
+### Пространство ALTGAS кошельков для аккумулирования “потенциальной энергии” для потенциальной работы транзакций
 
 ### Роли кошельков
 
@@ -47,3 +47,4 @@
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+2. [Основы экономики для энергетической монеты класса "StableCoin"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics) 
