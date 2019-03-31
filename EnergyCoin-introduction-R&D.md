@@ -42,3 +42,9 @@
 
 Если говорить про отображение Solidity, то там инструкции 32-х битные, а данные меняются от 32 до 256 бит (шагами по 32 бита).
 
+***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
