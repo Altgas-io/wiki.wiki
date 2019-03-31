@@ -104,6 +104,8 @@ _**На длинный формат** уходит 32 бит – целая “*
 
 3. [ALTGAS DataWallet-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)
 
+4. [Основы экономики для энергетической монеты класса "StableCoin"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-EnergyCoin-Basics)
+
 ***
 
 ## Полезные ссылки
