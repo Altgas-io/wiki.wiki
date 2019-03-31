@@ -86,3 +86,5 @@ On-premise на сайт заказчика поставляется тольк�
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+2. [GONT.PRO - смысловой децентрализованный поисковик по глобальному видео-контенту](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-PRO)
