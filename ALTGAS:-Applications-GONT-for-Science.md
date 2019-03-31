@@ -11,3 +11,8 @@ _**GONT** (Global Ontologies) - одна из форм реализации ALTG
 **Самые же большие системы смыслов созданы в фундаментальной науке**. И их можно попробовать монетизировать через GONT и "PUSH-Экономику" GONT.
 
 ***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
