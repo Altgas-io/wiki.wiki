@@ -8,7 +8,12 @@
 
 - [Создание нового сервиса в ALTGAS](#service-designflow)
 
-### Service DesignFlow
+
+***
+
+## Service DesignFlow
+### Поток создания нового ALTGAS-сервиса 
+
 [ALTGAS Service DesignFlow](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Service-DesignFlow)
 
 ***
