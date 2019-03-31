@@ -9,6 +9,9 @@
 ### 3. Waves
 [Разбор платформы Waves](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Waves-Details/)
 
+### 4. Ethereum-Casper
+[Разбор технологии Ethereum-Casper](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Ethereum-Casper-Details/)
+
 ***
 
 ## Полезные ссылки
