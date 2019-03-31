@@ -66,5 +66,16 @@
 
 ***
 
+### Вопрос 5
+**Где расположен репозиторий глобальных онтологий?**
+
+✔️ 
+
+[GONT1 - ALTGAS Oracle](https://github.com/Altgas-io/GONT1)
+
+- **Хранилище с разбивкой по плоскостям (PL)**
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
