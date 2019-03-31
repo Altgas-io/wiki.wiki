@@ -172,3 +172,8 @@ _**Еще больше аргументов - тут**_: ["Глубокие он
 Т.е. Оракул хранится в сжатом структурном виде. Хранилище Оракула также представляет собой AlGas.
 
 ***
+
+## Полезные ссылки
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
