@@ -26,11 +26,15 @@
 
 [GONT1 - ALTGAS Oracle](https://github.com/Altgas-io/GONT1)
 
-- **Хранилище с разбивкой по плоскостям (PL)**
+- _**Хранилище с разбивкой по плоскостям (PL)**_
 
 2. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
 
+- _**План развития ALTGAS Foundation**_
+
 3. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
+
+- _**Взаимодействие с ALTGAS Foundation**_
 
 ***
 
