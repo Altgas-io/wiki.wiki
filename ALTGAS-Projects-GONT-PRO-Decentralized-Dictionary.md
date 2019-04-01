@@ -19,3 +19,7 @@
 [Пример онтологии морфизмов](https://user-images.githubusercontent.com/46300574/55339772-036b9100-54ac-11e9-9580-443f60887a8b.png)
 
 ![Онтология морфизмов](https://user-images.githubusercontent.com/46300574/55339772-036b9100-54ac-11e9-9580-443f60887a8b.png)
+
+[Онтология и морфизмы для терма "Ленин"](https://user-images.githubusercontent.com/46300574/55339879-33b32f80-54ac-11e9-8747-47dc0115af30.png)
+
+![Онтология и морфизмы для терма Ленин](https://user-images.githubusercontent.com/46300574/55339879-33b32f80-54ac-11e9-8747-47dc0115af30.png)
