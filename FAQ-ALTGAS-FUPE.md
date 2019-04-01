@@ -94,3 +94,11 @@ Complex Multiplication SSE3
 [MIMD-архитектура](http://multiclet.com/index.php/ru/component/content/article/125), получившая название «мультиклеточной»
 
 ***
+### Пример 11
+
+✔️
+**Hardware acceleration for neural networks**
+
+[Arteris: Implementing Machine Learning & Neural Network Chip Architectures](https://www.arteris.com/hubfs/docs/ArterisIP%20-%20implementing%20machine%20learning%20and%20neural%20network%20chip%20architectures%20-%20notes%20pages.pdf?utm_campaign=ai%20machine%20learning&utm_source=email&utm_content=Download%20Implementing%20ML%20and%20AI%20Architectures)
+
+***
