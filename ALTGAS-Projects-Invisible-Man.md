@@ -195,3 +195,4 @@ _Например, **Невидимки**, помещенные в опреде�
 
 ## Полезные ссылки
 - [Сервис FILMFLOWS (Netflix on Blockchain)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Netflix-on-Blockchain)
+- [Проект "НЕВИДИМКИ В ГОРОДЕ". SWOT анализ](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-SWOT)
