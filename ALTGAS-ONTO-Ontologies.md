@@ -1,11 +1,11 @@
 ## Примеры реальных систем онтологий из разных областей
 
 ***
-### Тестовая онтологическая плоскость сервиса FILMFLOWS
+### Рабочая онтологическая плоскость сервиса FILMFLOWS
 
 Сервис “**FILMFLOWS**” – 
 
-**GONT1**: [PL1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
+**GONT1**: [PL1](https://github.com/Altgas-io/GONT1/tree/master/PL1)
 
 ***
 ### Тестовая онтологическая плоскость контента для сервиса продажи визиток
