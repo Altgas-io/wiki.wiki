@@ -13,6 +13,11 @@
 ![Ядро кошелька](https://user-images.githubusercontent.com/46300574/55118682-360a3800-5100-11e9-9087-1755bda9ade5.JPG)
 
 ***
+## Влияющие документы
+
+- [Что такое криптосейф](https://github.com/Altgas-io/wiki/wiki/GhostStorage)
+
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
