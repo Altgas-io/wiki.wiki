@@ -114,6 +114,7 @@
 - [FAQ-Технологии](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Technologies/)
 - [FAQ-Инвестиции](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Investments/)
 - [FAQ-AlGas](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AlGas/)
+- [FAQ-ValueChains](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-ValueChains/)
 - [FAQ-FUPE](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-FUPE/)
 - [FAQ-Разборы](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Competitors-Details/)
 - [FAQ-GOYA-чип](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-GOYA-Processor/)
