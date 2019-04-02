@@ -35,6 +35,7 @@ _- **GONT1-MORPH** - Словари и морфология_
 
 1
 
+- [Описания созданных онтологий в GONT1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies)
 ***
 
 ### Факт 4
