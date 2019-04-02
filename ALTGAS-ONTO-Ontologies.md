@@ -3,7 +3,7 @@
 ***
 ### Рабочая онтологическая плоскость сервиса FILMFLOWS
 
-Сервис “**FILMFLOWS**” – 
+Сервис “**FILMFLOWS**” – [FILMFLOWS - киностудия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FILMFLOWS-Service)
 
 **GONT1**: [PL1](https://github.com/Altgas-io/GONT1/tree/master/PL1)
 
