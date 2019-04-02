@@ -23,6 +23,11 @@
 - Управление монтажом фильма (экспертная система)
 - Система биллинга различных сервисов и управления подпиской
 
+***
+## Рабочие проекты FILMFLOWS
+
+***
+
 ## Полезные ссылки
 
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
