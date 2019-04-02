@@ -74,16 +74,16 @@ ALTGAS вводит механику для учета работы всех м�
 
 Рассмотрим этапы вывода DataWallet на рынок.
 
-- [Этап 1](#phase-1) (Создание базового ядра **DataWallet**) 
-- [Этап 2](#phase-2) (Создание глобальных онтологий - **GONT**)
-- [Этап 3](#phase-3) (Генерация большого количества кошельков **DataWallets**)
-- [Этап 4](#phase-4) (Подключение к сторонним **Блокчейнам**)
-- [Этап 5](#phase-5) (Запуск собственного **ALTGAS-Блокчейна**)
+- [Этап 1](#phase-1) (Создание базового ядра **DataWallet**) - **2018**
+- [Этап 2](#phase-2) (Создание глобальных онтологий - **GONT**) - **2019**
+- [Этап 3](#phase-3) (Генерация большого количества кошельков **DataWallets**) - **2019**
+- [Этап 4](#phase-4) (Подключение к сторонним **Блокчейнам**) - **2020**
+- [Этап 5](#phase-5) (Запуск собственного **ALTGAS-Блокчейна**) - **2021**
 
 ## Этап 1 - Создание базового ядра для приложения DataWallet
 ### Phase 1
 
-Для реализации базового ядра кошелька мы реализуем весь **FLOW разработки DataWallet** [[ALTGAS DataWallet-Development-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWallet-Development-Flow)].
+Для запуска базового ядра кошелька мы реализуем весь **FLOW разработки DataWallet** [[ALTGAS DataWallet-Development-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWallet-Development-Flow)].
 
 ***
 
