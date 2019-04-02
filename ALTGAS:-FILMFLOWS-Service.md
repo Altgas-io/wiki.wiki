@@ -1,5 +1,6 @@
 ## FILMFLOWS - киностудия на Блокчейне
 
+![FILMFLOWS](https://user-images.githubusercontent.com/46300574/55431804-0ba1fa00-559a-11e9-87a3-6934af840254.jpg)
 
 ## Полезные ссылки
 
