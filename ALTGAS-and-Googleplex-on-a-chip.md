@@ -246,3 +246,15 @@ GPU является потоковым процессором сильно сп
 - [Энергетический контейнер AKKA. ALTGAS - как основа энергетического StableCoin](https://github.com/Altgas-io/wiki/wiki/AKKA)
 - [FUPE для поисковых алгоритмов](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Search)
 - ["Почему на поиск AL SEARCH (альтернативный поиск) будет значительный спрос"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Deep-ONTO-for-ALSEARCH-R&D)
+
+## Полезные ссылки
+
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+- _**План развития ALTGAS Foundation**_
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
+
+- _**Взаимодействие с ALTGAS Foundation**_
+
+***
