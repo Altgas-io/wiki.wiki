@@ -7,6 +7,8 @@
 
 **GONT1**: [PL1](https://github.com/Altgas-io/GONT1/tree/master/PL1) (_**Плоскость Оракула**_)
 
+_**Формат полей**_: 10|00000|00000|00000|00000|000000|000|0
+
 **GONT1**: [ONTO-1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-FILMFLOWS1) (_**Описание**_)
 
 ***
