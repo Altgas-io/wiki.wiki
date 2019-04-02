@@ -23,3 +23,17 @@
  [Адаптивное включение и выключение ядер в AL SEARCH](https://user-images.githubusercontent.com/46300574/51705725-6add0e80-202d-11e9-8b6f-0c57769bcfed.png)
 
 ![Energy proportional computing. ALSEARCH](https://user-images.githubusercontent.com/46300574/51705725-6add0e80-202d-11e9-8b6f-0c57769bcfed.png)
+
+***
+
+## Полезные ссылки
+
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+- _**План развития ALTGAS Foundation**_
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
+
+- _**Взаимодействие с ALTGAS Foundation**_
+
+***
