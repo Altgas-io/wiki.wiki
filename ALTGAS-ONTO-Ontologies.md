@@ -5,14 +5,16 @@
 
 Сервис “**FILMFLOWS**” – [FILMFLOWS - киностудия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FILMFLOWS-Service)
 
-**GONT1**: [PL1](https://github.com/Altgas-io/GONT1/tree/master/PL1)
+**GONT1**: [PL1](https://github.com/Altgas-io/GONT1/tree/master/PL1) (_**Плоскость Оракула**_)
+
+**GONT1**: [ONTO-1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-FILMFLOWS1) (_**Описание**_)
 
 ***
 ### Тестовая онтологическая плоскость контента для сервиса продажи визиток
 
 Сервис “**Jigsaw on BlockChain**” – децентрализованный обмен визитками
 
-**GONT1**: [ONTO-1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
+**GONT1**: [ONTO-2](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
 
 ***
 
@@ -20,7 +22,7 @@
 
 Сервис “**Theatre**” – децентрализованный портал про театральное искусство
 
-**GONT1**: [ONTO-2](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Theatre)
+**GONT1**: [ONTO-3](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Theatre)
 
 ***
 
