@@ -122,6 +122,7 @@
 - [FAQ-Multi-VM](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Multi-Virtual-Machine/)
 - [FAQ-PUSH-Экономика](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-PUSH-Economics/)
 - [FAQ-AWAL](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AWAL/)
+- [FAQ-F8](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-F8/)
 - [FAQ-Эмиссия](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Money-Emission/)
 - [FAQ-Блокчейн](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Blockchain/)
 - [FAQ-Хостинг 2.0](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Datacenter-as-a-Computer/)
