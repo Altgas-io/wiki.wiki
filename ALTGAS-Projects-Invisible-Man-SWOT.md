@@ -25,5 +25,6 @@
 ✔️
 
 ## Полезные ссылки
+- [Проект "НЕВИДИМКИ В ГОРОДЕ"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man)
 - [Сервис FILMFLOWS (Netflix on Blockchain)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Netflix-on-Blockchain)
 - [Проект "НЕВИДИМКИ В ГОРОДЕ". Уточнение позиционирования идеи](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Positioning-2.0)
