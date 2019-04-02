@@ -6,7 +6,7 @@
 
 Сервис “**Jigsaw on BlockChain**” – децентрализованный обмен визитками
 
-[ONTO-1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
+**GONT1**: [ONTO-1](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain)
 
 ***
 
@@ -14,10 +14,16 @@
 
 Сервис “**Theatre**” – децентрализованный портал про театральное искусство
 
-[ONTO-2](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Theatre)
+**GONT1**: [ONTO-2](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Theatre)
 
 ***
 
+### Децентрализованные словари для поиска
+
+Оракул для децентрализованных словарей - **GONT1-MORPH**
+
+[Методология децентрализации словарей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-PRO-Decentralized-Dictionary)
+***
 ## Полезные ссылки
 
 1. **Где расположен репозиторий глобальных онтологий?**
