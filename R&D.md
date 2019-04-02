@@ -23,7 +23,7 @@
 
 [GONT1 - ALTGAS Oracle](https://github.com/Altgas-io/GONT1)
 
-- **Хранилище с разбивкой по плоскостям (PL)**
+- **Хранилище (ALTGAS-OLAP "куб" данных) с разбивкой на плоскости (PL)**
 
 ***
 
