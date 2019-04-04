@@ -1,8 +1,8 @@
 ## Содержание
 
-- Тизер
+- [Тизер](#teaser)
 
-- Какие ценности и какие цели у ALTGAS Foundation?
+- [Какие ценности и какие цели у ALTGAS Foundation?](#the-values-and-the-goals-of-altgas-foundation)
 
 - Почему ALTGAS?
 
@@ -15,6 +15,7 @@
 ***
 
 ## ТИЗЕР
+### Teaser
 
 ### Что такое ALTGAS?
 
@@ -29,7 +30,7 @@ ALTGAS вводит механику для учета работы всех м�
 [[Начало платформы ALTGAS](https://github.com/Altgas-io/wiki/wiki)]
 ***
 ### Какие ценности и какие цели у ALTGAS Foundation?
-
+### The values and the goals of ALTGAS Foundation
 ✔️
 
 **ALTGAS Foundation** изучает и пытается расширить границы использования на практике (т.е. в реальных сервисах) такого крипто-актива, как "**газ виртуальной машины Блокчейна**". 
