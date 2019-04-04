@@ -1,14 +1,14 @@
 ## Приложения для платформы ALTGAS
 
-- [Фундаментальные FLOW](#fundamental-flows)
+- [**Фундаментальные FLOW**](#fundamental-flows)
 
-- [Индустриальные FLOW](#industrial-flows)
+- [**Индустриальные FLOW**](#industrial-flows)
 
-- [Альтернативный поиск](#alternative-search-alsearch)
+- [**Альтернативный поиск**](#alternative-search-alsearch)
 
-- [Модели приложений для FPGA-ускорителей](#fpga-accelerators)
+- [**Модели приложений для FPGA-ускорителей**](#fpga-accelerators)
 
-- [ALTGAS для "PUSH-Экономики"](#push-economics)
+- [**ALTGAS для "PUSH-Экономики"**](#push-economics)
 
 - [Инфраструктурные приложения](#altgas-infrastructure)
 
