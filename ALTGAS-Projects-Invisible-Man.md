@@ -199,3 +199,4 @@ _Например, **Невидимки**, помещенные в опреде�
 - [Проект "НЕВИДИМКИ В ГОРОДЕ". SWOT анализ](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-SWOT)
 - [Проект "НЕВИДИМКИ В ГОРОДЕ". Уточнение позиционирования идеи](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Positioning-2.0)
 - [Стратегия монетизации "НЕВИДИМОК"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ContextFlow)
+- [Онтология эффектов и локаций для "Невидимок"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Ontology-of-CGI-and-Locations)
