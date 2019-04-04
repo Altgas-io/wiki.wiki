@@ -30,6 +30,7 @@ https://t.me/ALTGAS
 5. **Блоги по разработке ALTGAS-GOYA чипа**
 
 ✔️
+
 [fabless.livejournal.com](https://fabless.livejournal.com/)
 
 [Fabless IC Design](http://vsevteme.ru/network/169/)
