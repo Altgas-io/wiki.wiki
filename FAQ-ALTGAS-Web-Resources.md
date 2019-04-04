@@ -33,6 +33,13 @@ https://t.me/ALTGAS
 [fabless.livejournal.com](https://fabless.livejournal.com/)
 
 ***
+6. **Steemit**
+
+✔️
+
+[ALTGAS Foundation is here!](https://steemit.com/altgas/@altgas/altgas-foundation-is-here)
+
+***
 
 ## Полезные ссылки
 
