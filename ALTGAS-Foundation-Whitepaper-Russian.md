@@ -1,12 +1,12 @@
 ## Содержание
 
-- [Тизер](#teaser)
+- [**Тизер**](#teaser)
 
-- [Какие ценности и какие цели у ALTGAS Foundation?](#the-values-and-the-goals-of-altgas-foundation)
+- [**Какие ценности и какие цели у ALTGAS Foundation?**](#the-values-and-the-goals-of-altgas-foundation)
 
-- [Почему ALTGAS?](#why-altgas)
+- [**Почему ALTGAS?**](#why-altgas)
 
-- [Этапы внедрения технологий ALTGAS и DataWallet](#phases)
+- [**Этапы внедрения технологий ALTGAS и DataWallet**](#phases)
 
 - Маркетинг децентрализованных данных
 
