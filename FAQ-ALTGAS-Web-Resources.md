@@ -32,6 +32,8 @@ https://t.me/ALTGAS
 ✔️
 [fabless.livejournal.com](https://fabless.livejournal.com/)
 
+[Fabless IC Design](http://vsevteme.ru/network/169/)
+
 ***
 6. **Steemit**
 
