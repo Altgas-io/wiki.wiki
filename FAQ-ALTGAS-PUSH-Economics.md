@@ -14,3 +14,7 @@ ALTGAS поддерживает популярные маршруты проек
 
 
 ***
+
+## Полезные ссылки
+
+1. [Как ALTGAS может быть полезен для Wikipedia и для открытой "PUSH-Экономики"?](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-PUSH-Economics-for-Wikipedia)
