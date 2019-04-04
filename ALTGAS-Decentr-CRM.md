@@ -4,7 +4,10 @@
 
 Первый CRM, который **НЕ хранит приватную информацию** о бизнес-контактах и сделках.
 
+Вся информация хранится в децентрализованном виде на стороне клиента.
+
 ***
+
 ## Полезные ссылки
 
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
