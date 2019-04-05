@@ -47,6 +47,11 @@
 **Genesis VM** мы просто создаем руками - не по общему правилу автоматической генерации виртуальных машин.
 
 ***
+Модель форка Ethereum для реализации "Майнинга целостности" структур ALTGAS
+
+[Описание модели](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Ethereum-Fork/)
+
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
