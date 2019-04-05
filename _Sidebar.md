@@ -109,6 +109,7 @@
 **FAQ**
 - [FAQ-Архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture/)
 - [FAQ-Инновации](https://github.com/Altgas-io/wiki/wiki/FAQ-Innovations/)
+- [FAQ-Майнинг целостности](https://github.com/Altgas-io/wiki/wiki/FAQ-Mining-of-the-Integrity/)
 - [FAQ-Экономика](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics/)
 - [FAQ-Конкуренты](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Competitors/)
 - [FAQ-Приложения](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Real-Life-Applications/)
