@@ -11,6 +11,17 @@
 
 ***
 
+### Вопрос 2
+**Где расположено текущее описание модели МЦ?**
+
+✔️
+
+### Модель Ethereum-форка для реализации "Майнинга целостности" структур данных ALTGAS
+
+[Описание модели](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Ethereum-Fork/)
+
+***
+
 ## Полезные ссылки
 
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
