@@ -10,6 +10,9 @@
 
 - **Блокчейн** (Майнинг целостности)
 
+[Базовые объекты модели](https://user-images.githubusercontent.com/46300574/55629332-9dd51880-57bb-11e9-993f-b0c7bc9cea07.png)
+
+![Базовые объекты модели](https://user-images.githubusercontent.com/46300574/55629332-9dd51880-57bb-11e9-993f-b0c7bc9cea07.png)
 
 ***
 
