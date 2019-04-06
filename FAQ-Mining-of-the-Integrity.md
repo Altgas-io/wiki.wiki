@@ -25,6 +25,14 @@ _**Общий подход к целостности в ALTGAS описан ту
 [Описание модели](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Ethereum-Fork/)
 
 ***
+### Вопрос 3
+**Какие изменения в ALTGAS-Ethereum-fork относительно Ethereum?**
+
+✔️
+
+Подробно описано тут: []
+
+***
 
 ## Полезные ссылки
 
