@@ -10,6 +10,6 @@
 
 Эволюция состояния Блокчейна становится эволюцией состояния Оракула.
 
-И это дает возможность очень эффективно и адаптивно разделять данные и вычисления (аналог - принцип "**data plane - control plane**" в обычном сетевом роутинге). Также это открывает путь к **переходу на ASIC** [[ALTGAS GOYA Chip and VAVILON Cores](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOYA-Chip-and-VAVILON-Cores-R&D)] уже в вычислениях и консенсусе, вместо применения ASIC в обычном майнинге.
+И это дает возможность очень эффективно и адаптивно разделять данные и вычисления (аналог - принцип "**data plane - control plane**" в обычном сетевом роутинге). Также это открывает путь к **переходу на ASIC** уже в вычислениях и консенсусе [[ALTGAS GOYA Chip and VAVILON Cores](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOYA-Chip-and-VAVILON-Cores-R&D)], вместо применения ASIC в обычном майнинге.
 
 ***
