@@ -200,6 +200,7 @@ _Например, **Невидимки**, помещенные в опреде�
 - [FILMFLOWS - киностудия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FILMFLOWS-Service)
 - [Проект "НЕВИДИМКИ В ГОРОДЕ". SWOT анализ](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-SWOT)
 - [Проект "НЕВИДИМКИ В ГОРОДЕ". Уточнение позиционирования идеи](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Positioning-2.0)
+- [Проект "НЕВИДИМКИ В ГОРОДЕ". Уточнение позиционирования идеи. Ввод персонажей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Positioning-3.0)
 - [Стратегия монетизации "НЕВИДИМОК"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ContextFlow)
 - [Онтология эффектов и локаций для "Невидимок"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Ontology-of-CGI-and-Locations)
 - ["НЕВИДИМКИ". Управление проектом](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Management)
