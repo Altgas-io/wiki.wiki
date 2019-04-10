@@ -11,4 +11,12 @@
 - **Fabless design flows** в ALTGAS [[ALTGAS для fabless индустрии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Fabless-DFT)]  
 
 ***
+### Пример 2
+**Отраслевой FLOW (от Mentor Graphics): ULTRA-D 3D WITHOUT GLASSES**
+
+✔️ 
+
+[Ultra-D™ technology from StreamTV Networks Inc. (StreamTV)](http://s3.mentor.com/public_documents/whitepaper/resources/mentorpaper_102769.pdf)
+
+***
 
