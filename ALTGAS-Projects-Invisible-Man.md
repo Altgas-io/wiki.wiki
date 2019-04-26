@@ -203,4 +203,5 @@ _Например, **Невидимки**, помещенные в опреде�
 - [Проект "НЕВИДИМКИ В ГОРОДЕ". Уточнение позиционирования идеи. Ввод персонажей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Positioning-3.0)
 - [Стратегия монетизации "НЕВИДИМОК"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ContextFlow)
 - [Онтология эффектов и локаций для "Невидимок"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Ontology-of-CGI-and-Locations)
+- [Структура одной серии "Невидимок"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Serie-Structure)
 - ["НЕВИДИМКИ". Управление проектом](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man-Management)
