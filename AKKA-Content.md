@@ -41,3 +41,17 @@
 
 Все контентные сервисы подвержены спам-атакам.
 Поскольку в нашей системе все основано на AlGas (в том числе и фиксация прав собственности через генерацию частных виртуальных машин), а AlGas всегда имеет реальную себестоимость, то "заспамливание" системы будет требовать генерации AlGas и расхода денежных средств. Это первый эшелон обороны от спама.
+
+***
+
+## Полезные ссылки
+
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+- _**План развития ALTGAS Foundation**_
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
+
+- _**Взаимодействие с ALTGAS Foundation**_
+
+***
