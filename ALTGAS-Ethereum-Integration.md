@@ -52,8 +52,8 @@
 [Описание модели](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Ethereum-Fork/)
 
 ***
-[MailBox-Wallet model](https://user-images.githubusercontent.com/46300574/58119254-38be7080-7c0b-11e9-9dc8-489340f9bc6f.png)
+[MailBox-Wallet model](https://user-images.githubusercontent.com/46300574/58119584-fcd7db00-7c0b-11e9-9568-fd325ace8063.png)
 
-![MailBox-Wallet Model](https://user-images.githubusercontent.com/46300574/58119254-38be7080-7c0b-11e9-9dc8-489340f9bc6f.png)
+![MailBox-Wallet Model](https://user-images.githubusercontent.com/46300574/58119584-fcd7db00-7c0b-11e9-9568-fd325ace8063.png)
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
