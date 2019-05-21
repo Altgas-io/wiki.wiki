@@ -132,6 +132,8 @@
 ### Развлекательные FLOW
 - **INSTAFLOW** - FLOW на основе историй из Instagram [[INSTAFLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Applications-InstaFLOW)]
 
+- **STORYFLOW** - Автоматизация процессов создания кино-сценариев для Good Story Media [[INSTAFLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Applications-Story-FLOW)]
+
 ***
 
 ## Financial FLOWS
