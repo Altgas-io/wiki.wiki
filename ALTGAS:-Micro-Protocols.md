@@ -18,3 +18,5 @@
 - **Микро-протокол 3**. "Создание нового Value-Chain сервиса ("поверх" Оракула) и закрепление 'частной собственности' на него" - [[Value-Chain](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-New-Value-Chain/)].
 
 - **Микро-протокол 4**.  "Протокол работы **Витрины**" - [[Showcase](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-Showcase/)].
+
+- **Микро-протокол 5**.  "Реализация **MULTI-KANT** системы" - [[KANT-Конкуренция](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-MULTI-KANT/)].
