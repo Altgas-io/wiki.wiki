@@ -55,5 +55,28 @@
 [MailBox-Wallet model](https://user-images.githubusercontent.com/46300574/58119584-fcd7db00-7c0b-11e9-9568-fd325ace8063.png)
 
 ![MailBox-Wallet Model](https://user-images.githubusercontent.com/46300574/58119584-fcd7db00-7c0b-11e9-9568-fd325ace8063.png)
+
+***
+### "Бусы" VM. Визуализация
+
+[“Бусы” из виртуальных машин](https://user-images.githubusercontent.com/46300574/58119941-d2d2e880-7c0c-11e9-87bd-bf7b2635206c.png)
+
+![Бусы VM](https://user-images.githubusercontent.com/46300574/58119941-d2d2e880-7c0c-11e9-87bd-bf7b2635206c.png)
+
+**Философия и правила "Бус"**:
+
+- Бусы из VM-машин существуют только одни.
+- Машины **AWAL** (держатели целостности) также попадают в Бусы.
+- Машины могут попасть в рабочий контейнер только после прохождения **Майнинга целостности**.
+- Незамайненные машины (просто созданные) остаются в Бусах, но не могут попасть в рабочий контейнер и совершать работу.
+
+***
+
+"**Сервис 0**" - заменяет заголовки блоков при построении аналогии с классическим Блокчейном. 
+
+"**Бусы VM**" - аналог цепочки блоков в обычном Блокчейне.
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
