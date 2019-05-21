@@ -15,6 +15,8 @@ DataWallet реализует инструментарий для децентр
 ✔️
 
 - [**People.ai, the predictive sales startup**](https://techcrunch.com/2019/05/21/people-ai-the-predictive-sales-startup-raises-60m-at-around-500m-valuation/)
+- [**Diffbot**](https://en.wikipedia.org/wiki/Diffbot)
+[Модель Page Classifier и **ALTGAS Factum**]
 
 ***
 
