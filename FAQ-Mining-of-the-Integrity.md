@@ -11,7 +11,7 @@
 
 _**Общий подход к целостности в ALTGAS описан тут**_:
 
-[Иерархия целостности. Правила целостности в ALTGAS](https://github.com/Altgas-io/wiki/wiki/Hierarchy-of-the-Integrity)
+[**Иерархия целостности. Правила целостности в ALTGAS**](https://github.com/Altgas-io/wiki/wiki/Hierarchy-of-the-Integrity)
 
 ***
 
