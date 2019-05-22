@@ -1,16 +1,16 @@
 ## Подробные разборы "конкурентов" ALTGAS
 
 ### 1. Блокчейн TON
-[Разбор TON](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-TON-Details/)
+[**Разбор TON**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-TON-Details/)
 
 ### 2. Zilliqa
-[Разбор Zilliqa](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Zilliqa-Details/)
+[**Разбор Zilliqa**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Zilliqa-Details/)
 
 ### 3. Waves
-[Разбор платформы Waves](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Waves-Details/)
+[**Разбор платформы Waves**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Waves-Details/)
 
 ### 4. Ethereum-Casper
-[Разбор технологии Ethereum-Casper](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Ethereum-Casper-Details/)
+[**Разбор технологии Ethereum-Casper**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Ethereum-Casper-Details/)
 
 ***
 
