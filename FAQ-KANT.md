@@ -10,3 +10,13 @@
 
 ***
  
+### Вопрос 2
+**Как происходит взаимодействие нескольких независимых KANT-систем?**
+
+✔️
+
+Подробно тут:
+
+[**Реализация архитектуры MULTI-KANT системы**](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-Micro-Protocols-MULTI-KANT)
+
+***
