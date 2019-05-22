@@ -30,3 +30,20 @@
 [Поколения Оракула – GONT-1, GONT-2, GONT-3, GONT-4, GONT-5](https://user-images.githubusercontent.com/46300574/54987196-2d611700-4fc5-11e9-91da-588795bb6791.png)
 
 ![Поколения Оракула – GONT-1, GONT-2, GONT-3, GONT-4, GONT-5](https://user-images.githubusercontent.com/46300574/54987196-2d611700-4fc5-11e9-91da-588795bb6791.png)
+
+***
+## Влияющие документы
+
+1. [Интеграция ALTGAS в Ethereum](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Ethereum-Integration)
+
+## Полезные ссылки
+
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+- _**План развития ALTGAS Foundation**_
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
+
+- _**Взаимодействие с ALTGAS Foundation**_
+
+***
