@@ -24,6 +24,9 @@
 - [**Diffbot**](https://en.wikipedia.org/wiki/Diffbot)
 [Модель Page Classifier и **ALTGAS Factum**]
 - [**Jigsaw для CRM**](https://techcrunch.com/2010/04/21/salesforce-buys-jigsaw-for-142m-in-cash-plus-earn-out/)
+- Платежные виджеты [**Cloud Payments**](https://developers.cloudpayments.ru/#platezhnyy-vidzhet)
+- Трансферы платежей [**TransferWise**](https://en.wikipedia.org/wiki/TransferWise)
+ 
 ***
 
 ## Полезные ссылки
