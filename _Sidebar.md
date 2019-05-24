@@ -108,6 +108,7 @@
 
 **FAQ**
 - [FAQ-Архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture/)
+- [FAQ-ALTGAS-философия](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Philosophy/)
 - [FAQ-Микро-архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-uArchitecture/)
 - [FAQ-Инновации](https://github.com/Altgas-io/wiki/wiki/FAQ-Innovations/)
 - [FAQ-Майнинг целостности](https://github.com/Altgas-io/wiki/wiki/FAQ-Mining-of-the-Integrity/)
