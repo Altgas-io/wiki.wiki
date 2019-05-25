@@ -32,6 +32,17 @@
 **ARCH Layer** (VLIW, ARM, EVM, etc) – defined by a market demand (could be any).
 
 ***
+### Вопрос 3
+
+**Что такое DataWallet на базе AlGas**?
+
+✔️ 
+
+**DataWallet** - инновационный способ продажи децентрализованных данных.
+
+**DataWallet на базе AlGas** представляет собой сверх-защищенный децентрализованный контейнер данных.
+
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
