@@ -11,6 +11,9 @@
 
 
 ***
+### Реализация на Xilinx Kintex
+
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
