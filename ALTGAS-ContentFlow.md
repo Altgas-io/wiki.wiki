@@ -77,6 +77,11 @@
 Базис смыслов, при помощи которого происходит разметка долгих видео потоков (стримов из **deep web** уровня), должен быть визуализирован как минимум одним микро-видео фактом для каждого смысла. Иначе будет сложно реализовать мульти-культурные выравнивания смыслов и приведение всех возможных фактов к единому пониманию.
 
 ***
+### Монетизация
+
+**ContentFLOW** монетизируется через [**ALTGAS ContextFLOW**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ContextFlow)
+ 
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
