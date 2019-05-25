@@ -49,6 +49,22 @@
 
 ***
 
+### Вопрос 4
+
+**Что такое ValueChain и что такое FLOW**?
+
+✔️
+
+**ValueChain** - это "трасса" состояний на пространстве смыслов Оракула в ALTGAS. Каждый "смысл" Оракула совершает ту или иную работу, а общий процесс реализуемого сервиса проходит через поток состояний, описанных на Оракуле. 
+
+**FLOW** - это методология создания **ValueChain** для группы типичных применений (по аналогии с **design flow** при проектировании микрочипов).
+
+См. [[**ALTGAS FLOWS**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-FLOWS)] 
+
+Т.е. **FLOW** относится к инфраструктуре ALTGAS, а **ValueChain** - базис экономики монеты (т.к. реализует сжигание газа AlGas).
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
 2. [FAQ Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics)
