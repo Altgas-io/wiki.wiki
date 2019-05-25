@@ -42,6 +42,8 @@
 
 **DataWallet на базе AlGas** представляет собой сверх-защищенный децентрализованный контейнер данных.
 
+[ALTGAS DataWallet-FLOW](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)
+
 ***
 
 ## Полезные ссылки
