@@ -86,7 +86,8 @@
 ## ALTGAS IoT
 ### ALTGAS приложения для IoT
 
-- **ALTGAS-IoT агенты**. [ALTGAS-IoT](https://github.com/Altgas-io/wiki/wiki/ALTGAS-IoT)
+- **ALTGAS-IoT агенты**. [ALTGAS-IoT](https://github.com/Altgas-io/wiki/wiki/ALTGAS-IoT/)
+- **Интеграция ALTGAS и Arduino**. [**ALTGAS-Arduino**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Arduino/)
 
 ***
 
