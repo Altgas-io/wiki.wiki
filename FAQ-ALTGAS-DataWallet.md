@@ -29,6 +29,25 @@
  
 ***
 
+### Вопрос 3
+**С каким консенсусом наилучшим образом сочетается DataWallet?**
+
+✔️
+
+**Roof-of-relevance**:
+
+"Proprietary information may include memories that can be forgetful or possessions that can be lost, such as passwords or hardware tokens, and this information can be linked with your wallet. As an alternative to this, **proprietary information such as biometric information can be used without risk of loss**.
+
+- As previously mentioned, “the relevance is obtained from the proprietary information of each block”, and above it suggests that ‘proprietary information’ is rather personal (such as passwords, biometrical info, and the alikes). Should such data be (i) publically available, (ii) stored permanently, and (iii) used to determine the next block?
+
+- Assuming one need the blocks to be determined by its relevance to personal data stored on the previous block, how does the data (‘proprietary information’) of the previous block have any relevance/affect on what transactions should be included in the next block (if we’re talking transactions, which I would assume). This would be a huge privacy issue as well as being irrelevant.
+
+- The solution would be encrypting all the data, but then it would be hard for nodes on the network to ‘validate’ the ‘relevance’."
+
+[PoR ( Proof of Relevance ) - A New Blockchain Consensus Algorithm](https://ethresear.ch/t/por-proof-of-relevance-a-new-blockchain-consensus-algorithm/2424/2)
+
+***
+
 ## Полезные ссылки
 
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
