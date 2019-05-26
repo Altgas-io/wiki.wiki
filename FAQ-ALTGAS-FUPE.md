@@ -102,6 +102,17 @@ Complex Multiplication SSE3
 [Arteris: Implementing Machine Learning & Neural Network Chip Architectures](https://www.arteris.com/hubfs/docs/ArterisIP%20-%20implementing%20machine%20learning%20and%20neural%20network%20chip%20architectures%20-%20notes%20pages.pdf?utm_campaign=ai%20machine%20learning&utm_source=email&utm_content=Download%20Implementing%20ML%20and%20AI%20Architectures)
 
 ***
+### Пример 12
+
+✔️
+### Открытые ISS
+
+- [**Western Digital’s Open Source RISC-V SweRV Instruction Set Simulator**](https://github.com/westerndigitalcorporation/swerv-ISS)
+
+"Whisper is a **RISCV instruction set simulator (ISS)** developed for the verification of the Swerv micro-controller. It allows the user to run RISCV code without RISCV hardware. It has an interactive mode where the user can single step the target RISCV code and inspect/modify the RISCV registers or the simulated system memory. It can also run in lock step with a Verilog simulator serving as a "golden model" against which an implementation is checked after each instruction of a test program."
+
+***
+
 ## Полезные ссылки
 
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
