@@ -64,6 +64,19 @@
 Т.е. **FLOW** относится к инфраструктуре ALTGAS, а **ValueChain** - базис экономики монеты (т.к. реализует сжигание газа AlGas).
 
 ***
+### Вопрос 5
+
+**Что такое DeCenter Index**?
+
+✔️
+
+**DeCenter Index** - модель создания рынка децентрализованных данных. 
+
+**Децентрализованные данные** (с возможностью консенсусной верификации) создаются через концепцию **DeCenter Index**, а продаются - через инструмент **ALTGAS DataWallet**.
+ 
+См. также [[**ALTGAS Decenter Index Flow**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Decenter-Index-Flow)] 
+
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
