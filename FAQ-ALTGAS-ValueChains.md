@@ -19,4 +19,12 @@
 [Ultra-D™ technology from StreamTV Networks Inc. (StreamTV)](http://s3.mentor.com/public_documents/whitepaper/resources/mentorpaper_102769.pdf)
 
 ***
+### Пример 3
+**Отраслевой FLOW (от Mentor Graphics): AI ACCELERATOR ECOSYSTEM**
+
+✔️ 
+
+[**AI ACCELERATOR ECOSYSTEM**](http://s3.mentor.com/public_documents/whitepaper/resources/mentorpaper_105074.pdf)
+
+***
 
