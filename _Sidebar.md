@@ -108,7 +108,7 @@
 
 **[AppNotes](https://github.com/Altgas-io/wiki/wiki/ALTGAS-AppNotes/)**
 
-**FAQ**
+**[FAQ-все темы](https://github.com/Altgas-io/wiki/wiki/FAQ/)**
 - [FAQ-Архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture/)
 - [FAQ-ALTGAS-философия](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Philosophy/)
 - [FAQ-Микро-архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-uArchitecture/)
