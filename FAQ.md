@@ -14,6 +14,7 @@
 - [**FAQ по экономике ALTGAS**](#faq-economics)
 - [**FAQ по инвестициям в ALTGAS**](#faq-investments)
 - [**FAQ по системе KANT**](#faq-kant)
+- [**FAQ по real-life приложениям ALTGAS**](#faq-real-life-applications)
 
 ***
 - [**FAQ по технологиям**](#faq-technologies)
@@ -63,5 +64,10 @@
 ## FAQ technologies
 ### FAQ по всем технологиям ALTGAS
 - [**FAQ - Технологии ALTGAS**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Technologies)
+
+***
+## FAQ real life applications
+### FAQ по приложениям ALTGAS
+- [**FAQ - Приложения реальной жизни** для ALTGAS-Блокчейн технологий](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Real-Life-Applications)
 
 ***
