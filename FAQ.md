@@ -18,6 +18,7 @@
 
 ***
 - [**FAQ по технологиям**](#faq-technologies)
+- [**FAQ по оракулу ALTGAS**](#faq-altgas-oracle-olap)
 
 ***
 
@@ -69,5 +70,10 @@
 ## FAQ real life applications
 ### FAQ по приложениям ALTGAS
 - [**FAQ - Приложения реальной жизни** для ALTGAS-Блокчейн технологий](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Real-Life-Applications)
+
+***
+## FAQ ALTGAS Oracle OLAP
+### FAQ по Оракулу ALTGAS
+- [**FAQ - Вопросы про ALTGAS-Оракул**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Oracle-OLAP)
 
 ***
