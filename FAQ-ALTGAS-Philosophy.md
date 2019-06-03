@@ -77,6 +77,22 @@
 См. также [[**ALTGAS Decenter Index Flow**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Decenter-Index-Flow)] 
 
 ***
+### Вопрос 6
+
+**В чем заключается бизнес модель DI-DW-AG**?
+
+✔️
+- **DI** - DeCenterIndex (децентрализованный индекс)
+- **DW** - DataWallet ("кошелек данных")
+- **AG** - ALTGAS (альтернативный газ)
+
+**DeCenterIndex** - модель создания рынка для децентрализованных данных. Децентрализованный индекс (**DeCenterIndex**) собирает все данные, которые нужно децентрализовать из **Deep Web** , **Deep Deep Web** и т.п.
+
+**DataWallet** - инструмент продажи децентрализованных данных (инкапсуляция владения и механика продажи).
+
+**ALTGAS** - модель справедливой монетизации децентрализованных данных. Механика назначения стоимости. 
+
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
