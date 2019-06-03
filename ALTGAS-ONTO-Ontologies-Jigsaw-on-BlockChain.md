@@ -2,7 +2,7 @@
 
 ### Сервис “Jigsaw on BlockChain” – децентрализованный обмен визитками
 
-Рассмотрим пример первой “**контентной**” плоскости для Оракула [[ALTGAS-OLAP](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP/)]
+Рассмотрим пример первой “**контентной**” плоскости для Оракула [[**ALTGAS-OLAP**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-OLAP/)]
 
 - _т.е. данная плоскость **Оракула** содержит контент, а **не смыслы**_ 
 
