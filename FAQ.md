@@ -19,6 +19,7 @@
 ***
 - [**FAQ по технологиям**](#faq-technologies)
 - [**FAQ по оракулу ALTGAS**](#faq-altgas-oracle-olap)
+- [**FAQ про кошелек AWAL**](#faq-altgas-awal)
 
 ***
 
@@ -75,5 +76,10 @@
 ## FAQ ALTGAS Oracle OLAP
 ### FAQ по Оракулу ALTGAS
 - [**FAQ - Вопросы про ALTGAS-Оракул**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Oracle-OLAP)
+
+***
+## FAQ ALTGAS AWAL
+### FAQ про кошелек AWAL
+- [**FAQ - Вопросы про "кошелек" AWAL**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AWAL)
 
 ***
