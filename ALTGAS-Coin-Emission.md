@@ -1,7 +1,7 @@
 ### Основные экономические теории, влияющие на экономику ALTGAS
 
 - Теория конкуренции Майкла Портера
-- Модели Леонтьева для децентрализованных сред [[ЛЕО](http://sde.sfedu.ru/files/learn_files/file_7593.pdf)]
+- Модели Леонтьева для децентрализованных сред [[**ЛЕО**](http://sde.sfedu.ru/files/learn_files/file_7593.pdf)]
 - Кейнсианство
 - Сент-Луисский монетаризм
 
@@ -54,3 +54,16 @@
 
 Во всех уравнениях цикл учета будет обозначаться как производственный цикл шага **t**.
 
+***
+
+## Полезные ссылки
+
+1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
+
+- _**План развития ALTGAS Foundation**_
+
+2. [FAQ - Как стать партнером ALTGAS Foundation и зачем это нужно](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships)
+
+- _**Взаимодействие с ALTGAS Foundation**_
+
+***
