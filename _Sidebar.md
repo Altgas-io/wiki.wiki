@@ -106,7 +106,7 @@
 - [Децентрализованный CRM](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Decentr-CRM/)
 - [The Invisible Man](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man/)
 
-**[AppNotes](https://github.com/Altgas-io/wiki/wiki/ALTGAS-AppNotes/)**
+**[AppNotes-все примеры](https://github.com/Altgas-io/wiki/wiki/ALTGAS-AppNotes/)**
 
 **[FAQ-все темы](https://github.com/Altgas-io/wiki/wiki/FAQ/)**
 - [FAQ-Архитектура](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture/)
