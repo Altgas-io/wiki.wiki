@@ -10,6 +10,9 @@
 - [**FAQ по системе KANT**](#faq-kant)
 
 ***
+- [**FAQ по технологиям**](#faq-technologies)
+
+***
 
 ## FAQ architecture
 ### FAQ по общей архитектуре
@@ -51,4 +54,8 @@
 - [**FAQ - Система KANT**](https://github.com/Altgas-io/wiki/wiki/FAQ-KANT)
 
 ***
+## FAQ technologies
+### FAQ по всем технологиям ALTGAS
+- [**FAQ - Технологии ALTGAS**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Technologies)
 
+***
