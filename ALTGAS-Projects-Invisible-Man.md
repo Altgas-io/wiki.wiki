@@ -4,7 +4,7 @@ _Проект сериала в рамках работы в сценарной 
 
 **KickOff Date** : 23.03.2019
 
-_Базовый сервис: [[FILMFLOWS - киностудия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FILMFLOWS-Service)]_ 
+_Базовый сервис: [[**FILMFLOWS - киностудия на Блокчейне**](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FILMFLOWS-Service)]_ 
 
 ## ТИЗЕР
 
