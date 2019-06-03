@@ -3,8 +3,14 @@
 - [**FAQ по философии ALTGAS**](#faq-altgas-philosophy)
 - [**FAQ по архитектуре**](#faq-architecture)
 - [**FAQ по микро-архитектуре**](#faq-uarchitecture)
+
+***
+
 - [**FAQ по инновациям в ALTGAS**](#faq-innovations)
 - [**FAQ по Майнингу целостности**](#faq-mining-of-the-integrity)
+
+***
+
 - [**FAQ по экономике ALTGAS**](#faq-economics)
 - [**FAQ по инвестициям в ALTGAS**](#faq-investments)
 - [**FAQ по системе KANT**](#faq-kant)
