@@ -3,27 +3,33 @@
 - [**FAQ по философии ALTGAS**](#faq-altgas-philosophy)
 - [**FAQ по архитектуре**](#faq-architecture)
 - [**FAQ по микро-архитектуре**](#faq-uarchitecture)
-- [**FAQ по инновациям ALTGAS**](#faq-uarchitecture)
+- [**FAQ по инновациям в ALTGAS**](#faq-innovations)
+- [**FAQ про Майнинг целостности**](#faq-mining-of-the-integrity)
 
 ***
 
 ## FAQ architecture
 ### FAQ по общей архитектуре
-- [**FAQ Архитектура** (частые вопросы по архитектуре ALTGAS)](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture)
+- [**FAQ - Архитектура** (частые вопросы по архитектуре ALTGAS)](https://github.com/Altgas-io/wiki/wiki/FAQ-Architecture)
 
 ***
 ## FAQ uArchitecture
 ### FAQ по реализации микро-архитектуры
-- [**FAQ Микро-архитектура** (частые вопросы по компонентам микро-архитектуры ALTGAS)](https://github.com/Altgas-io/wiki/wiki/FAQ-uArchitecture)
+- [**FAQ - Микро-архитектура** (частые вопросы по компонентам микро-архитектуры ALTGAS)](https://github.com/Altgas-io/wiki/wiki/FAQ-uArchitecture)
 
 ***
 ## FAQ ALTGAS philosophy
 ### FAQ по базовой философии ALTGAS
-- [**FAQ Философия ALTGAS** (ключевые вопросы по архитектуре ALTGAS)](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Philosophy)
+- [**FAQ - Философия ALTGAS** (ключевые вопросы по архитектуре ALTGAS)](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Philosophy)
 
 ***
 ## FAQ innovations
 ### FAQ по основным инновациям ALTGAS
-- [**FAQ Инновации**](https://github.com/Altgas-io/wiki/wiki/FAQ-Innovations)
+- [**FAQ - Инновации**](https://github.com/Altgas-io/wiki/wiki/FAQ-Innovations)
+
+***
+## FAQ mining of the integrity
+### FAQ по инновационному "Майнингу целостности"
+- [**FAQ - Майнинг целостности**](https://github.com/Altgas-io/wiki/wiki/FAQ-Mining-of-the-Integrity)
 
 ***
