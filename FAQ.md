@@ -6,6 +6,8 @@
 - [**FAQ по инновациям в ALTGAS**](#faq-innovations)
 - [**FAQ по Майнингу целостности**](#faq-mining-of-the-integrity)
 - [**FAQ по экономике ALTGAS**](#faq-economics)
+- [**FAQ по инвестициям в ALTGAS**](#faq-investments)
+
 ***
 
 ## FAQ architecture
@@ -35,6 +37,11 @@
 ***
 ## FAQ economics
 ### FAQ по экономике платформы ALTGAS
-- [**FAQ Economics**](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics)
+- [**FAQ - Экономика**](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics)
+
+***
+## FAQ investments
+### FAQ по инвестициям в ALTGAS
+- [**FAQ - Инвестиции в ALTGAS**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Investments)
 
 ***
