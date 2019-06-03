@@ -4,8 +4,8 @@
 - [**FAQ по архитектуре**](#faq-architecture)
 - [**FAQ по микро-архитектуре**](#faq-uarchitecture)
 - [**FAQ по инновациям в ALTGAS**](#faq-innovations)
-- [**FAQ про Майнинг целостности**](#faq-mining-of-the-integrity)
-
+- [**FAQ по Майнингу целостности**](#faq-mining-of-the-integrity)
+- [**FAQ по экономике ALTGAS**](#faq-economics)
 ***
 
 ## FAQ architecture
@@ -31,5 +31,10 @@
 ## FAQ mining of the integrity
 ### FAQ по инновационному "Майнингу целостности"
 - [**FAQ - Майнинг целостности**](https://github.com/Altgas-io/wiki/wiki/FAQ-Mining-of-the-Integrity)
+
+***
+## FAQ economics
+### FAQ по экономике платформы ALTGAS
+- [**FAQ Economics**](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics)
 
 ***
