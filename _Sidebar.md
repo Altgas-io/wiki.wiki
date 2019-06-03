@@ -135,6 +135,7 @@
 - [FAQ-AWAL](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AWAL/)
 - [FAQ-DataWallet](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-DataWallet/)
 - [FAQ-F8](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-F8/)
+- [FAQ-Атаки на ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Attacks/)
 - [FAQ-Эмиссия](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Money-Emission/)
 - [FAQ-Блокчейн](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Blockchain/)
 - [FAQ-Хостинг 2.0](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Datacenter-as-a-Computer/)
