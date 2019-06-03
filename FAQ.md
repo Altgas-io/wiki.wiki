@@ -3,6 +3,7 @@
 - [**FAQ по философии ALTGAS**](#faq-altgas-philosophy)
 - [**FAQ по архитектуре**](#faq-architecture)
 - [**FAQ по микро-архитектуре**](#faq-uarchitecture)
+- [**FAQ по инновациям ALTGAS**](#faq-uarchitecture)
 
 ***
 
@@ -19,3 +20,10 @@
 ## FAQ ALTGAS philosophy
 ### FAQ по базовой философии ALTGAS
 - [**FAQ Философия ALTGAS** (ключевые вопросы по архитектуре ALTGAS)](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Philosophy)
+
+***
+## FAQ innovations
+### FAQ по основным инновациям ALTGAS
+- [**FAQ Инновации**](https://github.com/Altgas-io/wiki/wiki/FAQ-Innovations)
+
+***
