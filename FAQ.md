@@ -7,6 +7,7 @@
 - [**FAQ по Майнингу целостности**](#faq-mining-of-the-integrity)
 - [**FAQ по экономике ALTGAS**](#faq-economics)
 - [**FAQ по инвестициям в ALTGAS**](#faq-investments)
+- [**FAQ по системе KANT**](#faq-kant)
 
 ***
 
@@ -45,3 +46,9 @@
 - [**FAQ - Инвестиции в ALTGAS**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Investments)
 
 ***
+## FAQ KANT
+### FAQ по системе KANT
+- [**FAQ - Система KANT**](https://github.com/Altgas-io/wiki/wiki/FAQ-KANT)
+
+***
+
