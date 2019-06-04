@@ -36,3 +36,4 @@ FILMFLOWS вознаграждает всю цепочку создания ко
 ## Полезные ссылки
 - [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
 - ["Контентный контейнер"](https://github.com/Altgas-io/wiki/wiki/AKKA-Content)
+- [**FILMFLOWS - киностудия на Блокчейне**](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FILMFLOWS-Service)
