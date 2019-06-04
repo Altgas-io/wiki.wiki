@@ -8,6 +8,7 @@
 
 - [**FAQ по инновациям в ALTGAS**](#faq-innovations)
 - [**FAQ по Майнингу целостности**](#faq-mining-of-the-integrity)
+- [**FAQ про инновационный F8-TPM**](#faq-altgas-f8)
 
 ***
 
@@ -89,3 +90,6 @@
 - [**FAQ - Основные бизнес-модели** для ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Business-Models)
 
 ***
+## FAQ ALTGAS F8
+### FAQ про технологию F8-TPM
+- [**FAQ - Вопросы про функцию "бесконечного запутывания" F8**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-F8)
