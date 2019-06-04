@@ -86,6 +86,6 @@
 ***
 ## FAQ business models
 ### FAQ про бизнес модели ALTGAS
-- [FAQ - Основные бизнес-модели для ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Business-Models)
+- [**FAQ - Основные бизнес-модели** для ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Business-Models)
 
 ***
