@@ -4,6 +4,8 @@
 
 [**Система "Потоков" ALTGAS**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-FLOWS)
 
+***
+
 ### Вопрос 1
 **Что такое модель ALTGAS-DAD?**
 
