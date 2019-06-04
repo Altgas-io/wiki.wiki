@@ -40,3 +40,10 @@
 См. также [[**ALTGAS DataWallet-FLOW**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DataWalletFlow)]
 
 ***
+### Вопрос 5
+**Что такое модель продаж «Цифрового двойника»?**
+
+✔️
+
+***
+
