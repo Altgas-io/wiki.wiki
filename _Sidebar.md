@@ -26,6 +26,7 @@
 - [ONTO.fabless-fupe.Поисковый алгоритм](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Search)
 - [ONTO.fabless-fupe.Яндекс](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FUPE-for-Yandex-MatrixNet)
 - [aVM Debug-Container and the FUPE-Checker](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-aVM-Debug-Container-and-the-FUPE-Checker)
+- [ONTO.fabless-fupe.HW](https://github.com/Altgas-io/wiki/wiki/ALTGAS:HW-FUPE-for-Fabless)
 
 **[ALTGAS-Блокчейн](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-BlockChain/)**
 - [Хранилище Оракула](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-BlockChain-Oracle-Storage/)
