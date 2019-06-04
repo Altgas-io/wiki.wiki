@@ -24,6 +24,19 @@
 
 ***
 
+### Вопрос 3
+
+**Что такое GOL-язык и GOL-компилятор**?
+
+✔️
+
+### GOL - Global Ontology Language
+- Язык "поверх" Оракула для работы с состояниями. По сути - **язык создания ALTGAS "смарт-контракта"**. 
+
+**GOL-компилятор** - осуществляет сборку смарт-контракта, исходя из заданных состояний, которые проходит **ValueChain** ("цепочка создания стоимости" для сервиса).
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
 2. [FAQ Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics)
