@@ -15,6 +15,7 @@
 - [**FAQ по инвестициям в ALTGAS**](#faq-investments)
 - [**FAQ по системе KANT**](#faq-kant)
 - [**FAQ по real-life приложениям ALTGAS**](#faq-real-life-applications)
+- [**FAQ по бизнес моделям**](#faq-business-models)
 
 ***
 - [**FAQ по технологиям**](#faq-technologies)
@@ -81,5 +82,10 @@
 ## FAQ ALTGAS AWAL
 ### FAQ про кошелек AWAL
 - [**FAQ - Вопросы про "кошелек" AWAL**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AWAL)
+
+***
+## FAQ business models
+### FAQ про бизнес модели ALTGAS
+- [FAQ - Основные бизнес-модели для ALTGAS](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Business-Models)
 
 ***
