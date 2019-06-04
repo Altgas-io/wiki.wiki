@@ -13,6 +13,8 @@
 
 [**Бизнес модель DI-AG-DW (DAD)**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DeCenterIndex-DataWallet)
 
+Пример сервиса: [[**GONT.PRO** - смысловой децентрализованный поисковик по глобальному видео-контенту](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-PRO)]
+
 ***
 
 ### Вопрос 2
