@@ -45,3 +45,9 @@
 ### DeCenter Index и DataWallet
  
 Каждая ячейка глобального децентрализованного (DeCenter) индекса становится сверх-защищенным “**кошельком данных**” – **DataWallet**.  Кошелек же **DataWallet** может гарантировать свою целостность неограниченно долго через механизм Блокчейна и “**Бус-VM**” [[**Интеграция ALTGAS в Ethereum**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Ethereum-Integration)].
+
+***
+
+### Бизнес модель для децентрализованного индекса
+
+[**Бизнес модель DI-AG-DW (DAD)**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DeCenterIndex-DataWallet)
