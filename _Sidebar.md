@@ -117,6 +117,7 @@
 - [FAQ-Инновации](https://github.com/Altgas-io/wiki/wiki/FAQ-Innovations/)
 - [FAQ-Майнинг целостности](https://github.com/Altgas-io/wiki/wiki/FAQ-Mining-of-the-Integrity/)
 - [FAQ-Экономика](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics/)
+- [FAQ-Бизнес модели](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Business-Models/)
 - [FAQ-Система KANT](https://github.com/Altgas-io/wiki/wiki/FAQ-KANT/)
 - [FAQ-Шардинг](https://github.com/Altgas-io/wiki/wiki/FAQ-Sharding/)
 - [FAQ-Конкуренты](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Competitors/)
