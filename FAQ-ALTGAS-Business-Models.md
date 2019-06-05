@@ -23,6 +23,8 @@
 ✔️
 - Модель интеграции ALTGAS в **fabless индустрию** и построение "мостов" к промышленным процессорам и контроллерам (ARM, x86, Arduino, etc).
 
+Пример реализации модели: [Графические ускорители компании Imagination Technologies стали частью экосистемы проектирования SiFive на процессорной архитектуре RISC-V](http://nautech.ru/graficheskie-uskoriteli-kompanii-imagination-technologies-stali-chastyu-ekosistemy-proektirovaniya-sifive-na-processornoj-arxitekture-risc-v/)
+
 ***
 ### Вопрос 3
 **Что такое модель «Гибридизация ValueChains»?**
