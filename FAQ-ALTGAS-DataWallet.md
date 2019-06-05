@@ -47,6 +47,12 @@
 [PoR ( Proof of Relevance ) - A New Blockchain Consensus Algorithm](https://ethresear.ch/t/por-proof-of-relevance-a-new-blockchain-consensus-algorithm/2424/2)
 
 ***
+### Вопрос 4
+**В чем состоит основное отличие "активного DataWallet" от просто DataWallet?**
+
+✔️
+
+***
 
 ## Полезные ссылки
 
