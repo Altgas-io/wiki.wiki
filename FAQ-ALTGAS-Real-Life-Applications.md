@@ -268,3 +268,12 @@ _Вообще очень нравится, как сейчас вокруг те
 
 ***
 
+16. **Какие уже есть потенциальные приложения для ALTGAS-IoT**?
+
+✔️ 
+
+Приложения на готовых платах:
+
+- [Создать систему распознавания лиц у входной двери за $150 с помощью одноплатного компьютера и кода на Python](https://vc.ru/dev/70278-sozdat-sistemu-raspoznavaniya-lic-u-vhodnoy-dveri-za-150-s-pomoshchyu-odnoplatnogo-kompyutera-i-koda-na-python?fbclid=IwAR3XOHNyqII45aJCU2T48AdNyyaX9R6YzJAxZG7RPYqYIHbZ7K2tVmh6UWA)
+
+***
