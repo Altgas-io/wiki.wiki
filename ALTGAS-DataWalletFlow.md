@@ -107,7 +107,7 @@ _Also, even if Facebook and the like decreases your potential profits somehow, y
 
 ![Активный кошелек](https://user-images.githubusercontent.com/46300574/58951497-f879f900-8799-11e9-8d55-043bc2f8e4d4.png)
 
-"**Активный кошелек**" имеет набор внутренних исполняемых сервисов.
+"**Активный кошелек**" имеет (т.е. инкапсулирует в себе) набор внутренних исполняемых сервисов.
 
 ***
 
