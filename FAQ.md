@@ -22,6 +22,7 @@
 - [**FAQ по технологиям**](#faq-technologies)
 - [**FAQ по оракулу ALTGAS**](#faq-altgas-oracle-olap)
 - [**FAQ про кошелек AWAL**](#faq-altgas-awal)
+- [**FAQ про виртуальную машину AVM**](#faq-multi-virtual-machine)
 
 ***
 
@@ -93,3 +94,8 @@
 ## FAQ ALTGAS F8
 ### FAQ про технологию F8-TPM
 - [**FAQ - Вопросы про функцию "бесконечного запутывания" F8**](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-F8)
+
+***
+## FAQ multi virtual machine
+### FAQ про технологию виртуальной машины AVM
+- [**FAQ - Вопросы про виртуальную-машину ALTGAS** (Multi-VM)](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Multi-Virtual-Machine)
