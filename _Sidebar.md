@@ -132,6 +132,7 @@
 - [FAQ-GOYA-чип](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-GOYA-Processor/)
 - [FAQ-Конкуренты-Wallet](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Competitors-Wallet/)
 - [FAQ-Оракул](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Oracle-OLAP/)
+- [FAQ-Контейнер AKKA](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AKKA-Container/)
 - [FAQ-DeCenterIndex](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-DeCenter-Index/)
 - [FAQ-Multi-VM](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Multi-Virtual-Machine/)
 - [FAQ-PUSH-Экономика](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-PUSH-Economics/)
