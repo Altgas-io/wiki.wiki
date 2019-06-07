@@ -113,6 +113,10 @@ Complex Multiplication SSE3
 
 - [**A graphical 5-stage RISC-V pipeline simulator & assembly editor**](https://github.com/mortbopet/Ripes)
 
+**Wave Computing and Imperas Introduce New MIPS Open Simulator — MIPSOpenOVPsim** 
+ 
+- [MIPSOpenOVPsim](https://www.mipsopen.com/press/wave-computing-and-imperas-introduce-new-mips-open-simulator-mipsopenovpsim/)
+
 ***
 
 ## Полезные ссылки
