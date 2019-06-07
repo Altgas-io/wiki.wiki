@@ -117,6 +117,18 @@
  
 ***
 
+### Вопрос 8
+
+**Может ли децентрализованный контейнер из виртуальных машин (как Multi-VM в ALTGAS) быть устойчивым к быстрому расширению (в случае быстрого роста числа сервисов)**?
+
+✔️
+
+- Может, если сами виртуальные машины являются частью устойчивого Блокчейна.
+
+В ALTGAS это реализовано при помощи конструкции [[**“Бусы” из виртуальных машин**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Ethereum-Integration)]
+
+***
+
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
 2. [FAQ Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics)
