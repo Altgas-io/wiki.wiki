@@ -64,6 +64,13 @@
 От взлома кошельки надежно защищает [пространство F8], которое в перспективе реализует принципиально не ломаемые кошельки.
  
 ***
+## Реализация бизнес модели DAD в рамках энергетического контейнера AKKA
+
+**Контейнер AKKA и мотивация его создания описаны тут**:
+- [**Энергетический контейнер AKKA. ALTGAS - как основа энергетического StableCoin**](https://github.com/Altgas-io/wiki/wiki/AKKA)
+
+***
+
 ## Полезные ссылки
 
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
