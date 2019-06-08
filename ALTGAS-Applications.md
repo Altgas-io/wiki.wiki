@@ -88,6 +88,7 @@
 
 - **ALTGAS-IoT агенты**. [ALTGAS-IoT](https://github.com/Altgas-io/wiki/wiki/ALTGAS-IoT/)
 - **Интеграция ALTGAS и Arduino**. [**ALTGAS-Arduino**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Applications-Arduino/)
+- **IoT для товарных фьючерсов** (приложение для ритейла)
 
 ***
 
