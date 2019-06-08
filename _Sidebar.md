@@ -75,6 +75,7 @@
 - [Потенциальный спрос от Google](https://github.com/Altgas-io/wiki/wiki/The-buying-power-of-Google/)
 - ["Частная собственность" на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Blockchain-private-equity/)
 - [Бизнес модель DI-AG-DW (DAD)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DeCenterIndex-DataWallet/)
+- [Запуск "genesis-экономики"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Genesis-Economics/)
 
 **[R&D](https://github.com/Altgas-io/wiki/wiki/R&D)**
 
