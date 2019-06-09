@@ -76,6 +76,7 @@
 - ["Частная собственность" на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS-and-Blockchain-private-equity/)
 - [Бизнес модель DI-AG-DW (DAD)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-DeCenterIndex-DataWallet/)
 - [Запуск "genesis-экономики"](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Genesis-Economics/)
+- [Диалектика децентрализованных сервисов](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Dialectics-of-Decentralized-Services/)
 
 **[R&D](https://github.com/Altgas-io/wiki/wiki/R&D)**
 
