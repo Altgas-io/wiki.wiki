@@ -1,3 +1,4 @@
 https://altgas.io/ | 
 Автор: Hakomoto | 
-altgas.io@gmail.com
+info@altgas.io | 
+ALTGAS Foundation and the global ontologies (GONT)
