@@ -67,7 +67,7 @@
 - [Бухгалтерия на Блокчейн](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Accounting-on-Blockchain/)
 - [Digital Twins and HR](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Digital-Twins-and-HR/)
 
-**Экономика**
+**[Экономика](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Economics)**
 - [Кантономика](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Kantonomics/)
 - [Матрица отраслей](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Industry-Matrix/)
 - [Модель эмиссии](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Coin-Emission/)
