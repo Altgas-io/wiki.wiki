@@ -23,7 +23,7 @@
 - Язык nML - Retarget (ADL nML), слился с Synopsys 
 - Язык LISA - LISATek (ADL LISA), слился с Synopsys 
 - Язык Codasip [[Custom Processors](https://www.codasip.com/)]
-- Язык [GOL](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOL-Language-R&D) (платформа **ALTGAS**) [[ALTGAS-GOL](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOL-Language-R&D)]
+- Язык [**GOL**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOL-Language-R&D) (платформа **ALTGAS**) [[**ALTGAS-GOL**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-GOL-Language-R&D)]
  
 ***
 ### Вопрос 3
@@ -69,6 +69,8 @@ _A. Bona · M. Sami · D. Sciuto · C. Silvano · V. Zaccaria · R. Zafalon_
 ✔️
 
 - [**Fluence is a decentralized database network**](https://github.com/fluencelabs/fluence)
+
+«Fluence is a decentralized database network that allows to deploy many existing first-class SQL/NoSQL/GraphQL databases such as SQLite or Redis into the decentralized environment. It will support many complex database operations, such as aggregate functions, joins, or stored procedures.»
 
 ***
 
