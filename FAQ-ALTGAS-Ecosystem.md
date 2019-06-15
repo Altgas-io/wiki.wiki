@@ -61,6 +61,17 @@ _A. Bona · M. Sami · D. Sciuto · C. Silvano · V. Zaccaria · R. Zafalon_
 [Arm Corstone Foundation IP](https://developer.arm.com/products/system-design/corstone-foundation-ip)
 
 ***
+
+### Вопрос 6
+
+**Какие есть варианты для инфраструктурной интеграции ALTGAS?**
+
+✔️
+
+- [**Fluence is a decentralized database network**](https://github.com/fluencelabs/fluence)
+
+***
+
 ## Полезные ссылки
 
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
