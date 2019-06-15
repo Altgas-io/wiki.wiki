@@ -151,4 +151,4 @@
 - [FAQ-WEB](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Web-Resources/)
 - [FAQ-Партнерства](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Partnerships/)
 - [FAQ-Статистика](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-Statistics/)
-- [FAQ-Economics](https://github.com/Altgas-io/wiki/wiki/FAQ-Economics-Eng/)
+- [FAQ-AI](https://github.com/Altgas-io/wiki/wiki/FAQ-ALTGAS-AI/)
