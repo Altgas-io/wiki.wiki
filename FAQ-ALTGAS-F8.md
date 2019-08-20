@@ -30,6 +30,15 @@
 ![Гибридный FLOW](https://user-images.githubusercontent.com/46300574/55413054-3f1c5e80-5571-11e9-8f76-8063f4aa7cc3.png)
 
 ***
+### Вопрос 3
+**Какие похожие подходы существуют?**
+
+✔️ 
+
+[**ERIM: Secure, Efficient In-process Isolation with Protection Keys (MPK)**](https://www.usenix.org/system/files/sec19-vahldiek-oberwagner_0.pdf)
+
+***
+
 ## Полезные ссылки
 
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
