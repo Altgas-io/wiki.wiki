@@ -11,3 +11,5 @@
 5. **AppNote 5** - "Смысловые цепочки научных знаний. Смысловые научные влияния и антиплагиат"
 
 6. **AppNote 6** - "Глубокая фактология для расследований блогеров"
+
+7. **AppNote** - [RTB и децентрализованный поиск](https://github.com/Altgas-io/wiki/wiki/ALTGAS-AppNotes-RTB-and-Decentralized-Search)
