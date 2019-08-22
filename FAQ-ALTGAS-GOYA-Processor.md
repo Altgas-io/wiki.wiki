@@ -111,6 +111,14 @@ TTA processor datapath consists of execution units, register files and buses tha
 [ASIP Architecture Exploration for efficient IPSec Encryption: A Case Study](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.132.1716&rep=rep1&type=pdf)
 
 ***
+### Вопрос 10
+**Какие похожие AI-чипы есть на рынке (тагетирование на Deep-Web)?**
+
+✔️ 
+
+\- [**ATTENDEES QUERY EXPERTS ON VERIFICATION CHALLENGES AND ARTIFICIAL INTELLIGENCE**](http://s3.mentor.com/public_documents/whitepaper/resources/mentorpaper_105590.pdf)
+
+***
 
 ## Полезные ссылки
 1. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
