@@ -106,6 +106,7 @@
 - [ALTGAS-Whitepaper-ENG](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Whitepaper/)
 
 **[Проекты (текущие)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects/)**
+- [GONT SPACE (GONT.IO)](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-SPACE/)
 - [GONT.PRO](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-GONT-PRO/)
 - [Децентрализованный CRM](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Decentr-CRM/)
 - [The Invisible Man](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Projects-Invisible-Man/)
